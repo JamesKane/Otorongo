@@ -39,5 +39,5 @@
 ## Deviations (deliberate)
 
 - font: Noto Sans substitutes for Lucida Grande (label masked); ink box within 1 px
-- one frame of the default button's pulse, as captured; the pulse (an animation) is AppKit's (Phase 3)
+- one frame of the default button's pulse, as captured; the pulse (an animation) is AppKit's
 - cap shading modelled as a horizontal band plus a thick upper rim; individual cap pixels differ by up to ΔE ~3 (all sampled cap points pass)

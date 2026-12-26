@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSFont (PHASE3 P3.5): the fonts controls draw with, on OtoText's font
+// NSFont (docs/frameworks/appkit-text.md §6): the fonts controls draw with, on OtoText's font
 // chains. Jaguar's system font is Lucida Grande; Otorongo's is the theme's
-// `interface` family (Noto Sans, docs/decisions/system-font.md), with the
+// `interface` family (Noto Sans, docs/frameworks/text.md §10), with the
 // theme's fallbacks for missing glyphs. Sizes are Jaguar's: 13 pt for
 // controls, 11 for small controls, 10 for labels.
 //

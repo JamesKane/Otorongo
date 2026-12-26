@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// loginwindow's tests (PHASE2 P2.14). The policy and the layout are pure.
-// The session tests run the supervisor against FakeWindowServer, with
+// loginwindow's tests (docs/desktop/session.md §2). The policy and the layout
+// are pure. The session tests run the supervisor against FakeWindowServer, with
 // shell processes that are `sh -c` one-liners; they report through a FIFO
 // the test reads with poll(2), so nothing here sleeps.
 
@@ -49,7 +49,8 @@ import Testing
     }
 
     /// GTK finds its session "bus" here: `dbus-bridge` listens at this path,
-    /// which is in the same directory as the other sockets (S6.2).
+    /// which is in the same directory as the other sockets
+    /// (docs/desktop/session.md §10).
     @Test func everyChildIsToldWhereTheBridgeListensAsItsSessionBus() {
         #expect(layout.dbusSocket == "/run/user/1000/otorongo/bus")
         let env = layout.environment(for: ComponentSpec(name: "app", argv: ["true"]))
@@ -289,7 +290,7 @@ import Testing
         #expect(!sup.journal.contains("dock started"))
     }
 
-    // MARK: bootstrapd (PHASE3 P3.7)
+    // MARK: bootstrapd (docs/desktop/services.md §2)
 
     @Test func bootstrapdStartsFirstAndStopsLast() throws {
         let s = try Harness()
@@ -322,7 +323,8 @@ import Testing
     }
 
     /// The privileged connection is 3 and the grant 4, each named by its
-    /// variable (the S1 exit's shape; the real one is the smoke run).
+    /// variable (docs/desktop/session.md §2.4; the smoke run does it in a real
+    /// session).
     @Test func aShellServiceHasItsDisplayAsThreeAndItsGrantAsFour() throws {
         let s = try Harness()
         let report = "printf 'both %s %s %s\\n' \"$WAYLAND_SOCKET\" \"$OTO_BOOTSTRAP_FD\" \"$({ : <&3 && : <&4; } 2>/dev/null && echo fds)\" > \(s.fifo)"
@@ -346,7 +348,7 @@ import Testing
         #expect(sup.journal.contains("bootstrapd exited; ending the session"))
     }
 
-    // MARK: On request (PHASE6 S3: the screen lock)
+    // MARK: On request (docs/desktop/session.md §7: the screen lock)
 
     @Test func theLockStartsWhenAskedOnceWhileUpAndIsNotRestartedWhenItLeaves() throws {
         let s = try Harness()
@@ -399,7 +401,7 @@ import Testing
         #expect(done.wait() == 0)
     }
 
-    // MARK: On demand (PHASE4 S4.4)
+    // MARK: On demand (docs/desktop/services.md §2.6)
 
     @Test func aServiceOnDemandStartsWhenAskedForAndAgainWhenAskedAfterItExits() throws {
         let s = try Harness()

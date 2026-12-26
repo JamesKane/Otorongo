@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSEvent: mouse, key, scroll and application-defined events (PHASE3 P3.3).
+// NSEvent: mouse, key, scroll and application-defined events (docs/frameworks/appkit.md §3.3).
 // Window backends (Wayland, or the offscreen one tests use) make them with
 // the class factory methods Cocoa documents and post them to NSApp.
 

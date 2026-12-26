@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSWindow and NSPanel (PHASE3 P3.4).
+// NSWindow and NSPanel (docs/frameworks/appkit-windows.md §1).
 //
 // The frame (title bar, traffic lights, title, grow box) is drawn here,
 // client-side, through Appearance's FrameArt: the same code the WindowServer
 // draws foreign windows' frames with, so both look and behave alike
-// (ADR-0004: correct under any compositor). The window's style mask decides
+// (docs/desktop/windowserver.md §4.3: correct under any compositor). The window's style mask decides
 // which lights are live and whether the grow box is drawn.
 //
 // Coordinates: a window's frame is in screen coordinates, bottom-left

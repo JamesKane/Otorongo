@@ -1,4 +1,4 @@
-# Metrics: containers and Finder (P1.18 input, group G3)
+# Metrics: containers and Finder (group G3)
 
 Read with `tools/survey/refpx.py` and the scratch helpers (pixel rows and
 columns of the cached Guidebook Gallery images). Coordinates are image pixels,

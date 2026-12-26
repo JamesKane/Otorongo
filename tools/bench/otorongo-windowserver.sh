@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# The WindowServer's frame-contract benches (PHASE2 P2.13, decision P2.0a).
+# The WindowServer's frame-contract benches (docs/desktop/windowserver.md §3.4).
 # Run by `tools/dev bench`, not by `tools/dev test`: each bench needs seconds
 # of frames to mean anything. Each is capped at 5 s.
 #
@@ -28,20 +28,20 @@
 #          clients connect), the load arrived, the healthy client keeps the
 #          display's rate.
 #
-#   E0-E5  the effect lanes (docs/EFFECTS.md §5): oto-effectbench, a headless
+#   E0-E5  the effect lanes (docs/desktop/windowserver.md §6.5): oto-effectbench, a headless
 #          WindowServer and a test client in one process at 240 Hz, effects ON
 #          (default durations), the next effect started as the last ends.
 #          E0-idle (nothing running, the tick installed), E1-scale, E2-genie
 #          (8 windows, one minimised and restored again and again), E3-expose
 #          (12 windows; open, hover moving, close), E4-sheet (a sheet slides
 #          in, goes, again), E5-menu (a menu opens, closes and fades, again).
-#          At most 5 per mille missed, composite cost p99 under 4000 us (one
+#          At most 40 per mille missed, composite cost p99 under 4000 us (one
 #          frame is 4167), an effect in flight in at least 40 % of the measured
 #          frames (else the lane measured an idle server); missed flips and
 #          cost p99 also held to 2 sigma like C1. OTO_EFFECT_FRAMES sets the
 #          measured frames (default 192; E0 uses 120); a lane takes about 1 s.
 #
-# What C2 needs from the WindowServer (the contract for P2.5):
+# What C2 needs from the WindowServer (docs/desktop/windowserver.md §13.2):
 #   - `headless ... --socket PATH` listens on PATH for Wayland clients;
 #   - its report has the lines "missed flips      N of M", "client commits
 #     N" (commits received from windows during the run) and "display period
@@ -167,7 +167,7 @@ c2() {
     done
     if [ $ready -eq 0 ]; then
         cleanup
-        note "   C2: skipped: the WindowServer's headless mode takes no clients yet (P2.5 adds --socket)"
+        note "   C2: skipped: the WindowServer's headless mode takes no clients yet (docs/desktop/windowserver.md §13.2 adds --socket)"
         return 77
     fi
 
@@ -233,7 +233,7 @@ c2_timed() {
 note "== C2"
 gated C2 c2_timed
 
-# ---- E0-E5: effects in flight (docs/EFFECTS.md §5) --------------------------
+# ---- E0-E5: effects in flight (docs/desktop/windowserver.md §6.5) --------------------------
 # One process each (the server and a test client together), so a lane that
 # hangs ends at the cap. The figures are the C1 ones, under the lane's name.
 

@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-bannershot: the notification banners as BannerView draws them, over a
-// flat desktop under the menu bar, written as a PNG (PHASE4 S7.N). A
-// development tool, not part of the product; the banners are composed, so
-// there is no reference to check it against (refcheck/
-// notification-banner-composed.md).
+// flat desktop under the menu bar, written as a PNG
+// (docs/desktop/shell.md §1.1). A development tool, not part of the product;
+// the banners are composed, so there is no reference to check it against
+// (refcheck/notification-banner-composed.md).
 //
 //   oto-bannershot stack OUT.png     three cards: buttons, an urgent one with a
 //                                    long body, and a plain one

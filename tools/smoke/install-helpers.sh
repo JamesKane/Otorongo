@@ -4,7 +4,7 @@
 # The helpers the smokes drive an installed session with, which no package ships: the virtual keyboard and pointer, the
 # menu client, the Services requestor, the file chooser, the terminal checker and the three samples. They are built in
 # release from a source tree and copied beside the installed programs, with the resource bundles the samples read, so that
-# the smokes (OTO_PREFIX=/usr/local tools/smoke/NAME.sh) read nothing from a .build directory (D4):
+# the smokes (OTO_PREFIX=/usr/local tools/smoke/NAME.sh) read nothing from a .build directory (docs/dev/build-and-test.md §5.3):
 #
 #   tools/smoke/install-helpers.sh [-n] TREE [PREFIX]      (PREFIX defaults to /usr/local; they go to PREFIX/libexec/otorongo-smoke)
 #   -n   do not build: the tree's release builds are made already (a ports work directory is: `make -k`)

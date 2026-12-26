@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!-- Graphite: Aqua's colour variant (APPEARANCE; PHASE6 P6.0c). Not brushed metal and not
-     another style: the same parts in the `graphite` state, with Blue's colour taken out.
+<!-- Graphite: Aqua's colour variant (docs/frameworks/appearance.md §10; docs/desktop/applications.md §7.4).
+     Not brushed metal and not another style: the same parts in the `graphite` state, with Blue's colour taken out.
      COMPOSED: the gallery set has no Graphite reference (refcheck/graphite-composed.md).
 
      How a part becomes Graphite: every colour a list resolves in the graphite state has

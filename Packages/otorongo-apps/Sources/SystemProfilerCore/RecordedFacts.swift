@@ -27,7 +27,7 @@ public struct RecordedFacts: FactSource {
     public func interfaceAddresses() -> [InterfaceAddressFact] { addresses }
     public func output(of argv: [String]) -> [UInt8]? { argv.first.flatMap { outputs[$0] } }
 
-    /// The Orange Pi 6 Plus under AbyssBSD (2026-12-20), with its captured
+    /// The Orange Pi 6 Plus under AbyssBSD, with its captured
     /// devinfo, pciconf and GEOM outputs from `directory` (the tests' Fixtures).
     public static func orangePi(fixtures directory: String, read: (String) -> [UInt8]?) -> RecordedFacts {
         var f = RecordedFacts()

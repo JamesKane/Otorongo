@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The text system's line layout (PHASE5 T1): one paragraph of attributed text
+// The text system's line layout (docs/frameworks/appkit-text.md §3): one paragraph of attributed text
 // in, lines of positioned pieces out. `NSLayoutManager` keeps the paragraphs
 // and answers questions about them; nothing here knows about windows.
 //

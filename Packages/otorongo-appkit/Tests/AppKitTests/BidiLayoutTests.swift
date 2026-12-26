@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Bidirectional text in NSLayoutManager (UAX #9, PHASE6 S5): where lines put
+// Bidirectional text in NSLayoutManager (UAX #9, docs/frameworks/text.md §5.3): where lines put
 // right-to-left text, where the insertion point and selection go, and what
 // the arrow keys do. Positions are compared with each other, not with fixed
 // numbers, because the fonts are the theme's.

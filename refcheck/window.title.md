@@ -74,4 +74,4 @@
 
 ## Deviations (deliberate)
 
-- text: Noto Sans for Lucida Grande; the ink box is x239-356, y6-18 against the reference's x237-355, y6-17 (cap top equal, centre 1.5 px right, descender 1 px lower, width 118 vs 119). Judged by placement (REFERENCE-SCREENS §2 step 4)
+- text: Noto Sans for Lucida Grande; the ink box is x239-356, y6-18 against the reference's x237-355, y6-17 (cap top equal, centre 1.5 px right, descender 1 px lower, width 118 vs 119). Judged by placement (docs/dev/reference-screens.md §2 step 4)

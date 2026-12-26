@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 checklist row 13 (the GTK half; the Qt-on-X11 menu half is xwayland-qt.sh): a stock GTK 3 window in a real
+# The acceptance checklist (docs/overview/roadmap.md §1.1), row 13 (the GTK half; the Qt-on-X11 menu half is xwayland-qt.sh): a stock GTK 3 window in a real
 # (headless) session wears the Otorongo theme installed by tools/foreign/install.sh into a private prefix, found by
 # XDG_DATA_HOME and the settings.ini that install.sh ships, as a user would set it up. Proof:
 #   - GTK's own settings report theme=Otorongo-Aqua, icons=Otorongo, cursor=Otorongo;
@@ -92,7 +92,7 @@ r=$((0x$(echo $a | cut -c1-2))); g=$((0x$(echo $a | cut -c3-4))); bl=$((0x$(echo
 for c in $r $g $bl; do [ $c -ge 212 ] && [ $c -le 240 ] || fail "the themed body ($a) is not Aqua's grey"; done
 [ $((r - bl)) -le 6 ] && [ $((bl - r)) -le 6 ] || fail "the themed body ($a) is not a neutral grey"
 
-# Menus and popovers (PHASE7 S7): a GtkMenu popup, an xdg_popup of a real GTK 3, and a GtkPopover, each themed and plain.
+# Menus and popovers (docs/desktop/foreign-apps.md §5.3): a GtkMenu popup, an xdg_popup of a real GTK 3, and a GtkPopover, each themed and plain.
 POPARG=1 KIND=menu run_case menu-themed "$R/cfg-themed"
 POPARG=1 KIND=menu run_case menu-plain "$R/cfg-plain"
 set -- $(cat "$R/menu-themed.popup"); [ -n "$1" ] || fail "the themed menu never mapped as a popup"

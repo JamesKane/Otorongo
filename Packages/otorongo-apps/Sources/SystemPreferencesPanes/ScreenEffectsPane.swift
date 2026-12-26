@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Screen Effects (PHASE6 S2), laid out from the references `screensaver-1` to
+// Screen Effects (docs/desktop/applications.md §7.4), laid out from the references `screensaver-1` to
 // `screensaver-3`: the list of effects with a preview, the time until one
 // starts and whether waking it asks for a password, and the four hot corners.
 //

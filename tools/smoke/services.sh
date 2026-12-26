@@ -1,8 +1,8 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE5 T6, the real-process half of the Services exit: "a Services round
-# trip works from one application to another". A real (headless) session:
+# Services (docs/frameworks/appkit-exchange.md §3) with real processes: a Services
+# round trip works from one application to another. A real (headless) session:
 # loginwindow starts the WindowServer, bootstrapd and (on first look-up) lsd,
 # which indexes TextEdit.app, whose Info.plist declares a service. A requestor
 # (oto-servicessmoke) selects text, fills its Services menu from lsd, and

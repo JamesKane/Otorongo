@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The in-window menu strip (PHASE4 S6.3, ADR-0004): where no bar shows the
-// application's menus, each document window shows them across its top.
+// The in-window menu strip (docs/frameworks/appkit.md §7.5, docs/desktop/windowserver.md §4.3):
+// where no bar shows the application's menus, each document window shows them across its top.
 
 import Foundation
 import Testing

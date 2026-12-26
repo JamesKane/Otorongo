@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: BSD-2-Clause
-// Phase 5 spike (P5.0a). Each probe prints PASS/FAIL/INFO lines; nothing here
+// Experiment (docs/frameworks/text.md §7). Each probe prints PASS/FAIL/INFO lines; nothing here
 // is production code. No probe spins a run loop (FreeBSD toolchain spins).
 
 import Foundation

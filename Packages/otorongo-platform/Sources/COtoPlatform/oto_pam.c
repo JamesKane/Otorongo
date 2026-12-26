@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: BSD-2-Clause */
 /*
- * PAM through dlopen (PHASE6 S3). PAM's structures and the handful of calls
+ * PAM through dlopen (docs/desktop/session.md §4). PAM's structures and the handful of calls
  * used here are the Sun specification's, which Linux-PAM and FreeBSD's OpenPAM
  * both follow, so they are declared here instead of included: the headers are
  * not installed on every development system, and the library is looked for

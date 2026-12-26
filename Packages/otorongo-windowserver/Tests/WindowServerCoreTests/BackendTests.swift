@@ -33,7 +33,7 @@ private func pixel(_ cap: (width: Int, height: Int, rgb: [UInt8]), _ x: Int, _ y
 extension Wlroots {
 @Suite struct BackendTests {
     /// A backend with no output is refused in words, not by an assertion
-    /// inside wlroots (ADE, 2026-10-02: listeners still hooked at teardown).
+    /// inside wlroots (listeners still hooked at teardown).
     @Test func noOutputIsAnErrorNotAnAbort() {
         #expect(throws: BackendError.noOutput) {
             try WlrootsSession(headlessOutputs: 0, width: 320, height: 240, refreshMilliHz: 60_000)

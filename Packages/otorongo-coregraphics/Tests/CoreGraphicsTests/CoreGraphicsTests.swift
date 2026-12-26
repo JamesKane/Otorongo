@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// CoreGraphics semantic tests (PHASE1 P1.6). Small bitmaps whose pixels are
+// CoreGraphics semantic tests (docs/frameworks/coregraphics.md §8). Small bitmaps whose pixels are
 // known exactly, or analytically.
 
 import Testing

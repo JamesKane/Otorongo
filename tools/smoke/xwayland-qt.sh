@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 P6.0d: a Qt application's menus through XWayland. Stock `kcalc` on Qt's xcb platform (no KDE integration:
+# A Qt application's menus through XWayland (docs/desktop/foreign-apps.md §4). Stock `kcalc` on Qt's xcb platform (no KDE integration:
 # it names no surface) registers its dbusmenu with com.canonical.AppMenu.Registrar by X11 window id; the WindowServer
 # tells dbus-bridge which window that is and whose it claims to be; the bridge pairs them and serves the menus as
 # MenuWire. Checked with otomenu: the menus are listed, described, and a toggle chosen through MenuWire switches in

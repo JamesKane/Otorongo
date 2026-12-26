@@ -11,4 +11,4 @@
 
 ## Deviations (deliberate)
 
-- Composed where the references have no part: the product mark and name (the owner supplies the mark: PHASE4 P4.0e), the person's picture, the round glass buttons (drawn by hand in GreeterWindow.swift, no part yet) and their captions, and the computer name are masked. Judged: the pinstripe panel, its size and position, and the WindowServer's shadow.
+- Composed where the references have no part: the product mark and name (Otorongo's own mark: docs/desktop/shell.md §3.1), the person's picture, the round glass buttons (drawn by hand in GreeterWindow.swift, no part yet) and their captions, and the computer name are masked. Judged: the pinstripe panel, its size and position, and the WindowServer's shadow.

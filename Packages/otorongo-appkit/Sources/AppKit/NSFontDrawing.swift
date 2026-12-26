@@ -4,7 +4,7 @@
 // character in each cell, so it needs a font's advance and a way to draw a
 // run at a baseline. Cocoa's own route is `NSString.draw(at:withAttributes:)`;
 // this is the same drawing without the attribute dictionary, as SPI until
-// the string-drawing API is built (PHASE5 T5).
+// the string-drawing API is built (docs/frameworks/appkit-text.md §6).
 
 import CoreGraphics
 import Foundation

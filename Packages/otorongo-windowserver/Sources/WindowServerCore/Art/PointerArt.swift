@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The pointer (PHASE2 P2.11): the Aqua theme's `cursor.*` lists
-// (icons/cursors.dl, named as cursor-shape-v1 names them), drawn in a
+// The pointer (docs/desktop/windowserver.md §5.4): the Aqua theme's `cursor.*`
+// lists (icons/cursors.dl, named as cursor-shape-v1 names them), drawn in a
 // 24-point square at the output's scale.
 //
 // Unverified: no Guidebook Gallery reference shows a pointer large enough to
-// measure, so every pointer takes the REFERENCE-SCREENS §5 route
+// measure, so every pointer takes the docs/dev/reference-screens.md §5 route
 // (Themes/Aqua/PARTS.md, "Icons and cursors").
 //
 // The hotspots are the theme's own (`list cursor.text hotspot w/2 h/2` in

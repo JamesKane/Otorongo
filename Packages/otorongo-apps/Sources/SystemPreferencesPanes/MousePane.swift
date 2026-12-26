@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Mouse (PHASE6 S2), laid out from the reference `mouse`: Tracking Speed and
+// Mouse (docs/desktop/applications.md §7.4), laid out from the reference `mouse`: Tracking Speed and
 // Double-Click Speed, each a slider of eight ticks, and a box to double-click
 // in. The reference shows nothing else (no scrolling speed, no buttons), so
 // the pane has nothing else.

@@ -46,7 +46,8 @@ package final class Server {
     /// - Parameters:
     ///   - socket: the ordinary Wayland socket (a path, or a name in
     ///     `XDG_RUNTIME_DIR`); nil takes the first free `wayland-N`.
-    ///   - privilegedSocket: the shell's socket (P2.8; for now ordinary).
+    ///   - privilegedSocket: the shell's socket
+    ///     (docs/desktop/windowserver.md §4.2).
     package init(_ kind: WlrootsSession.Kind, socket: String?, privilegedSocket: String? = nil,
                  places: PlaceStore = MemoryPlaces(), keyboardDefaults: UserDefaults? = nil,
                  xwayland: Bool = false, xwaylandDisplayFile: String? = nil, verbose: Bool = false) throws {

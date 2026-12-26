@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// An application that can be launched (PHASE4 S3.1, S3.2): an `.app` bundle,
+// An application that can be launched (docs/desktop/services.md §5): an `.app` bundle,
 // or a port's desktop entry.
 //
-// **Where a bundle's executable is** (ADR-0006, Proposed amendment):
+// **Where a bundle's executable is** (docs/desktop/services.md §5.1):
 // `Contents/FreeBSD/<name>` (`Contents/Linux` on the development hosts).
 // Stock Foundation's `Bundle.main` finds an application's `Info.plist` and
 // resources only from there; from the Mac's `Contents/MacOS` it finds
-// neither (measured on both hosts, 2026-11-30). `Contents/MacOS` is still
+// neither (measured on both hosts). `Contents/MacOS` is still
 // launched when there is nothing else: a script needs no `Bundle.main`.
 
 import Foundation

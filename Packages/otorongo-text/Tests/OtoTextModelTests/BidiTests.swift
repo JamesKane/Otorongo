@@ -2,7 +2,7 @@
 //
 // UAX #9: Unicode's conformance data (a sample of BidiCharacterTest.txt and
 // BidiTest.txt, Unicode License v3, in Fixtures/bidi) and our own cases. The
-// full files are run by hand; see docs/PHASE6.md (S5, bidi).
+// full files are run by hand; see docs/frameworks/text.md §5.2.
 
 import Testing
 import Foundation

@@ -3,7 +3,7 @@
 # Coordinates are the widget's own (0 0 its top-left, y down). See
 # DrawList.swift for the format. Started from ADE's lists (e329b0c2^),
 # relicensed BSD-2-Clause by the owner, and redrawn from the Mac OS X 10.2
-# references (docs/REFERENCE-SCREENS.md; measurements in
+# references (docs/dev/reference-screens.md; measurements in
 # refcheck/metrics-chrome.md). Row profiles below are read pixel by pixel
 # from the references and written as data: they are measurements, not traced
 # artwork.
@@ -117,7 +117,7 @@ end
 # 13 px across, a dark rim, a body that brightens towards the bottom, a white
 # gloss at the top, and a soft shadow under it.
 # States beyond those measured (no gallery reference shows the pointer over
-# a light; REFERENCE-SCREENS §5, record `gadget-lights-hover.md`):
+# a light; docs/dev/reference-screens.md §5, record `gadget-lights-hover.md`):
 #   hover    the pointer is over the cluster: every light shows its symbol,
 #            x on close, - on minimise, + on zoom (Aqua HIG 2002, "Window
 #            controls"). In an inactive window the cluster lights up in colour
@@ -137,7 +137,7 @@ list gadget.close
   # menu-1 x73 y4-17 (disabled zoom): dip under the gloss, caustic near the bottom
   when disabled,inactive fill vertical stops 0 #e5e5e5 0.29 #d6d6d6 0.36 #dedede 0.5 #eaeaea 0.71 #fafafa 0.86 #e4e4e4 1 #c8c8c8
   unless disabled,inactive fill radial w/2 h/2+2 0 w/2 h/2+2 7.6 stops 0 #000000/0 0.45 #000000/0 1 chrome.close.edge
-  # Pressed: the gel darkens under the finger (no gallery reference; REFERENCE-SCREENS §5).
+  # Pressed: the gel darkens under the finger (no gallery reference; docs/dev/reference-screens.md §5).
   when pressed fill chrome.light.pressed
   # Hover or pressed: the light's symbol, dark and thin, on the drop's centre
   # pixel (7.5, 7.5 in the 15 x 15 box), so its strokes fall on whole pixels.
@@ -171,7 +171,7 @@ list gadget.minimize
   # menu-1 x73 y4-17 (disabled zoom): dip under the gloss, caustic near the bottom
   when disabled,inactive fill vertical stops 0 #e5e5e5 0.29 #d6d6d6 0.36 #dedede 0.5 #eaeaea 0.71 #fafafa 0.86 #e4e4e4 1 #c8c8c8
   unless disabled,inactive fill radial w/2 h/2+2 0 w/2 h/2+2 7.6 stops 0 #000000/0 0.45 #000000/0 1 chrome.minimize.edge
-  # Pressed: the gel darkens under the finger (no gallery reference; REFERENCE-SCREENS §5).
+  # Pressed: the gel darkens under the finger (no gallery reference; docs/dev/reference-screens.md §5).
   when pressed fill chrome.light.pressed
   # Hover or pressed: the light's symbol, dark and thin, on the drop's centre
   # pixel (7.5, 7.5 in the 15 x 15 box), so its strokes fall on whole pixels.
@@ -204,7 +204,7 @@ list gadget.zoom
   # menu-1 x73 y4-17 (disabled zoom): dip under the gloss, caustic near the bottom
   when disabled,inactive fill vertical stops 0 #e5e5e5 0.29 #d6d6d6 0.36 #dedede 0.5 #eaeaea 0.71 #fafafa 0.86 #e4e4e4 1 #c8c8c8
   unless disabled,inactive fill radial w/2 h/2+2 0 w/2 h/2+2 7.6 stops 0 #000000/0 0.45 #000000/0 1 chrome.zoom.edge
-  # Pressed: the gel darkens under the finger (no gallery reference; REFERENCE-SCREENS §5).
+  # Pressed: the gel darkens under the finger (no gallery reference; docs/dev/reference-screens.md §5).
   when pressed fill chrome.light.pressed
   # Hover or pressed: the light's symbol, dark and thin, on the drop's centre
   # pixel (7.5, 7.5 in the 15 x 15 box), so its strokes fall on whole pixels.
@@ -370,7 +370,7 @@ list prefs.toolbar.divider
 end
 
 # A sheet: the panel that hangs from the title bar. No gallery reference
-# (REFERENCE-SCREENS §5): composed from verified parts, the body pinstripe
+# (docs/dev/reference-screens.md §5): composed from verified parts, the body pinstripe
 # and the window's shadow tone; the window body under it dims ($progress).
 list sheet
   rect 0 0 w h
@@ -416,7 +416,7 @@ end
 # measured down font-1 columns x18 (close, zoom) and x36 (disabled):
 # interior f9 da bd d0 e8 fc ff ff over a 2-row bottom rim. The active
 # (key panel) look has no gallery reference: it is the large light's
-# verified colours, scaled (REFERENCE-SCREENS §5).
+# verified colours, scaled (docs/dev/reference-screens.md §5).
 list gadget.utility.close
   ellipse 0 0 w h
   unless active,disabled shadow #000000/0.2 0 1 1
@@ -443,7 +443,7 @@ end
 # measured down font-1 columns x18 (close, zoom) and x36 (disabled):
 # interior f9 da bd d0 e8 fc ff ff over a 2-row bottom rim. The active
 # (key panel) look has no gallery reference: it is the large light's
-# verified colours, scaled (REFERENCE-SCREENS §5).
+# verified colours, scaled (docs/dev/reference-screens.md §5).
 list gadget.utility.minimize
   ellipse 0 0 w h
   unless active,disabled shadow #000000/0.2 0 1 1
@@ -470,7 +470,7 @@ end
 # measured down font-1 columns x18 (close, zoom) and x36 (disabled):
 # interior f9 da bd d0 e8 fc ff ff over a 2-row bottom rim. The active
 # (key panel) look has no gallery reference: it is the large light's
-# verified colours, scaled (REFERENCE-SCREENS §5).
+# verified colours, scaled (docs/dev/reference-screens.md §5).
 list gadget.utility.zoom
   ellipse 0 0 w h
   unless active,disabled shadow #000000/0.2 0 1 1

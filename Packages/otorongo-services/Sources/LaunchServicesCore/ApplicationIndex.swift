@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Every application there is to launch (PHASE4 S3.3): bundles in the
+// Every application there is to launch (docs/desktop/services.md §4.4): bundles in the
 // application folders, then ports' desktop entries in the data directories.
 // Where two have one identifier, the first found is the one.
 

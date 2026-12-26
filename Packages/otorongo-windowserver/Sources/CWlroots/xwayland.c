@@ -109,9 +109,10 @@ const char *tw_xsurface_title(const struct wlr_xwayland_surface *s) { return s->
 const char *tw_xsurface_class(const struct wlr_xwayland_surface *s) { return s->class; }
 const char *tw_xsurface_instance(const struct wlr_xwayland_surface *s) { return s->instance; }
 /* wlroots takes the pid from the X server's resource extension, which asks the socket's peer credentials: the X server on
- * FreeBSD does not fill the pid in (D4: kcalc under Xwayland in the AbyssBSD guest, pid 0). The window's own _NET_WM_PID is
- * then read over a connection of ours to the same server. It is the client's claim and nothing more; whoever relies on the
- * pid compares it with the pid the kernel names for the connection that registered the menus (dbus-bridge does). */
+ * FreeBSD does not fill the pid in (docs/dev/platforms.md §4.4: kcalc under Xwayland has pid 0). The window's own
+ * _NET_WM_PID is then read over a connection of ours to the same server. It is the client's claim and nothing more;
+ * whoever relies on the pid compares it with the pid the kernel names for the connection that registered the menus
+ * (dbus-bridge does). */
 static pid_t claimed_pid(uint32_t window) {
     static xcb_connection_t *connection;
     static bool tried;

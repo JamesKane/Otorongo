@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSStepper (PHASE5 T2), drawn with Appearance's `stepper` (15×24; timedate-1).
+// NSStepper (docs/frameworks/appkit-controls.md §2), drawn with Appearance's `stepper` (15×24;
+// timedate-1).
 // The upper half steps up and the lower half down; held, it repeats.
 // `pressed` darkens the whole part: the reference has no half-pressed look.
 

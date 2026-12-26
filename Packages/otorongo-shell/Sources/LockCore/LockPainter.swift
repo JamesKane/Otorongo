@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The lock screen's picture (PHASE6 S3): the desktop dimmed, and a panel of
-// Aqua's pinstripe with our mark, the person's name and a field that shows
-// dots. Composed: no Jaguar reference shows a lock (REFERENCE-SCREENS §5).
-// Drawn with y up, as CoreGraphics does.
+// The lock screen's picture (docs/desktop/session.md §7.1): the desktop dimmed,
+// and a panel of Aqua's pinstripe with our mark, the person's name and a field
+// that shows dots. Composed: no Jaguar reference shows a lock
+// (docs/dev/reference-screens.md §5). Drawn with y up, as CoreGraphics does.
 
 @_spi(Otorongo) import Appearance
 @_spi(Otorongo) import CoreGraphics

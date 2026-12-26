@@ -33,4 +33,4 @@ if command -v gtk-update-icon-cache >/dev/null 2>&1; then
 fi
 echo "installed: $PREFIX/share/themes/Otorongo-Aqua, $PREFIX/share/icons/Otorongo"
 echo "to use:    copy $PREFIX/share/otorongo/foreign/settings.ini to ~/.config/gtk-3.0/ and ~/.config/gtk-4.0/,"
-echo "           and set XCURSOR_THEME=Otorongo XCURSOR_PATH=$PREFIX/share/icons (see docs/FOREIGN-THEME.md)"
+echo "           and set XCURSOR_THEME=Otorongo XCURSOR_PATH=$PREFIX/share/icons (see docs/desktop/foreign-apps.md §5)"

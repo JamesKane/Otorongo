@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The notification banners (PHASE4 S7.N): the cards' layout and stacking as
-// pure rules, the window that follows them, what a click says, and the
-// stack's golden. The look is composed (refcheck/notification-banner-
+// The notification banners (docs/desktop/shell.md §1.1): the cards' layout and
+// stacking as pure rules, the window that follows them, what a click says, and
+// the stack's golden. The look is composed (refcheck/notification-banner-
 // composed.md), so the golden freezes it; it judges nothing.
 
 import Testing

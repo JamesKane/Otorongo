@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The live reference-check path for AppKit windows (PHASE3 P3.10):
+// The live reference-check path for AppKit windows (docs/dev/build-and-test.md §6):
 // `oto-livescene --app` starts RefCheckApp against its in-process WindowServer,
 // places the window at the reference's frame and captures. The reference
 // check itself is `otorongo-refcheck scene refcheck/scenes/aboutgui-appkit.plist`
@@ -48,7 +48,7 @@ extension Sessions {
         #expect(px(157, 345).r < 250, "shadow under the panel \(px(157, 345))")
     }
 
-    /// PHASE5 T3: an alert as a sheet under the real WindowServer hangs centred under the
+    /// docs/frameworks/appkit-windows.md §3: an alert as a sheet under the real WindowServer hangs centred under the
     /// parent's title bar (`otorongo-window-v1`), in front of it. Without the protocol it
     /// would be placed by the cascade, elsewhere, and the parent's white would show here.
     @Test func aSheetHangsUnderItsParentsTitleBar() throws {

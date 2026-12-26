@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // NSRunningApplication (Apple's declarations; 10.6 in Apple's numbering):
-// one running application, as the workspace knows it (PHASE4 S5.5).
+// one running application, as the workspace knows it (docs/frameworks/appkit-exchange.md §4.1).
 //
-// **Not as on a Mac** (PHASE4 §12, S5.5):
+// **Not as on a Mac** (docs/frameworks/appkit-exchange.md §4.1):
 // - another application can't be activated, hidden or shown from here:
 //   those return false. The WindowServer lets the one in front hand the
-//   front on (S3.0), but nothing yet carries that to the other.
+//   front on, but nothing yet carries that to the other.
 // - no key-value observing, no `icon`, `launchDate` or
 //   `executableArchitecture`.
 // - `forceTerminate()` ends the one process; an application made of several

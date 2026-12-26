@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Dock's view of the Trash (PHASE4 S5.6): a volume that hangs leaves the
-// others to be told of.
+// The Dock's view of the Trash (docs/desktop/shell.md §4.7): a volume that
+// hangs leaves the others to be told of.
 
 import Foundation
 import Testing

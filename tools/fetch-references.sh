@@ -2,9 +2,9 @@
 # SPDX-License-Identifier: BSD-2-Clause
 #
 # Fetch the Guidebook Gallery Mac OS X 10.2 reference screenshots
-# (docs/REFERENCE-SCREENS.md) into a local cache, never into the repo.
+# (docs/dev/reference-screens.md) into a local cache, never into the repo.
 # The images are Apple's software as shown on guidebookgallery.org: references
-# only, never committed, shipped or traced (REFERENCE-SCREENS §3).
+# only, never committed, shipped or traced (docs/dev/reference-screens.md §3).
 #
 #   tools/fetch-references.sh            fetch what is missing, then write the manifest
 #   tools/fetch-references.sh --manifest rewrite the manifest from the cache only
@@ -23,7 +23,7 @@ UA="Mozilla/5.0 (compatible; reference-fetcher)"
 
 # ref-id  path (relative to BASE). Multi-view images list each view.
 # The installer's shots are AbyssBSD's installer's references, not Otorongo's
-# (REFERENCE-SCREENS §4.6); copying-* also gives the progress bar.
+# (docs/dev/reference-screens.md §4.6); copying-* also gives the progress bar.
 LIST='
 empty            pics/gui/desktop/empty/macosx102.png
 full             pics/gui/desktop/full/macosx102.png

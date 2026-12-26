@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# Start an Otorongo session: loginwindow with the session's components, as installed (ADR-0008).
+# Start an Otorongo session: loginwindow with the session's components, as installed (docs/dev/packaging.md §5).
 #
 #   otorongo-session            ask who is logging in (the greeter), on the display
 #   OTO_AUTOLOGIN=1 otorongo-session     log in the current user at once (development, kiosks)

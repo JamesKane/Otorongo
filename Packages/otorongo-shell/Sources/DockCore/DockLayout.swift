@@ -180,7 +180,8 @@ package struct DockLayout: Equatable, Sendable {
 }
 
 
-/// The hop of a tile whose application is starting (PHASE6 S5): it jumps and lands again and again until the
+/// The hop of a tile whose application is starting
+/// (docs/desktop/shell.md §4.3): it jumps and lands again and again until the
 /// application is up, or `giveUp` seconds pass. Composed from memory of the behaviour, not from a reference.
 package enum DockBounce {
     /// One hop, up and down.

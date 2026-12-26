@@ -2,7 +2,7 @@
 #
 # The images the GTK theme's CSS refers to, each drawn by Appearance from one Aqua part:
 #   file <TAB> part <TAB> states (comma list, - none) <TAB> WxH <TAB> parameters (k=v,k=v or -)
-# `@name` parts are compositions made by otorongo-foreign (tools/foreign/README in docs/FOREIGN-THEME.md).
+# `@name` parts are compositions made by otorongo-foreign (docs/desktop/foreign-apps.md §5.3).
 # tools/foreign/build-gtk-theme.sh renders this file; ForeignThemeTests checks that both CSS files
 # only name files listed here.
 button.png	button	-	60x23	-

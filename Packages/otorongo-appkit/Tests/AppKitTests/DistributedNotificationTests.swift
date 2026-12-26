@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `DistributedNotificationCenter` (PHASE4 S4.3), against a stand-in for
+// `DistributedNotificationCenter` (docs/desktop/services.md §4.3), against a stand-in for
 // `notifyd` that keeps what it is sent and sends back every post it is
 // watched for. Observers and calls are as Mac code writes them, but for
 // `#selector`.

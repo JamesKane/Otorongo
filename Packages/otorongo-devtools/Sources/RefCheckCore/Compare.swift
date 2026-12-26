@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The comparison engine (PHASE1 P1.16, REFERENCE-SCREENS §2 step 4):
+// The comparison engine (docs/dev/reference-screens.md §2 step 4):
 //  - geometry: edges along chosen scan lines, in both images, paired, with
 //    their pixel deltas;
 //  - colour: OKLab ΔE at chosen sample points;
@@ -65,7 +65,7 @@ package struct ScanLine: Equatable, Sendable {
 }
 
 /// A region where differences have been reviewed and accepted as a recorded
-/// deviation (REFERENCE-SCREENS §2 step 4–5): `record` names the refcheck
+/// deviation (docs/dev/reference-screens.md §2 step 4–5): `record` names the refcheck
 /// record whose Deviations section accepts it, `because` says what it is.
 /// A difference counts as accepted only if it lies wholly inside the rect.
 package struct Acceptance: Equatable, Sendable {

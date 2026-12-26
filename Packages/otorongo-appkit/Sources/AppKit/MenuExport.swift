@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The application's service over MenuWire (PHASE3 P3.6, SERVICES-IPC-BUNDLES
-// §4), which every launched application has, with a main menu or without: it
-// takes quit and reopen, and publishes the main menu: the menu bar (SystemUIServer, Phase 4) and scripts (`otomenu`) ask
-// the application itself what its menus are, whether each item can be
-// chosen now, and to choose one, over a MenuWire service named
-// `menus.<bundle id>.<pid>`, checked in with `bootstrapd` (or listening in
-// the runtime directory when there is none). Each window tells the
-// WindowServer that name through `otorongo-menu-v1`, so the bar knows whom
-// to ask when the window comes to the front.
+// The application's service over MenuWire (docs/frameworks/appkit.md §3.7,
+// docs/desktop/services.md §4.1), which every launched application has, with a
+// main menu or without: it takes quit and reopen, and publishes the main menu:
+// the menu bar (SystemUIServer) and scripts (`otomenu`) ask the application
+// itself what its menus are, whether each item can be chosen now, and to choose
+// one, over a MenuWire service named `menus.<bundle id>.<pid>`, checked in with
+// `bootstrapd` (or listening in the runtime directory when there is none). Each
+// window tells the WindowServer that name through `otorongo-menu-v1`, so the bar
+// knows whom to ask when the window comes to the front.
 //
 // Every item is a command whose verb is its action's selector name, with
 // `#2`, `#3`… for further items sharing it. **A verb stays on its item**: a

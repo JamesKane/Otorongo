@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Finder's tile (PHASE4 S5.6): first, and neither removed nor quit.
+// The Finder's tile (docs/desktop/shell.md §4.1): first, and neither removed
+// nor quit.
 
 import Testing
 @testable import DockCore

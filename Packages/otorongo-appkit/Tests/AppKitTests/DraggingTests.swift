@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Drag and drop within the application (PHASE4 S5.5), followed from its own
+// Drag and drop within the application (docs/frameworks/appkit-exchange.md §2), followed from its own
 // mouse events.
 
 import Foundation

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A GTK application's menus, read as our vocabulary (PHASE4 S6.2). Adapted
+// A GTK application's menus, read as our vocabulary (docs/desktop/foreign-apps.md §3.4). Adapted
 // from ADE's GtkMenus (AbyssBSD desktop/de/dbusmenus, e329b0c2^). Pure: D-Bus
 // values in, a `MenuBarModel` out, so every rule is tested without a socket.
 //

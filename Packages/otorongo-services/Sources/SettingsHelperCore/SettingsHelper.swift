@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `settings-helper`'s decision (PHASE6 P6.0b): who may ask, and what is done.
+// `settings-helper`'s decision (docs/desktop/session.md §9): who may ask, and what is done.
 // The helper runs as root, so it checks the caller on *every* request, from the
 // identity the kernel reports for the connection (never from anything the
 // caller sends), and applies only plans that decode as a closed `SettingsPlan`.
@@ -23,7 +23,7 @@ public protocol PlanExecutor: Sendable {
     func apply(_ plan: SettingsPlan) throws
 }
 
-/// Who may ask: root, or a member of `wheel` (the padlock's rule: PHASE6 §3 P6.0b).
+/// Who may ask: root, or a member of `wheel` (the padlock's rule: docs/desktop/applications.md §7.3).
 public struct CallerPolicy: Sendable {
     /// Whether a user id belongs to `wheel`; asked afresh for every request.
     public var isWheelMember: @Sendable (UInt32) -> Bool

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What `lsd` does with a request (PHASE4 S3.3). The caller has been checked:
+// What `lsd` does with a request (docs/desktop/services.md §4.4). The caller has been checked:
 // only the session's user reaches here.
 
 @_spi(Otorongo) import OtoIPC

@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The seat: pointer, keyboard and touch, focus, and the pointer's picture
-// (PHASE2 P2.6). From ADE (e329b0c2^/381a0bc4, undertow Seat.swift),
-// relicensed BSD-2-Clause by the owner, without islands, shoals, agents,
-// Ebb, the keybind table file or the rc.conf keymap translation.
+// (docs/desktop/windowserver.md §7). From ADE (e329b0c2^/381a0bc4, undertow
+// Seat.swift), relicensed BSD-2-Clause by the owner, without islands, shoals,
+// agents, Ebb, the keybind table file or the rc.conf keymap translation.
 //
 // The pointer's position is ours (layout points); hit-testing walks popups,
 // then windows front to back, each window's frame before the window under
@@ -34,7 +34,7 @@ package final class Seat {
     private var capabilities: UInt32 = 0
     private let keyboardDefaults: UserDefaults?
 
-    // MARK: Hooks the shell answers (Phase 4); nil: the WindowServer's own
+    // MARK: Hooks the shell answers; nil: the WindowServer's own
 
     /// ⌥⌘-Esc: Force Quit, sent to the shell with the frontmost app's client.
     package var onForceQuit: ((OpaquePointer?) -> Void)?
@@ -114,7 +114,7 @@ package final class Seat {
         // connects. Were the capabilities offered only when a device first
         // appears, the first keys of a keyboard plugged in later (a virtual
         // one, a USB one) would reach a client that has not yet asked for its
-        // wl_keyboard, and be lost (PHASE3 P3.9: the jail's sample tests).
+        // wl_keyboard, and be lost (docs/desktop/windowserver.md §7.1).
         addCapability(UInt32(WL_SEAT_CAPABILITY_POINTER.rawValue) | UInt32(WL_SEAT_CAPABILITY_KEYBOARD.rawValue))
 
         let me = unsafe Unmanaged.passUnretained(self).toOpaque()

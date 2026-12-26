@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-texteditscene: a TextEdit window showing what the `texteditor`
-// reference shows, for otorongo-refcheck's live scenes (PHASE5 T4). A
+// reference shows, for otorongo-refcheck's live scenes (docs/desktop/applications.md §2). A
 // development tool, not part of the product.
 //
 //   oto-texteditscene --scene reference

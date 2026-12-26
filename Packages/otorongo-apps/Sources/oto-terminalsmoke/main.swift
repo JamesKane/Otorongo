@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// oto-terminalsmoke: Terminal's exit criterion without a window (PHASE5 T5):
+// oto-terminalsmoke: Terminal's emulation without a window (docs/desktop/applications.md §3.2):
 // `vi` and `top` run on a pty through the real session and emulator, and what
 // is on the screen is checked. Run by tools/smoke/terminal.sh on Linux and in
 // the FreeBSD jail, where the programs differ (nvi, FreeBSD's top).

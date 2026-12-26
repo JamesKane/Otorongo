@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// IdleWatch: the compositor's idle notification (PHASE6 S3), `ext-idle-notify-v1`
-// (ADR-0004: a standard protocol, offered to every client). The WindowServer
+// IdleWatch: the compositor's idle notification (docs/desktop/session.md §7.2), `ext-idle-notify-v1`
+// (docs/desktop/windowserver.md §4.3: a standard protocol, offered to every client). The WindowServer
 // counts every key, motion and button as activity and, while a visible surface
 // inhibits idling (a video, a presentation), tells nobody the session is idle.
 // A watch asks to be told when the seat has had no input for `seconds`, and

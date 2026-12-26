@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// SystemUIServer: the menu bar (PHASE4 S2.5). loginwindow starts it as a
+// SystemUIServer: the menu bar (docs/desktop/shell.md §3). loginwindow starts it as a
 // shell process and a service (`--shell-service
 // com.otorongo.SystemUIServer=PATH`): it takes the privileged connection it
 // is handed (`WAYLAND_SOCKET`) and claims that name through its grant. The
-// menu extras will talk to it there (S2.6); nothing is served yet.
+// menu extras talk to it there (docs/desktop/shell.md §3.7).
 //
 // It exits if it can't be the bar, so that loginwindow hears of it, and when
 // the WindowServer goes. With OTO_MENUBAR_TRACE=1 it writes a line to
@@ -36,8 +36,7 @@ let tracing = ProcessInfo.processInfo.environment["OTO_MENUBAR_TRACE"] == "1"
 
 /// Start the menu extras' helpers: those OTO_MENUBAR_EXTRAS names (paths
 /// separated by ":", none when empty), else the ones built beside this. A
-/// helper that dies takes its item with it and is not started again (until
-/// Launch Services can, S3).
+/// helper that dies takes its item with it and is not started again.
 func startExtras() {
     let named = ProcessInfo.processInfo.environment["OTO_MENUBAR_EXTRAS"]
     var paths = named?.split(separator: ":").map(String.init) ?? []
@@ -46,7 +45,7 @@ func startExtras() {
         paths = ["oto-menuextra-volume", "oto-menuextra-clock"].map { beside + "/" + $0 }
     }
     for path in paths where FileManager.default.isExecutableFile(atPath: path) {
-        // Detached: it gets no privileged connection and no grant (D7).
+        // Detached: it gets no privileged connection and no grant.
         do { try Spawn.detached([path]) } catch {
             FileHandle.standardError.write(Data("SystemUIServer: \(path): \(error)\n".utf8))
         }
@@ -181,7 +180,7 @@ func startExtras() {
         MainActor.assumeIsolated { bar.keyEquivalent(keysym: keysym, modifiers: modifiers) }
     }
     shell.takeKeyEquivalents()
-    // The Force Quit window is S3's.
+    // There is no Force Quit window (docs/desktop/shell.md §7).
     shell.onForceQuitRequested = { _ in trace("force quit asked for; its window is not here yet") }
 
     extras.serve(registration)

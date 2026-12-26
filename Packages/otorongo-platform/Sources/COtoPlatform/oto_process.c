@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * The process list (PHASE5 T7, Activity Monitor). See oto_platform.h.
+ * The process list (docs/desktop/applications.md §5, Activity Monitor). See oto_platform.h.
  *
  * Linux: /proc/<pid>/stat and status, read as bytes. The command's name is
  * in parentheses in stat and may hold spaces and parentheses itself, so the

@@ -30,7 +30,7 @@ quick to load.
 
 The pass was tuned by eye for *style only* against the Jaguar icons in
 `menu-1` (Show All) and `empty` (Dock). Apple's artwork is never traced or
-sampled (REFERENCE-SCREENS §3).
+sampled (docs/dev/reference-screens.md §3).
 
 What is verified is each icon's **role, size and placement**:
 - System Preferences icons are 32×32 on an 81 px pitch (`menu-1`).
@@ -49,7 +49,7 @@ deviation: own artwork**.
   sources needed it: no warnings were raised.
 
 **Cursors are unchanged** (ADE's draw lists). No gallery reference shows a
-pointer, so they take the REFERENCE-SCREENS §5 route (Apple's 2002 *Aqua
+pointer, so they take the docs/dev/reference-screens.md §5 route (Apple's 2002 *Aqua
 HIG*, or captures from 10.2.8): **unverified, no-reference route**. Their
 goldens only guard against regressions.
 
@@ -84,20 +84,20 @@ goldens only guard against regressions.
 | `icon.document.small` | 16×16 | Tango 0.8.90 `scalable/mimetypes/text-x-generic.svg` + Aqua pass | `filemanager-2` (icon view), `empty` (desktop disk icon) | verified with deviation: own artwork (size, placement) |
 | `icon.application` | 32×32 | Tango 0.8.90 `scalable/mimetypes/application-x-executable.svg` + Aqua pass | `filemanager-2` (icon view), `empty` (desktop disk icon) | verified with deviation: own artwork (size, placement) |
 | `icon.disk` | 32×32 | Tango 0.8.90 `scalable/devices/drive-harddisk.svg` + Aqua pass | `filemanager-2` (icon view), `empty` (desktop disk icon) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.finder` | 48×48 | Tango 0.8.90 `scalable/apps/system-file-manager.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.browser` | 48×48 | Tango 0.8.90 `scalable/apps/internet-web-browser.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.mail` | 48×48 | Tango 0.8.90 `scalable/apps/internet-mail.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.music` | 48×48 | Tango 0.8.90 `scalable/mimetypes/audio-x-generic.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.prefs` | 48×48 | Tango 0.8.90 `scalable/categories/preferences-system.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.genericApp` | 48×48 | Tango 0.8.90 `scalable/mimetypes/application-x-executable.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.terminal` | 48×48 | Tango 0.8.90 `scalable/apps/utilities-terminal.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.textedit` | 48×48 | Tango 0.8.90 `scalable/apps/accessories-text-editor.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.grab` | 48×48 | Tango 0.8.90 `scalable/devices/camera-photo.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.activity` | 48×48 | Tango 0.8.90 `scalable/apps/utilities-system-monitor.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.diskutility` | 48×48 | Tango 0.8.90 `scalable/devices/drive-harddisk.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.systemprofiler` | 48×48 | Tango 0.8.90 `scalable/devices/computer.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.trash` | 48×48 | Tango 0.8.90 `scalable/places/user-trash.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
-| `dock.icon.trashFull` | 48×48 | Tango 0.8.90 `scalable/status/user-trash-full.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is Phase 4) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.finder` | 48×48 | Tango 0.8.90 `scalable/apps/system-file-manager.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.browser` | 48×48 | Tango 0.8.90 `scalable/apps/internet-web-browser.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.mail` | 48×48 | Tango 0.8.90 `scalable/apps/internet-mail.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.music` | 48×48 | Tango 0.8.90 `scalable/mimetypes/audio-x-generic.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.prefs` | 48×48 | Tango 0.8.90 `scalable/categories/preferences-system.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.genericApp` | 48×48 | Tango 0.8.90 `scalable/mimetypes/application-x-executable.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.terminal` | 48×48 | Tango 0.8.90 `scalable/apps/utilities-terminal.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.textedit` | 48×48 | Tango 0.8.90 `scalable/apps/accessories-text-editor.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.grab` | 48×48 | Tango 0.8.90 `scalable/devices/camera-photo.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.activity` | 48×48 | Tango 0.8.90 `scalable/apps/utilities-system-monitor.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.diskutility` | 48×48 | Tango 0.8.90 `scalable/devices/drive-harddisk.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.systemprofiler` | 48×48 | Tango 0.8.90 `scalable/devices/computer.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.trash` | 48×48 | Tango 0.8.90 `scalable/places/user-trash.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
+| `dock.icon.trashFull` | 48×48 | Tango 0.8.90 `scalable/status/user-trash-full.svg` + Aqua pass | `empty`, `applicationmanager-1` (Dock icons; magnification is the Dock's) | verified with deviation: own artwork (size, placement) |
 | `cursor.default` | 24×24 | ADE draw list (unchanged) | none in the gallery set | unverified: no-reference route |
 | `cursor.context-menu` | 24×24 | ADE draw list (unchanged) | none in the gallery set | unverified: no-reference route |
 | `cursor.help` | 24×24 | ADE draw list (unchanged) | none in the gallery set | unverified: no-reference route |

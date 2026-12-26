@@ -2,7 +2,7 @@
 //
 // LayerWindow: a surface fixed to the screen's edges (`wlr-layer-shell`),
 // what the menu bar and the Dock are made of. It is offered only on the
-// WindowServer's privileged connection (ADR-0004: a standard protocol).
+// WindowServer's privileged connection (docs/desktop/windowserver.md §4.3: a standard protocol).
 //
 // Written for Otorongo on `Surface`, from the protocol. An earlier header and
 // commit e3667b9 said it was adapted from ADE's `surface/LayerSurface.swift`

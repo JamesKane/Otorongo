@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // NSWorkspace between two AppKit programs, through the real WindowServer and
-// `lsd` (PHASE4 S5.5): one opens the other, hears it come, opens it again
+// `lsd` (docs/frameworks/appkit-exchange.md §4): one opens the other, hears it come, opens it again
 // and quits it.
 
 import Foundation

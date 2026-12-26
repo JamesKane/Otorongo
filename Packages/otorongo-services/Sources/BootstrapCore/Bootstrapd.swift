@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// bootstrapd: the session's name service (PHASE3 P3.7, SERVICES-IPC-BUNDLES
-// §2). New for Otorongo. The client side, and the protocol's description,
-// are OtoIPC's Bootstrap.swift.
+// bootstrapd: the session's name service (docs/desktop/services.md §2). New for
+// Otorongo. The client side, and the protocol's description, are OtoIPC's
+// Bootstrap.swift.
 //
 // One poll(2) loop over: the listening socket (mode 0600, in the runtime
 // directory), the control connection from `loginwindow`, and every
@@ -31,7 +31,7 @@
 //   start     {name}         a declared name was looked up and nobody holds
 //                            it or is about to
 //
-// **A service on its way** (PHASE4 S4.4): a name is expected while a granted
+// **A service on its way** (docs/desktop/services.md §2.6): a name is expected while a granted
 // connection for it is open, or from our `start` until the grant that
 // answers it. A look-up of an expected name is answered at once, like any
 // other: the client gets its end, and we keep the service's, which goes to
@@ -380,7 +380,7 @@ public final class Bootstrapd {
         if gone { drop(fd) }
     }
 
-    // MARK: - Foreign menus (PHASE4 S6.2)
+    // MARK: - Foreign menus (docs/desktop/services.md §2.5)
     //
     // `dbus-bridge` serves each GTK window's menus as a MenuWire service
     // under `ForeignMenuWire.address`, which ends in the GTK application's

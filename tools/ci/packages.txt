@@ -17,7 +17,7 @@ libepoll-shim
 wlroots020
 dejavu
 noto-basic
-# Phase 2: the WindowServer's runtime and test clients
+# The WindowServer's runtime and test clients
 libinput
 seatd
 libdrm

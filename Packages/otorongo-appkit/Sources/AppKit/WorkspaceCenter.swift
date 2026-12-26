@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What is behind NSWorkspace and NSRunningApplication (PHASE4 S5.5): the
+// What is behind NSWorkspace and NSRunningApplication (docs/frameworks/appkit-exchange.md §4): the
 // records of what runs, kept from the WindowServer's listing.
 //
 // - **When it changes.** Only when a listing is applied, on the

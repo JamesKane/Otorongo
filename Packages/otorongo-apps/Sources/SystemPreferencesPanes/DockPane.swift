@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Dock (PHASE6 S2). The gallery has no picture of it, so it is composed
-// (REFERENCE-SCREENS §5 step 3) from controls that passed their own checks, in
+// Dock (docs/desktop/applications.md §7.4). The gallery has no picture of it, so it is composed
+// (docs/dev/reference-screens.md §5 step 3) from controls that passed their own checks, in
 // General's rhythm: a right-aligned caption column and the controls beside it.
 //
 // What it sets is kept in the Dock's own preferences domain, `org.otorongo.dock`,

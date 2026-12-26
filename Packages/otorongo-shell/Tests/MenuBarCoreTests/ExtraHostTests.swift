@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The bar's side of the menu extras (PHASE4 S2.6).
+// The bar's side of the menu extras (docs/desktop/shell.md §3.7).
 
 import Testing
 import Foundation

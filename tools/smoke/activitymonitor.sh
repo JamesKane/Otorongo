@@ -1,8 +1,8 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE5 T7: Activity Monitor and Preview run in a real (headless) session
-# and, left alone for a while, stay up and use next to no CPU (the FreeBSD
+# Activity Monitor and Preview (docs/desktop/applications.md §5 and §4) run in a
+# real (headless) session and, left alone for a while, stay up and use next to no CPU (the FreeBSD
 # toolchain's run-loop waits and timers have spun a core before). Preview is
 # opened on a small GIF; Activity Monitor samples every 20 s.
 #

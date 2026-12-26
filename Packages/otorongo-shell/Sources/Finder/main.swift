@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Finder (PHASE4 S5.6). loginwindow starts it from `Finder.app` as a
-// shell process and a service (`--shell-service com.otorongo.Finder=PATH`).
+// The Finder (docs/desktop/shell.md §5). loginwindow starts it from
+// `Finder.app` as a shell process and a service (`--shell-service
+// com.otorongo.Finder=PATH`).
 //
 // **Two connections** (Proposed). Its windows are on the ordinary one, so
 // that it is an application like any other. The desktop's surface, behind

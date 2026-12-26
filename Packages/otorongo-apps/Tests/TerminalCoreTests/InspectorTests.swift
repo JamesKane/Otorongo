@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Terminal's inspector and preferences (PHASE6 S5): the models as values, the
+// Terminal's inspector and preferences (docs/desktop/applications.md §3.5, §3.6): the models as values, the
 // panels through the responder chain's own `sendAction`.
 
 @_spi(Otorongo) import AppKit

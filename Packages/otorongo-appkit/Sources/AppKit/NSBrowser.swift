@@ -1,10 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSBrowser (PHASE5 T2): Jaguar's column view. Each column is a list of 18-px
-// rows, 190 px wide, with a 15-px scroller channel at its right (`browser.*`
-// and `scrolltrack.disabled`, verified: filemanager-5, filemanager-7, openfile).
-// A selected row is blue (`#bfd8fa`) in the column that has the keys and grey
-// in the columns before it; an item with contents has an arrow at its right.
+// NSBrowser (docs/frameworks/appkit-controls.md §6): Jaguar's column view. Each
+// column is a list of 18-px rows, 190 px wide, with a 15-px scroller channel at its
+// right (`browser.*` and `scrolltrack.disabled`, verified: filemanager-5,
+// filemanager-7, openfile). A selected row is blue (`#bfd8fa`) in the column that
+// has the keys and grey in the columns before it; an item with contents has an
+// arrow at its right.
 //
 // The data comes from the item-based delegate (10.6's): the children of an
 // item, whether one is a leaf, and what to show for it. Not built: the

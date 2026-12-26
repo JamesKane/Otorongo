@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // otorongo-refcheck: compare Otorongo's renders with the Jaguar references
-// (PHASE1 P1.16, REFERENCE-SCREENS §2). See refcheck/README.md.
+// (docs/dev/reference-screens.md §2). See refcheck/README.md.
 
 import Foundation
 import RefCheckCore
@@ -111,7 +111,7 @@ func gitHash(_ root: URL) -> String {
     return d.terminationStatus == 0 && status.isEmpty ? s : s + "+dirty"
 }
 
-/// A screen the real WindowServer makes (PHASE2 P2.12): `oto-livescene`,
+/// A screen the real WindowServer makes (docs/desktop/windowserver.md §9): `oto-livescene`,
 /// from `OTO_LIVESCENE` or the windowserver package's debug build.
 func liveScene(_ live: SceneRecipe.Live, width: Int, height: Int, desktop: RGB) throws -> Raster {
     let exe = ProcessInfo.processInfo.environment["OTO_LIVESCENE"].flatMap { $0.isEmpty ? nil : $0 }

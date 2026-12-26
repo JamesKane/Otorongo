@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Sheets (PHASE5 T3), from Apple's public pages for `beginSheet`, `endSheet`,
+// Sheets (docs/frameworks/appkit-windows.md §3), from Apple's public pages for `beginSheet`, `endSheet`,
 // `attachedSheet`, `sheetParent` and `isSheet`. A sheet is a window that
 // hangs from the title bar of another, which it blocks until the sheet ends;
 // its completion handler hears the response.
@@ -9,13 +9,13 @@
 // WindowServer: the sheet is held under the parent's title bar, in front, and
 // moves with it) the backend says so; where it doesn't, AppKit places the
 // sheet by hints and follows the parent's moves as well as a client can, and
-// the sheet is an ordinary window to the system (ADR-0004: an optional
+// the sheet is an ordinary window to the system (docs/desktop/windowserver.md §4.3: an optional
 // enhancement).
 //
 // A sheet is drawn with no title bar (a titled window loses it while it is a
 // sheet), on the pinstripe, with a grey rim at the sides and below.
 // **Unverified:** the whole look (the gallery has no sheet:
-// REFERENCE-SCREENS §5), the rim's grey, and the slide: the sheet appears
+// docs/dev/reference-screens.md §5), the rim's grey, and the slide: the sheet appears
 // and goes at once. **Not here:** a sheet on a sheet runs in order (a second
 // waits for the first, as Apple's page says), but a modal loop under a
 // sheet isn't tested; and the parent is blocked by dropping its pointer and

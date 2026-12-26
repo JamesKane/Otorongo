@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSColorWell (PHASE5 T2): a bevelled square holding a colour. Composed from
+// NSColorWell (docs/frameworks/appkit-controls.md §2): a bevelled square holding a colour. Composed from
 // the push button's bezel and a swatch inset in it; **unverified** (the
-// gallery has no colour well: REFERENCE-SCREENS §5). A click makes it
-// active, as Cocoa's, and an active well tells the colour panel (T3) when
-// that exists; until then `activate(_:)` and `color` are the whole of it.
+// gallery has no colour well: docs/dev/reference-screens.md §5). A click makes it
+// active, as Cocoa's, and shows the colour panel; an active well takes the
+// colour the panel chooses.
 
 @_spi(Otorongo) internal import Appearance
 

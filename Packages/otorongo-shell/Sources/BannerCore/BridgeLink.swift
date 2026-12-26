@@ -1,13 +1,15 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The banner's connection to `dbus-bridge` (PHASE4 S7.N): looked up through
-// bootstrapd at the bridge's own name, `hello`, then the bridge's posts and
-// closes in and the person's reports out (OtoIPC's NotificationWire).
+// The banner's connection to `dbus-bridge` (docs/desktop/foreign-apps.md §3.5):
+// looked up through bootstrapd at the bridge's own name, `hello`, then the
+// bridge's posts and closes in and the person's reports out (OtoIPC's
+// NotificationWire).
 //
 // The banner makes the connection, so the bridge never looks anything up or
 // waits for a banner. If the bridge goes (or never comes), the banner ends
 // and `loginwindow` starts it again: no timer here, since a timer and a
-// waiting run loop spin a processor on FreeBSD's toolchain (HANDOFF S2.8).
+// waiting run loop spin a processor on FreeBSD's toolchain
+// (docs/dev/engineering.md §10.2).
 
 import Foundation
 @_spi(Otorongo) import AppKit

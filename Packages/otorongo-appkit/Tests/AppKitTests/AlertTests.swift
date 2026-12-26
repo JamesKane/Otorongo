@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSAlert and the modal loop under it (PHASE4 S5). The loop is run for real,
-// and ended by a zero-delay timer that acts as the person would, so each test
-// takes a few milliseconds.
+// NSAlert and the modal loop under it (docs/frameworks/appkit-windows.md §9, §4). The loop is run
+// for real, and ended by a zero-delay timer that acts as the person would, so each test takes a few
+// milliseconds.
 
 import Foundation
 import Testing

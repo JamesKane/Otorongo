@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Folders that say when they change (PHASE6 S5), in place of reading their
+// Folders that say when they change (docs/desktop/shell.md §5.11), in place of reading their
 // modification times every two seconds. inotify beneath on Linux, kqueue on
 // FreeBSD (oto_watch.c). One descriptor serves all the folders; it can be
 // polled, so a run loop sleeps until something happens.

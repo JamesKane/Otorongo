@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// PHASE5 T3: sheets, and the open and save panels.
+// docs/frameworks/appkit-windows.md §3, §10: sheets, and the open and save panels.
 
 import Foundation
 import Testing

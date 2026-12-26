@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Locking the screen when the session has been idle (PHASE6 S3). The setting is Screen Effects' (its
-// Activation tab): the time until the effect starts, and whether waking it asks for the account's password.
-// The effects are not built, so what starts at that time is the screen lock; and it starts only when the
-// password is asked for, since an idle screen with no password to ask has nothing to guard.
+// Locking the screen when the session has been idle (docs/desktop/shell.md §3.8). The setting is Screen
+// Effects' (its Activation tab): the time until the effect starts, and whether waking it asks for the
+// account's password. The effects are not built, so what starts at that time is the screen lock; and it
+// starts only when the password is asked for, since an idle screen with no password to ask has nothing to
+// guard.
 //
 // The pane keeps its settings in the `org.otorongo.screensaver` domain, a property list in the user's
 // configuration folder like the Dock's. It is read here as bytes, not through a cached `UserDefaults`, since

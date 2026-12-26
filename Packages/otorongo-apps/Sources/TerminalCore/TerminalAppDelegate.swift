@@ -2,7 +2,7 @@
 //
 // Terminal's one application object: it builds the menu, opens a window with
 // the user's shell, opens another for New Shell and quits when the last
-// window closes (PHASE5 T5).
+// window closes (docs/desktop/applications.md §3).
 
 import AppKit
 import Foundation

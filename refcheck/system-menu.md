@@ -1,7 +1,7 @@
 # refcheck: the system menu (where Jaguar's Apple menu is)
 
-- Verdict: **composed, not verified** (REFERENCE-SCREENS §5, step 3)
-- Date: 2026-11-30 (PHASE4 S2.9)
+- Verdict: **composed, not verified** (docs/dev/reference-screens.md §5, step 3)
+- Date: 2026-11-30 (docs/desktop/shell.md §3.2)
 - Render: `oto-barshot system` (the real `MenuBar` and `MenuTracker`, drawn
   offscreen); not kept in the tree
 
@@ -14,7 +14,7 @@
 | 3. Composed from verified parts | Done: `menubar`, `menubar.highlight`, `menu`, `menu.highlight`, `menu.separator`, `menu.submenu`, with the metrics `menu-open-live@full` passes |
 
 `menubar.system` is Otorongo's **placeholder mark**; the owner supplies or
-approves one (PHASE4 P4.0e).
+approves one (docs/desktop/shell.md §3.1).
 
 ## What was reviewed against `full`
 

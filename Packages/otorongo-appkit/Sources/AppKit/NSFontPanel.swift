@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The font panel (PHASE5 T3): three lists (collection is left out; families,
+// The font panel (docs/frameworks/appkit-windows.md §11): three lists (collection is left out; families,
 // faces, sizes), a size field and a preview of the chosen font. Choosing sets
 // the font manager's request and sends `changeFont:` as the menus do, so the
 // text view that has the keyboard converts its own font

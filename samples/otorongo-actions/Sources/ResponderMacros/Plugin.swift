@@ -6,7 +6,7 @@ import SwiftSyntaxMacros
 
 /// `@Responder` on a class: every method marked `@IBAction` gets an entry in a
 /// generated `_otoActions` table, natively. On Apple platforms `@IBAction`
-/// already implies `@objc` (spike c), so the ObjC runtime does the dispatch
+/// already implies `@objc` (docs/frameworks/overview.md §2.8), so the ObjC runtime does the dispatch
 /// and no table is generated.
 ///
 /// The table is an `override class var` that merges the superclass's, so a

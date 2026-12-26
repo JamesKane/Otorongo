@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Energy Saver (PHASE6 S2), laid out from the references `power-1` and
+// Energy Saver (docs/desktop/applications.md §7.4), laid out from the references `power-1` and
 // `power-2`: how long the computer and the display stay awake with no use,
 // whether the disk may sleep and whether the machine restarts after a power
 // failure. There is no power control behind it yet: the choices are the

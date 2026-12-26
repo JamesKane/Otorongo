@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the person does to files (PHASE4 S5.6), from the menus, from a
-// dragged file's drop and from a name typed over: all of it comes through
-// here, and is done by FileOperations and Trash.
+// What the person does to files (docs/desktop/shell.md §5.7), from the menus,
+// from a dragged file's drop and from a name typed over: all of it comes
+// through here, and is done by FileOperations and Trash.
 //
 // What has no folder of its own to change in is left alone: a disk, and a
 // port among the applications, whose entry is the system's.

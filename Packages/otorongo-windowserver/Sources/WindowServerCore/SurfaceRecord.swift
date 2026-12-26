@@ -9,12 +9,13 @@
 // texture wraps the shm memory), but under GLES it is an upload, and C2's
 // flooders, committing as fast as they can on surfaces nobody draws, made
 // dispatch overrun the frame: 216 of 600 flips missed and the healthy client
-// starved (P2.13). So the compositor has no renderer. Without one, wlroots
-// keeps a committed buffer only while the commit event runs, so the record
-// takes its own lock on it then (and gives it back, which releases it to the
-// client, when the next buffer replaces it), and gathers the damage. The
-// scene asks for the texture as it latches a frame: a surface is uploaded at
-// most once a frame, only where it changed, and only if something draws it.
+// starved (docs/desktop/windowserver.md §3.3). So the compositor has no
+// renderer. Without one, wlroots keeps a committed buffer only while the commit
+// event runs, so the record takes its own lock on it then (and gives it back,
+// which releases it to the client, when the next buffer replaces it), and
+// gathers the damage. The scene asks for the texture as it latches a frame: a
+// surface is uploaded at most once a frame, only where it changed, and only if
+// something draws it.
 
 import CWlroots
 

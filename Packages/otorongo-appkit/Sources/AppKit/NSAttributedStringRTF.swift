@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// RTF for attributed strings (PHASE5 T4): `init?(rtf:)` and `rtf(from:)`,
+// RTF for attributed strings (docs/frameworks/appkit-text.md §9): `init?(rtf:)` and `rtf(from:)`,
 // between `NSAttributedString` and OtoRTF's neutral model, which does the
 // bytes. Spellings follow Apple's public documentation, less the
 // `documentAttributes` parameters (an unsafe pointer, and a key type
@@ -22,8 +22,8 @@ private let defaultFontName = "Helvetica"
 extension NSTextStorage {
     /// Reads RTF; nil if the bytes are not RTF. A method of the text storage
     /// and not of `NSAttributedString` as on a Mac: the stock class cannot
-    /// hold AppKit's attribute values reliably on this Foundation (PHASE5 §3,
-    /// P5.0a), the storage can.
+    /// hold AppKit's attribute values reliably on this Foundation (docs/frameworks/text.md §7),
+    /// the storage can.
     public convenience init?(rtf data: Data) {
         guard let doc = try? RTFReader.read([UInt8](data)) else { return nil }
         self.init(string: doc.string)

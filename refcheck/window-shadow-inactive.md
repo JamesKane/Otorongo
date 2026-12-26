@@ -1,6 +1,6 @@
 # refcheck: window-shadow-inactive
 
-- Verdict: **no gallery reference** (REFERENCE-SCREENS §5), unverified
+- Verdict: **no gallery reference** (docs/dev/reference-screens.md §5), unverified
 - Date: 2026-11-28
 - Part: the WindowServer's window shadow for an inactive window, and the
   menu shadow (`ShadowArt.Kind.inactiveWindow`, `.menu`,

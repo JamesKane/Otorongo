@@ -25,7 +25,7 @@ extern "C" {
  *
  * It is offered only on the WindowServer's privileged socket, which
  * loginwindow hands to the shell processes it starts
- * (WINDOWSERVER-AND-SHELL §4.2). An ordinary client never sees it, and a
+ * (docs/desktop/windowserver.md §4.2). An ordinary client never sees it, and a
  * client that binds it by name anyway is refused.
  *
  * An application is a number the WindowServer gives each group of windows

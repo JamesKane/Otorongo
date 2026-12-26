@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSSlider and NSSliderCell (PHASE3 P3.5), drawn with Appearance's
+// NSSlider and NSSliderCell (docs/frameworks/appkit-controls.md §2), drawn with Appearance's
 // `slider` part (power-1, keyboard-1). The part is 25 px tall with ticks
 // below the track (ticks hang under it, 20–24); the knob's centre travels
 // from 8.5 to w-8.5. A vertical slider (taller than wide) is the same part
 // turned a quarter: no gallery reference shows one, so it takes the
-// REFERENCE-SCREENS §5 route (refcheck/slider-vertical.md). Tick marks
+// docs/dev/reference-screens.md §5 route (refcheck/slider-vertical.md). Tick marks
 // above the track are not drawn by the part and are not offered.
 
 @_spi(Otorongo) internal import Appearance

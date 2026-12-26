@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSClipView (PHASE4 S5.2): the window onto a document view. Scrolling moves
+// NSClipView (docs/frameworks/appkit-controls.md §3): the window onto a document view. Scrolling moves
 // its bounds' origin. It is flipped when its document is, so a flipped
 // document starts at the top and any other at the bottom, as Cocoa has them.
 //

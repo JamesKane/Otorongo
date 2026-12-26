@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Desktop entries, which are untrusted files that say what to run (PHASE4
-// S3.2).
+// Desktop entries, which are untrusted files that say what to run (docs/desktop/foreign-apps.md §6).
 
 import Testing
 @testable import LaunchServicesCore

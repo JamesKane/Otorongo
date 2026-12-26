@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// ColorSync (PHASE6 S2), composed (`refcheck/sysprefs-colorsync-composed.md`).
+// ColorSync (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-colorsync-composed.md`).
 // Jaguar's pane has Profiles and Workflow tabs. Here the default RGB profile is
 // chosen from the profiles the system offers (sRGB is the only one built in)
 // and kept in the defaults; no colour matching reads it yet.

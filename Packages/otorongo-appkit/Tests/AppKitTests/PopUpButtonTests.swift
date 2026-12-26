@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSPopUpButton (PHASE3 P3.6): drawn with the verified `popup` part, its
+// NSPopUpButton (docs/frameworks/appkit.md §7.6): drawn with the verified `popup` part, its
 // items and selection forwarded to the pop-up model, and its menu opened on
 // a press, a choice selecting the item and sending the button's action.
 

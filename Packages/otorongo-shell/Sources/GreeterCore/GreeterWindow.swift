@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The login window's picture (PHASE6 S3), laid out from the references
+// The login window's picture (docs/desktop/session.md §3), laid out from the references
 // `login-1` (the list), `login-2` (the password) and `login-3` (logging in):
 // a 480-wide flat panel of Aqua's pinstripe, 340 high on the list and 352 on
 // the other two, with the product's name over the computer's, the person's
@@ -179,7 +179,8 @@ public final class GreeterPanelView: NSView {
         restart = nil; shutDown = nil; goBack = nil; logIn = nil
         background.frame = bounds
         addSubview(background)
-        // Our mark above the product's name and the computer's (the owner's panther head: PHASE4 P4.0e).
+        // Our mark above the product's name and the computer's (the owner's panther head:
+        // docs/desktop/shell.md §3.1).
         addSubview(MarkView(frame: NSRect(x: 205, y: 15, width: 80, height: 80)))
         label("Otorongo", NSRect(x: 100, y: 96, width: 280, height: 56), size: 40)
         label(model.computerName, NSRect(x: 100, y: 150, width: 280, height: 16), size: 11, gray: 0.6)

@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE1 P1.7: does a kit built with library evolution work as an installed
+# docs/frameworks/overview.md §7: does a kit built with library evolution work as an installed
 # library on this system?
 #
 #  1. Build CoreGraphics as a shared library with -enable-library-evolution,

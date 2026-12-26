@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * The text system's enumerations (PHASE5 T1), with the values Apple documents.
+ * The text system's enumerations (docs/frameworks/appkit-text.md), with the values Apple documents.
  * Included from CAppKit.h; see there for why they are in C.
  */
 #ifndef OTO_CAPPKIT_TEXT_H

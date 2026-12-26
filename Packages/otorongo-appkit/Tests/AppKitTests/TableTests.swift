@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTableView and NSOutlineView (PHASE4 S5.3).
+// NSTableView and NSOutlineView (docs/frameworks/appkit-controls.md §4, §5).
 
 import Testing
 @_spi(Otorongo) @testable import AppKit

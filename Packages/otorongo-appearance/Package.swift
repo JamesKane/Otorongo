@@ -17,7 +17,8 @@ let package = Package(
             .product(name: "CoreGraphics", package: "otorongo-coregraphics"),
             .product(name: "OtoTextKit", package: "otorongo-text"),
         ], resources: [.copy("Themes")]),
-        // Xcursor bytes, the asset manifest and icon names for the GTK/Qt/X theme (S6). Pure bytes.
+        // Xcursor bytes, the asset manifest and icon names for the GTK/Qt/X theme
+        // (docs/desktop/foreign-apps.md §5). Pure bytes.
         .target(name: "ForeignTheme"),
         .testTarget(name: "ForeignThemeTests", dependencies: ["ForeignTheme"]),
         .testTarget(name: "AppearanceTests", dependencies: ["Appearance"],

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Dock's Trash (PHASE4 S5.6).
+// The Dock's Trash (docs/desktop/shell.md §4.7).
 
 import Testing
 import FinderCore

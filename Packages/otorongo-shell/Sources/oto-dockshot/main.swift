@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-dockshot: the Dock as DockView draws it, with as many tiles as a 10.2
-// reference screenshot shows, written as a PNG for otorongo-refcheck (PHASE4
-// S3.6). A development tool, not part of the product.
+// reference screenshot shows, written as a PNG for otorongo-refcheck
+// (docs/desktop/shell.md §4). A development tool, not part of the product.
 //
 //   oto-dockshot empty OUT.png   `empty`'s Dock: eleven applications, the
 //                                first running, the separator, two more

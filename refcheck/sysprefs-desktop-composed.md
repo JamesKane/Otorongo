@@ -2,10 +2,10 @@
 
 # refcheck: the Desktop preferences pane
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-17
 - Code: `Packages/otorongo-apps/Sources/SystemPreferencesPanes/DesktopPane.swift`,
-  `Tests/SystemPreferencesPanesTests/DesktopPaneTests.swift` (PHASE6 S2)
+  `Tests/SystemPreferencesPanesTests/DesktopPaneTests.swift` (docs/desktop/applications.md §7.4)
 
 ## Sources looked for
 

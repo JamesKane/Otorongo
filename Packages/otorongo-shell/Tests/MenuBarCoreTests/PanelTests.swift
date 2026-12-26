@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The system menu's panels, and logging out (PHASE4 S2.5).
+// The system menu's panels, and logging out (docs/desktop/shell.md §3.3).
 
 import Testing
 import Foundation

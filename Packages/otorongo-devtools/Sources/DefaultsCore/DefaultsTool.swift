@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `defaults`: read and write the preference domains (ADR-0006), as Jaguar's did:
+// `defaults`: read and write the preference domains (docs/desktop/services.md §7), as Jaguar's did:
 //
 //   defaults read DOMAIN [KEY]            print the domain, or a key's value, in old-style plist text
 //   defaults read-type DOMAIN KEY         string, integer, float, boolean, date, data, array or dictionary

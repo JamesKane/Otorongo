@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The base of a System Preferences pane (PHASE6 P6.0a), in the shape of Cocoa's
+// The base of a System Preferences pane (docs/desktop/applications.md §7.2), in the shape of Cocoa's
 // `NSPreferencePane`: a pane makes its `mainView` once, and is told when it is
 // about to be shown, shown, about to go and gone. Panes are in the shell's
 // process at first; the shape is the same for a `.prefPane` bundle run out of
-// process, which is recorded in PHASE6 §4.
+// process, which docs/desktop/applications.md §7.2 lists as not built.
 
 @_spi(Otorongo) import AppKit
 import Foundation

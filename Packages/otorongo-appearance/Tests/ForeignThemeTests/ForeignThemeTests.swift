@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The foreign-app theme's byte formats and its source files (S6). Nothing here
-// renders: drawing the images is otorongo-foreign's job, and tools/foreign/
-// build-gtk-theme.sh checks the written theme (`otorongo-foreign check`).
+// The foreign-app theme's byte formats and its source files
+// (docs/desktop/foreign-apps.md §5). Nothing here renders: drawing the images
+// is otorongo-foreign's job, and tools/foreign/build-gtk-theme.sh checks the
+// written theme (`otorongo-foreign check`).
 
 import Testing
 import Foundation

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The arithmetic of the effects (PHASE6 S4): no compositor, no clock. Time is
-// a number the test hands in.
+// The arithmetic of the effects (docs/desktop/windowserver.md §6.6): no
+// compositor, no clock. Time is a number the test hands in.
 
 import Testing
 @testable import WindowServerCore

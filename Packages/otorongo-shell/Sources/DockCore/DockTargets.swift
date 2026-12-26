@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Where each window's tile is, for the WindowServer (foreign-toplevel
-// `set_rectangle`, ADR-0004): a minimise or restore flies to the real tile.
-// A window that is not minimised has no tile yet; it is told where its tile
-// will be, the slot a minimised window takes (after the applications and
-// the windows already minimised, before the Trash), in the Dock as it will
-// then be laid out. Pure, so the arithmetic has tests.
+// `set_rectangle`, docs/desktop/shell.md §4.6): a minimise or restore flies to
+// the real tile. A window that is not minimised has no tile yet; it is told
+// where its tile will be, the slot a minimised window takes (after the
+// applications and the windows already minimised, before the Trash), in the
+// Dock as it will then be laid out. Pure, so the arithmetic has tests.
 
 import Foundation
 import WaylandClient

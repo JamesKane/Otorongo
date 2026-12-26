@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // A desktop, a layer behind the windows that takes the keyboard when pressed
-// (PHASE4 S5.6): it keeps it while its own client brings an application
-// forward, and has it back after a menu.
+// (docs/desktop/windowserver.md §5.3): it keeps it while its own client brings
+// an application forward, and has it back after a menu.
 
 import Testing
 import CWaylandTestClient

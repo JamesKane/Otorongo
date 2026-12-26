@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Finder's file commands, renaming and dropped files (PHASE4 S5.6), over
-// the real system in a folder of the test's own: nothing outside it is
-// touched.
+// The Finder's file commands, renaming and dropped files
+// (docs/desktop/shell.md §5.7), over the real system in a folder of the test's
+// own: nothing outside it is touched.
 
 import Foundation
 import Testing

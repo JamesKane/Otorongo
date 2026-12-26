@@ -2,9 +2,9 @@
 
 # refcheck: System Profiler, composed
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-20
-- Backlog: D42 (System Profiler half), started from About This Computer's More Info…
+- Started from About This Computer's More Info… (docs/desktop/applications.md §6)
 
 ## Sources looked for
 
@@ -17,7 +17,7 @@ source is found.
 | Part | As composed | From |
 |---|---|---|
 | The window | titled "System Profiler", closable, miniaturizable, resizable; 560 × 460 of content | a choice |
-| The tabs | "System Profile" and "Devices and Volumes", as Apple System Profiler's first two | `NSTabView`, verified in Phase 5 (Activity Monitor's tabs, `tasks-2`) |
+| The tabs | "System Profile" and "Devices and Volumes", as Apple System Profiler's first two | `NSTabView`, verified (Activity Monitor's tabs, `tasks-2`) |
 | Each tab | an outline with two columns, Item (190) and Value (330), in a bezelled scroll view, the top level open | `NSOutlineView` and `NSScrollView`, verified parts (the Finder's list view, `filemanager-3`/`-4`) |
 | Before the facts come | each tab shows one row, "Gathering information…" | a choice |
 | Menus | the application menu, File (Close), Edit (Copy), Commands (Refresh), Window | Jaguar's usual menus; Commands is where Apple System Profiler keeps Refresh (from memory, **unverified**) |
@@ -38,7 +38,7 @@ A fact the system doesn't give is left out, never shown blank or as zero.
 
 ## Deviations (deliberate, or not yet done)
 
-- Apple System Profiler's other tabs (Frameworks, Extensions, Applications, Logs) are not there yet (D42)
+- Apple System Profiler's other tabs (Frameworks, Extensions, Applications, Logs) are not there yet
 - no USB tree of its own: `usbconfig` needs root; USB devices are in the device tree under their controller
 - no disk model or serial: they need the disk opened, which needs root
 - the application's icon is the generic one: no bundle in the install carries an icon file yet (the theme's

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Drag and drop (PHASE4 S5.5), in Apple's current shape: a view begins a
+// Drag and drop (docs/frameworks/appkit-exchange.md §2), in Apple's current shape: a view begins a
 // session with dragging items; views and windows registered for a type on
 // the drag pasteboard are asked, as the pointer crosses them, what a drop
 // would do. The drag pasteboard is the process's own.

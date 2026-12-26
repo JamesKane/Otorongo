@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The bridge as an application's session bus (PHASE4 S6.2): authentication,
+// The bridge as an application's session bus (docs/desktop/foreign-apps.md §3.1, §3.2): authentication,
 // the driver, strangers, and what a hostile peer can do to it.
 
 import Testing

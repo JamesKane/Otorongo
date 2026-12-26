@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSSplitView (PHASE5 T2): panes along one axis with a divider between each
+// NSSplitView (docs/frameworks/appkit-controls.md §7): panes along one axis with a divider between each
 // pair. `isVertical` is Cocoa's: the dividers are vertical lines, the panes
 // side by side. Thin dividers are one pixel (`rule.separator`); thick ones are
 // Jaguar's 8-px bar with a dimple, **composed and unverified** (the gallery

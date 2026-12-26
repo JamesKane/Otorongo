@@ -4,8 +4,8 @@
 # bench-needs: otorongo-services
 #
 # C6, "any shell response the user waits on shows within 2 frames", for
-# opening a menu (PHASE4 S2.8), and for the Dock answering ⌘-Tab and
-# magnifying under the pointer (S3.8).
+# opening a menu, and for the Dock answering ⌘-Tab and magnifying under the
+# pointer (docs/desktop/windowserver.md §3.1 and §3.4).
 #
 # For the menu, the real menu bar, SystemUIServer, in a real
 # session (loginwindow, headless at 60 Hz) under C2's hostile load: the

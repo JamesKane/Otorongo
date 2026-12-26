@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // bootstrapd, run as the real executable with a control connection, as
-// loginwindow runs it (PHASE3 P3.7). Serialized: the runtime directory is an
+// loginwindow runs it (docs/desktop/services.md §2). Serialized: the runtime directory is an
 // environment variable, the whole process's.
 
 import Foundation
@@ -189,7 +189,7 @@ private func readable(_ fd: Int32, within ms: Int32 = 900) -> Bool {
         withExtendedLifetime(h) {}
     }
 
-    // MARK: Services on their way (PHASE4 S4.4)
+    // MARK: Services on their way (docs/desktop/services.md §2.6)
 
     @Test func aDeclaredServiceIsAskedForOnceAndHearsWhatWasSentBeforeItCame() throws {
         let h = try Harness()
@@ -294,7 +294,7 @@ private func readable(_ fd: Int32, within ms: Int32 = 900) -> Bool {
         withExtendedLifetime((h, r)) {}
     }
 
-    /// The case S4.3 left open: a program listens, and another posts, before
+    /// Before the service is up (docs/desktop/services.md §2.6): a program listens, and another posts, before
     /// `notifyd` has started.
     @Test func whatIsSaidToNotifydBeforeItStartsIsHeard() throws {
         let h = try Harness()
@@ -425,7 +425,7 @@ extension BootstrapdTests {
     }
 }
 
-/// Foreign menus (PHASE4 S6.2): the holder of `com.otorongo.dbus-bridge`
+/// Foreign menus (docs/desktop/services.md §2.5): the holder of `com.otorongo.dbus-bridge`
 /// serves GTK windows' menus under names that end in the GTK application's
 /// pid, not its own. (In the serialized suite, for the same reason.)
 extension BootstrapdTests {

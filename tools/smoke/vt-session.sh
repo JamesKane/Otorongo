@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# The session on a virtual terminal, as rc starts it, and a VT switch away and back (D3). Run as root in an
+# The session on a virtual terminal, as rc starts it, and a VT switch away and back (docs/desktop/session.md §5). Run as root in an
 # AbyssBSD (or FreeBSD) guest with the otorongo package, seatd and a display; it reports each step and exits
 # non-zero if one fails. It changes the VT in front, so run it from ssh, not from the console it switches away from.
 #

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Support for the drawing tests (PHASE4 S1.3): an offscreen context made
+// Support for the drawing tests (docs/frameworks/appkit-windows.md §8): an offscreen context made
 // current, and its pixels. Pixels are premultiplied, and (x, y) names the
 // one whose lower-left corner is there, y up, as drawing code does.
 

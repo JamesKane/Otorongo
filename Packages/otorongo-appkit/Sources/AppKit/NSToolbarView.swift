@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// How a window draws its toolbar (PHASE4 S5.4): Jaguar's, measured from
+// How a window draws its toolbar (docs/frameworks/appkit-windows.md §6): Jaguar's, measured from
 // `menu-1` (System Preferences) and `mail-1` (Mail), which agree on the band
 // and its rows.
 //

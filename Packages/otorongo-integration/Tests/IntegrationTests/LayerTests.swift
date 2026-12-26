@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // AppKit windows as layer surfaces on the shell's connection, and menus
-// hanging from them (PHASE4 S2.2): what the menu bar is made of.
+// hanging from them (docs/desktop/shell.md §2.1): what the menu bar is made of.
 
 import Testing
 

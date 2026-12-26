@@ -3,8 +3,8 @@
 // What the executable's measurement modes run. From ADE's undertowbin
 // (e329b0c2^/381a0bc4), relicensed BSD-2-Clause by the owner: the binary is
 // its own bench, flags in and a verdict out, so the gate lives in one place
-// and the harness needn't know what a percentile is. P2.13 builds the bench
-// lane on these.
+// and the harness needn't know what a percentile is. The bench lane
+// (docs/desktop/windowserver.md §3.4) is built on these.
 //
 // Changed from ADE: `bench-alloc` measures the **real** scene (node list,
 // latch, cull, present-on-damage signature) behind a synthetic display, where
@@ -86,9 +86,9 @@ package enum Bench {
 
     /// C2's precondition: no allocation on the frame path. The positive
     /// control comes first and is fatal: a blind probe reports a comfortable
-    /// zero, indistinguishable from success (ADE HANDOFF §2.37). Then the real
-    /// scene's latch runs `frames` times behind a synthetic display, with a
-    /// node moved before every frame so each latch does the full work
+    /// zero, indistinguishable from success (docs/dev/engineering.md §9). Then
+    /// the real scene's latch runs `frames` times behind a synthetic display,
+    /// with a node moved before every frame so each latch does the full work
     /// (signature, cull) rather than the unchanged path.
     package static func allocations(frames: Int, nodes: Int, probeWorks: () -> Bool,
                                     arm: () -> Void, count: () -> UInt, disarm: () -> Void) -> BenchReport {

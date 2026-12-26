@@ -11,7 +11,8 @@
  * so the dynamic linker resolves libswiftCore's allocation calls here first, and
  * we forward to the real implementation via dlsym(RTLD_NEXT).
  *
- * TWO THINGS THAT WILL BITE (both cost time on the way in — HANDOFF §2.37):
+ * TWO THINGS THAT WILL BITE (both cost time on the way in —
+ * docs/dev/engineering.md §10.1):
  *
  *  1. **Swift allocates through posix_memalign, not malloc.** A probe that
  *     wraps only malloc/calloc/realloc sees almost nothing a Swift program does

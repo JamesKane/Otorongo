@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 import PackageDescription
 
-// Sample apps for the two-SDK test (PHASE3 P3.9, FRAMEWORKS §4): the same
+// Sample apps for the two-SDK test (docs/frameworks/overview.md §4.3): the same
 // sources build against Otorongo's AppKit here and against Apple's on a Mac.
 // They use only public AppKit, spelled as the modern SDK spells it, and
 // only API that existed in Mac OS X 10.2 (samples/TWO-SDK.md lists it).
@@ -25,7 +25,7 @@ let appKit: [Target.Dependency] = [
     .product(name: "OtoTextKit", package: "otorongo-text"),
 ]
 // swift-testing's cross-import overlay for a module named CoreGraphics
-// exists only on Apple platforms (PHASE1 P1.6).
+// exists only on Apple platforms (docs/frameworks/overview.md §4.1).
 let testSettings: [SwiftSetting] = [.unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]
 #endif
 

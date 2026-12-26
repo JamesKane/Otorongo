@@ -96,7 +96,7 @@ private func list(_ body: String, defs: String = "", options: SVGImport.Options 
     }
 }
 
-/// Each test is a bug the review found.
+/// Regression tests, one for each defect.
 @Suite struct SVGStrictnessTests {
     @Test func numbersAfterZAreAnErrorNotALoop() throws {
         #expect(throws: SVGImportError.self) { try list("<path d=\"M0 0 L5 5 L5 0 Z 1 1\"/>") }

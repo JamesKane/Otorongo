@@ -1,4 +1,4 @@
-# Metrics: controls (P1.18 input, group G2)
+# Metrics: controls (group G2)
 
 - Date: 2026-11-28
 - Read with `tools/survey/refpx.py` (`row`, `col`, `crop`) and a hex pixel-grid dump of the cached Guidebook Gallery 10.2 images (1×, Aqua Blue). Coordinates are image pixels with a top-left origin; "rel" means relative to the crop given in [parts-controls.md](parts-controls.md).

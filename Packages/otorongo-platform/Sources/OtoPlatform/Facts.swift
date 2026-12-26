@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The machine's facts, for System Profiler (backlog D42): sysctl values, the
-// kernel environment, the boot time, the volumes and the network interfaces.
+// The machine's facts, for System Profiler (docs/desktop/applications.md §6.1):
+// sysctl values, the kernel environment, the boot time, the volumes and the network interfaces.
 // Each is nil or empty where the system doesn't say (Linux has no sysctl
 // names or kernel environment), so callers leave the fact out.
 

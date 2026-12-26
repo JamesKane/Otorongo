@@ -9,7 +9,8 @@
 // input event to the vblank of the first frame that drew its effect, taken
 // from the flip's own timestamp. A refused frame does not count as shown:
 // the stamp moves to the next one, so a lost frame costs what it costs the
-// eye. C6 itself is asserted in Phase 4, when there is a shell to measure.
+// eye. C6 itself is asserted by the shell's bench
+// (docs/desktop/windowserver.md §3.4).
 
 import CWlroots
 

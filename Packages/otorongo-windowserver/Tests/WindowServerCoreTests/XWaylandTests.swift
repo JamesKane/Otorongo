@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// XWayland, opt-in (PHASE6 P6.0d). What needs no X server is tested on its
-// own (the opt-in order, `DISPLAY`, which windows get a frame, app ids, who
-// Force Quit may kill, which configure requests are granted). One test makes
-// a lazy XWayland on a real headless server to see that it is off unless
+// XWayland, opt-in (docs/desktop/foreign-apps.md §4). What needs no X server is
+// tested on its own (the opt-in order, `DISPLAY`, which windows get a frame, app
+// ids, who Force Quit may kill, which configure requests are granted). One test
+// makes a lazy XWayland on a real headless server to see that it is off unless
 // asked and that asking costs no process: Xwayland itself starts with the
 // first X client, which tools/smoke/xwayland.sh runs for real.
 

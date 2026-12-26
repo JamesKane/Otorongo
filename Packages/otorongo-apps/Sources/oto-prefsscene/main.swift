@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-prefsscene: System Preferences' windows showing what the references show,
-// for otorongo-refcheck's live scenes (PHASE6). A development tool, not part of
+// for otorongo-refcheck's live scenes (docs/desktop/applications.md §8). A development tool, not part of
 // the product.
 //
 //   oto-prefsscene --scene showall|NAME

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTextContainer (PHASE5 T1): the region text flows into. Only a
+// NSTextContainer (docs/frameworks/appkit-text.md §3): the region text flows into. Only a
 // rectangle, and only the first container of a layout manager is laid out
 // (more may be added; they stay empty). Exclusion paths are kept and not
 // yet honoured.

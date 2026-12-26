@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# Put a built TextEdit into its .app, which lsd indexes; its document types are how a double-clicked .rtf or .txt finds it (ADR-0006: the
+# Put a built TextEdit into its .app, which lsd indexes; its document types are how a double-clicked .rtf or .txt finds it (docs/desktop/services.md §5.1: the
 # executable is in Contents/<platform>). A thin wrapper over `otorongo-bundle` (tools/lib-bundle.sh):
 #
 #   tools/make-textedit-app.sh BUILD_DIR APPLICATIONS_DIR

@@ -1,7 +1,7 @@
 # refcheck: a window's toolbar (`appkit-toolbar@menu-1`)
 
 - Verdict: **PASS**, with the accepted traffic lights
-- Date: 2026-11-30 (PHASE4 S5.4)
+- Date: 2026-11-30 (docs/frameworks/appkit-windows.md §6)
 - Reference: `menu-1`, crop 14,0,595,80: System Preferences' title bar and
   toolbar
 - The render is a live window: RefCheckApp's `toolbar` scene, an

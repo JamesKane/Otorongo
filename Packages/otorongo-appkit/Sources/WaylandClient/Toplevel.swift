@@ -54,7 +54,7 @@ public final class Window: Surface, KeyboardOwner {
         unsafe wcAttach(xs, display.listeners.shared("xdg_surface.window", Self.xdgSurfaceListener), unsafe me)
         unsafe wcAttach(tl, display.listeners.shared("xdg_toplevel", Self.toplevelListener), unsafe me)
         // Client-side frames: AppKit draws the Aqua title bar itself, so it
-        // is right under any compositor (ADR-0004); the WindowServer draws
+        // is right under any compositor (docs/desktop/windowserver.md §4.3); the WindowServer draws
         // only the shadow, from the window geometry.
         if let m = unsafe display.decorationManager, let d = unsafe zxdg_decoration_manager_v1_get_toplevel_decoration(m, tl) {
             unsafe decoration = unsafe d
@@ -183,7 +183,7 @@ public final class Window: Surface, KeyboardOwner {
     /// Tell the WindowServer where this window's menus live: a service name
     /// (`menus.<bundle id>.<pid>`), or "" to withdraw it (`otorongo-menu-v1`).
     /// False when the compositor doesn't offer the protocol; the menus still
-    /// work through key equivalents (FRAMEWORKS §2.7).
+    /// work through key equivalents (docs/frameworks/appkit.md §6.3).
     @discardableResult
     public func setMenuAddress(_ address: String) -> Bool {
         guard !tornDown, let m = unsafe display.menuManager else { return false }

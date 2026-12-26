@@ -3,7 +3,7 @@
 # Coordinates are the widget's own (0 0 its top-left, y down). See
 # DrawList.swift for the format. Started from ADE's lists (e329b0c2^),
 # relicensed BSD-2-Clause by the owner; every list is re-verified against the
-# Mac OS X 10.2 references (docs/REFERENCE-SCREENS.md).
+# Mac OS X 10.2 references (docs/dev/reference-screens.md).
 
 #
 # Each list is the Swift recipe it replaced in de/aquadraw/Drawing.swift, op for

@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The authentication helper's protocol and client (docs/AUTH-HELPER.md), with no PAM and no root: the codec, its limits,
-// the client against a socket pair (the reply is queued before the client asks, so no second thread is needed) and
-// against a socket file under ~/.cache/pam-helper.
+// The authentication helper's protocol and client (docs/desktop/session.md §4), with no PAM and no root:
+// the codec, its limits, the client against a socket pair (the reply is queued before the client asks, so no
+// second thread is needed) and against a socket file under ~/.cache/pam-helper.
 
 import Foundation
 import Testing

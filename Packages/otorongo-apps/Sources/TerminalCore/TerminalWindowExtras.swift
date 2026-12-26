@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the inspector and the preferences ask of a Terminal window (PHASE6 S5):
+// What the inspector and the preferences ask of a Terminal window (docs/desktop/applications.md §3.5, §3.6):
 // its size in cells, and the facts about it.
 
 @_spi(Otorongo) import AppKit

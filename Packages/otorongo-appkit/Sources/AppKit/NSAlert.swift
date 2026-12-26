@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSAlert (PHASE4 S5), from Apple's public documentation, laid out as the
+// NSAlert (docs/frameworks/appkit-windows.md §9), from Apple's public documentation, laid out as the
 // Finder's alert is: Jaguar's, as `logout` and `shutdownwindow-1` show it,
 // measured from `logout` (refcheck/finder-composed.md): 417 wide, a blank
 // title bar, the icon (54) at 17, 14, the words from 104, the message in

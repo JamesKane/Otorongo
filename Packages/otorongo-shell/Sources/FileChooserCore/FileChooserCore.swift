@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The file chooser a foreign application gets (PHASE5 T3, the FileChooser
-// portal): `oto-filechooser` is run by dbus-bridge with the request on its
-// command line (PortalFileChooser.swift there makes the same line), shows an
-// Open or Save panel, and says on standard output `ok` or `cancel` and a
-// NUL, then each chosen path and a NUL. Paths are bytes.
+// The file chooser a foreign application gets (docs/desktop/shell.md §1.2, the
+// FileChooser portal): `oto-filechooser` is run by dbus-bridge with the request
+// on its command line (PortalFileChooser.swift there makes the same line),
+// shows an Open or Save panel, and says on standard output `ok` or `cancel` and
+// a NUL, then each chosen path and a NUL. Paths are bytes.
 //
 // A filter's patterns are `*.ext` globs; the panel's file types are those
 // extensions together, since the panel has no pop-up of filters of its own.

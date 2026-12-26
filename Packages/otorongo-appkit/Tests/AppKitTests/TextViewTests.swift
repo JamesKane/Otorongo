@@ -647,7 +647,7 @@ private func make(_ text: String = "", size: NSSize = NSSize(width: 160, height:
     }
 }
 
-// PHASE5 T4: what TextEdit's Format menu sends.
+// docs/frameworks/appkit-text.md §4.6: what TextEdit's Format menu sends.
 @MainActor @Suite(.serialized) struct TextFormatActionTests {
     @Test func alignmentTakesTheWholeParagraphsAndUndoesInOneStep() {
         let (_, tv) = make("one\ntwo\nthree")

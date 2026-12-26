@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Notifications between programs (PHASE4 S4.3), in the shape of Apple's
+// Notifications between programs (docs/desktop/services.md §4.3), in the shape of Apple's
 // `DistributedNotificationCenter` from its public documentation. Foundation
 // here has none, so AppKit declares it: code that imports only Foundation
 // doesn't see it.

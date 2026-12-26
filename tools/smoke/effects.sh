@@ -1,8 +1,8 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 checklist rows 10 and 11, in a real (headless) session with the Dock, effects ON (OTO_REDUCE_EFFECTS is
-# removed from the environment; the durations are the defaults, docs/EFFECTS.md). Two Finder windows are opened
+# The acceptance checklist (docs/overview/roadmap.md §1.1), rows 10 and 11, in a real (headless) session with the Dock, effects ON
+# (OTO_REDUCE_EFFECTS is removed from the environment; the durations are the defaults, docs/desktop/windowserver.md §6.2). Two Finder windows are opened
 # and the WindowServer's trace (OTO_WS_TRACE=1, a millisecond clock) is read:
 #   row 10  a click on a window's minimise light: "minimised ID on", the scale effect starts and ends no sooner
 #           than 150 ms later (250 ms is its duration; reduce-effects would give none), and the window is a

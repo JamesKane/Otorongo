@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `settings-helper`'s plans (PHASE6 P6.0b), in OtoIPC so that a pane and the
+// `settings-helper`'s plans (docs/desktop/session.md §9), in OtoIPC so that a pane and the
 // helper share one wire (`SettingsRequest.swift` has what carries them). Anything system-wide that a
 // System Preferences pane changes goes to the helper as one *plan*: a closed
 // enumeration, never a command line. A plan is parsed from bytes with every

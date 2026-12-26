@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSButton and NSButtonCell (PHASE3 P3.5): push buttons, checkboxes and
-// radio buttons, drawn with the Aqua parts verified in Phase 1 (`button`,
+// NSButton and NSButtonCell (docs/frameworks/appkit-controls.md §2): push buttons, checkboxes and
+// radio buttons, drawn with the Aqua parts verified against the references (`button`,
 // `button.default`, `checkbox`, `radio`; Themes/Aqua/PARTS.md).
 //
 // Geometry: the push-button part is the drawn bezel, 23 px tall (21 of

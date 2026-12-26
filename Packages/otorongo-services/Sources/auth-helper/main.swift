@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `auth-helper` (docs/AUTH-HELPER.md): the root process that answers the login window's and the lock screen's PAM
+// `auth-helper` (docs/desktop/session.md §4): the root process that answers the login window's and the lock screen's PAM
 // conversation, because the session user cannot read the password database. Started by rc as `otorongo_authd`; it
 // listens on `OTO_AUTH_SOCKET` (default `/var/run/otorongo/auth.sock`, mode 0666: the point is that the session user
 // reaches it) and asks the kernel who called.

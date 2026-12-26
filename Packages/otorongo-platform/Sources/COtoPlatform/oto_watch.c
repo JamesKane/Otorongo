@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: BSD-2-Clause */
 /*
- * Watching folders for change (PHASE6 S5): inotify on Linux, kqueue on
+ * Watching folders for change (docs/desktop/shell.md §5.11): inotify on Linux, kqueue on
  * FreeBSD. One descriptor serves any number of folders; it can be polled, so a
  * run loop wakes when something changes and sleeps otherwise.
  *

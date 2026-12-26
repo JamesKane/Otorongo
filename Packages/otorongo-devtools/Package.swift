@@ -11,7 +11,7 @@ let package = Package(
         .executable(name: "otorongo-refcheck", targets: ["refcheck"]),
         .executable(name: "svg2dl", targets: ["svg2dl"]),
         .executable(name: "otorongo-bundle", targets: ["otorongo-bundle"]),
-        // defaults(1): preference domains, ~/.config/<domain>.plist (ADR-0006).
+        // defaults(1): preference domains, ~/.config/<domain>.plist (docs/desktop/services.md §7).
         .executable(name: "defaults", targets: ["defaults"]),
         .executable(name: "otorongo-foreign", targets: ["otorongo-foreign"]),
         // `swift package otorongo-bundle --product Foo --identifier org.example.Foo`
@@ -36,7 +36,7 @@ let package = Package(
             .product(name: "CoreGraphics", package: "otorongo-coregraphics"),
         ]),
         .executableTarget(name: "svg2dl", dependencies: ["SVGImport"]),
-        // Application bundles from SwiftPM products (PHASE3 P3.8).
+        // Application bundles from SwiftPM products (docs/desktop/services.md §5).
         .target(name: "BundleCore"),
         .executableTarget(name: "otorongo-bundle", dependencies: ["BundleCore"]),
         .plugin(name: "OtorongoBundlePlugin",
@@ -46,7 +46,7 @@ let package = Package(
                 dependencies: ["otorongo-bundle"]),
         .target(name: "DefaultsCore"),
         .executableTarget(name: "defaults", dependencies: ["DefaultsCore"]),
-        // The GTK theme images, icon theme and Xcursor theme from Aqua's parts (S6).
+        // The GTK theme images, icon theme and Xcursor theme from Aqua's parts (docs/desktop/foreign-apps.md §5).
         .executableTarget(name: "otorongo-foreign", dependencies: [
             .product(name: "CoreGraphics", package: "otorongo-coregraphics"),
             .product(name: "Appearance", package: "otorongo-appearance"),

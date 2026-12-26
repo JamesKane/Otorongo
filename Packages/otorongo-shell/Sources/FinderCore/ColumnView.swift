@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Finder's column view (PHASE5 T2, D13): an NSBrowser whose columns are
-// folders. The first column is what the window shows at its place; each
-// folder chosen opens the next. References: filemanager-5 to -7.
+// The Finder's column view (docs/desktop/shell.md §5.4): an NSBrowser whose
+// columns are folders. The first column is what the window shows at its place;
+// each folder chosen opens the next. References: filemanager-5 to -7.
 //
 // A folder's children are read when its column opens, on the main thread
 // (`Content.of` reads the directory and nothing else); the window's own

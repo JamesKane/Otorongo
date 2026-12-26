@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The reason the base class exists: Foundation's attributed string crashes on
-// Swift values that don't have it (spike P5.0a, spikes/attributed-text-crash),
+// Swift values that don't have it (docs/frameworks/text.md §7),
 // and takes these.
 
 import Testing

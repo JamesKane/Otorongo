@@ -2,10 +2,10 @@
 
 # refcheck: the Services menu
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-17
 - Code: `Packages/otorongo-appkit/Sources/AppKit/NSServices.swift`,
-  `TextEditMenus.app()` (PHASE5 T6)
+  `TextEditMenus.app()` (docs/frameworks/appkit-exchange.md §3)
 
 ## Sources looked for
 

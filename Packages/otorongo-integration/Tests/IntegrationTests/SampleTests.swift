@@ -1,10 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Currency Converter sample (PHASE3 P3.9) under the real WindowServer:
-// typing and Return convert (exit criterion 2), ⌘A ⌘C ⌘V work in its
-// fields, and a stand-in for the Phase 4 menu bar finds its menus through
-// otorongo-menu-v1's address and describes, validates and activates them
-// over MenuWire (exit criterion 6).
+// The Currency Converter sample (docs/frameworks/overview.md §4.3) under the real WindowServer:
+// typing and Return convert, ⌘A ⌘C ⌘V work in its fields, and a stand-in
+// for the menu bar finds its menus through otorongo-menu-v1's address and
+// describes, validates and activates them over MenuWire.
 
 import Testing
 import Foundation

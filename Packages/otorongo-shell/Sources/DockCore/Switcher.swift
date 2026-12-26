@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// ⌘-Tab (PHASE4 S3.7, D4). Jaguar had no switcher of its own: ⌘-Tab moved a
-// highlight along the Dock's running applications, and Panther brought the
-// floating one. That, and that the first press takes the application used
+// ⌘-Tab (docs/desktop/shell.md §4.8). Jaguar had no switcher of its own: ⌘-Tab
+// moved a highlight along the Dock's running applications, and Panther brought
+// the floating one. That, and that the first press takes the application used
 // before and later ones go in the Dock's order, is from summaries of web
 // pages that couldn't be read: refcheck/command-tab.md.
 

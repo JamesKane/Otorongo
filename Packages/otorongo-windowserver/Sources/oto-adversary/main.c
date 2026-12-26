@@ -1,8 +1,8 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * A WindowServer test client (PHASE2 P2.13). From ADE's desktop/abyss/tests/adversary.c
- * (AbyssBSD; relicensed BSD-2-Clause by the owner, 2026-11-27). Not part of
- * the product.
+ * A WindowServer test client (docs/desktop/windowserver.md §13.4). From ADE's
+ * desktop/abyss/tests/adversary.c (AbyssBSD; relicensed BSD-2-Clause by the
+ * owner, 2026-11-27). Not part of the product.
  */
 /*
  * adversary.c — hostile Wayland clients, for undertow's C2 contract
@@ -141,7 +141,7 @@ static void xs_configure(void *data, struct xdg_surface *xs, uint32_t serial) {
 static const struct xdg_surface_listener xs_listener = { xs_configure };
 
 /* Every slot must be filled: libwayland aborts on a NULL listener the moment it
- * dispatches that event (HANDOFF §2.3). */
+ * dispatches that event (docs/dev/engineering.md §10.4). */
 static void ptr_enter(void *d, struct wl_pointer *p, uint32_t serial,
                       struct wl_surface *s, wl_fixed_t x, wl_fixed_t y) {
     (void)d; (void)p; (void)s; (void)x; (void)y; last_serial = serial;
@@ -193,7 +193,7 @@ static const struct wl_seat_listener seat_listener = { seat_caps, seat_name };
 static const struct wl_pointer_listener ptr_listener = {
     /* Order is the protocol's, not alphabetical: enter, leave, motion, button,
      * AXIS, frame, ... — getting it wrong wires `frame` into the `axis` slot
-     * and libwayland calls it with the wrong arguments (HANDOFF §2.3). */
+     * and libwayland calls it with the wrong arguments (ADE HANDOFF §2.3). */
     ptr_enter, ptr_leave, ptr_motion, ptr_button, ptr_axis,
     ptr_frame, ptr_axis_source, ptr_axis_stop, ptr_axis_discrete,
 };

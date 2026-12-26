@@ -42,7 +42,7 @@
   it is judged over a real background by the live AppKit checks
   `appkit-checkbox-on@power-1` and `appkit-checkbox-on@display-1`, which pass
   with no accepted differences.
-- 2026-11-28 (PHASE3 §12 review): the check mark was a 2-px stroked line and
+- 2026-11-28: the check mark was a 2-px stroked line and
   failed here; it is now Jaguar's glyph as a polygon fitted to both
   references (which show the same glyph). The inner side band's alpha was
   refitted (0.55/0.25 → 0.23/0.09 at its top) and the side shadow became the

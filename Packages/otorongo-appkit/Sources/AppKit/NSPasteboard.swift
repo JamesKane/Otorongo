@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The pasteboard (PHASE4 S4.1), in Apple's shape from its public
+// The pasteboard (docs/frameworks/appkit-exchange.md §1), in Apple's shape from its public
 // documentation. Synchronous and bound to no actor, as theirs: any thread may
 // use it.
 //
@@ -8,8 +8,8 @@
 // of it. What this process wrote is answered here, promises included, so a
 // program reading what it promised can't wait for itself. What another
 // program put on the general pasteboard is read through the window system (a
-// `PasteboardSystem`: the Wayland selection now, `pbs` in S4.2). Named
-// pasteboards stay within the process until `pbs`.
+// `PasteboardSystem`: `pbs`, or the Wayland selection without it). Named
+// pasteboards stay within the process.
 //
 // An `NSPasteboard` is a handle on a board: every one of a name shares its
 // contents.

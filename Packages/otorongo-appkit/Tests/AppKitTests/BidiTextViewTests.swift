@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTextView and bidirectional text (PHASE6 S5): the writing-direction
+// NSTextView and bidirectional text (docs/frameworks/text.md §5.3): the writing-direction
 // actions and their validation, and the keys that move by the screen on a
 // line with right-to-left text (Option-arrows, Command-arrows, a selection
 // collapsed by Left or Right).

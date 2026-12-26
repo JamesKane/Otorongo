@@ -202,7 +202,7 @@ package final class WlrootsSession {
         unsafe backend = unsafe b
         // A card with no way to render on it (virtio-gpu 2D, a firmware framebuffer: no render node, no EGL) fails the
         // GPU renderers; the software renderer draws into dumb buffers on any card. Fall back to it unless the
-        // environment chose a renderer (WLR_RENDERER still wins). Found on AbyssBSD's virtio-gpu card (D3, aarch64).
+        // environment chose a renderer (WLR_RENDERER still wins).
         var made = unsafe wlr_renderer_autocreate(b)
         if made == nil, unsafe getenv("WLR_RENDERER") == nil {
             unsafe setenv("WLR_RENDERER", "pixman", 1)
@@ -240,7 +240,7 @@ package final class WlrootsSession {
 
         // Every stored property is set: from here a throw runs deinit, which
         // unhooks the listeners and then destroys the display. Destroying it
-        // here as well asserted in wlr_backend_finish (ADE, 2026-10-02).
+        // here as well asserts in wlr_backend_finish.
         guard unsafe wlr_backend_start(b) else { throw .noBackend }
         if case .headless(let sizes, _) = kind {
             for sz in sizes { _ = unsafe wlr_headless_add_output(b, UInt32(sz.width), UInt32(sz.height)) }
@@ -454,7 +454,7 @@ package final class WlrootsSession {
     /// what handling them queued for clients (the answers, the input) at
     /// once. Left for the end of the next frame, each round trip with a
     /// client could cost a whole frame, and a menu takes several to open
-    /// (PHASE4 S2.8).
+    /// (docs/desktop/windowserver.md §3.2).
     package func dispatch(timeoutMs: Int32) {
         unsafe wl_event_loop_dispatch(eventLoop, timeoutMs)
         unsafe wl_display_flush_clients(display)
@@ -505,7 +505,7 @@ package final class WlrootsOutput: Output {
     /// allocated, rendered, committed and presented.
     package var scene: SurfaceScene?
     /// The desktop behind everything: Jaguar's default blue until the
-    /// Finder's desktop layer covers it (Phase 4).
+    /// Finder's desktop layer covers it.
     package var background = wlr_render_color(r: 0.24, g: 0.40, b: 0.63, a: 1.0)
     private var patternColour: Float = 0
     /// Anchor of the nominal grid used when the backend has no hardware
@@ -681,7 +681,8 @@ package final class WlrootsOutput: Output {
     /// into the damage ring, and the ring says what the buffer about to be
     /// drawn into lacks (its age). On a software renderer this is most of a
     /// frame's cost: a full 1024 × 768 redraw took 2 ms in pixman on FreeBSD,
-    /// and its occasional 4–6 ms spikes made frames miss (P2.13).
+    /// and its occasional 4–6 ms spikes made frames miss
+    /// (docs/desktop/windowserver.md §3.3).
     package func submit(target: UInt64, at now: UInt64) {
         guard !asleep, let output = unsafe output else { return }
         var state = unsafe wlr_output_state()

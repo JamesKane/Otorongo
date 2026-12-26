@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-finderscene: a Finder window showing what a 10.2 reference shows, for
-// otorongo-refcheck's live scenes (PHASE4 S5.6). A development tool, not
-// part of the product: the names and dates are the references' own.
+// otorongo-refcheck's live scenes (docs/desktop/shell.md §5). A development
+// tool, not part of the product: the names and dates are the references' own.
 //
 //   oto-finderscene --scene computer|applications|list|outline|columns|trash
 //   oto-finderscene --alert OUT.png     the Empty Trash question's content

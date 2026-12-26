@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-activityscene: the Process Listing window showing what the `tasks-1`
-// to `-3` references show, for otorongo-refcheck's live scenes (PHASE5 T7).
+// to `-3` references show, for otorongo-refcheck's live scenes (docs/desktop/applications.md §5).
 // The processes are the reference's, not this machine's. A development tool,
 // not part of the product.
 //

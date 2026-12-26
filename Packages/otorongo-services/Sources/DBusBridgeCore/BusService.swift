@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The seam for what the bridge itself implements on the session "bus"
-// (PHASE4 S7): a well-known name such as `org.freedesktop.Notifications`
+// (docs/desktop/foreign-apps.md §3.2): a well-known name such as `org.freedesktop.Notifications`
 // that an application may call, answered by the desktop, never routed to
-// another application (ADR-0005).
+// another application (docs/overview/architecture.md §8.5).
 //
 // To an application the bridge owns the name, so GetNameOwner, NameHasOwner
 // and ListNames say so (the owner is the bridge's unique name, `:1.0`, which

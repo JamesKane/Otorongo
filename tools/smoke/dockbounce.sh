@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 §9, the Jaguar user's checklist, rows 7 and 5, in a real headless session.
+# The acceptance checklist (docs/overview/roadmap.md §1.1), rows 7 and 5, in a real headless session.
 #
 # Row 7: a click on an application tile that is not running makes the tile hop until the application is up:
 # the Dock's trace shows `bounce ID` when the click is taken, `launch NAME` through lsd, and `bounce ends ID`

@@ -9,7 +9,7 @@
 #
 # BidiTest.txt and BidiCharacterTest.txt are © Unicode, Inc., under the Unicode
 # License v3 (https://www.unicode.org/terms_of_use.html); the samples keep that
-# notice. The full files are run by hand (docs/PHASE6.md, S5 bidi).
+# notice. The full files are run by hand (docs/frameworks/text.md §5.2).
 import os, re, sys
 
 ucd, out = sys.argv[1], sys.argv[2]

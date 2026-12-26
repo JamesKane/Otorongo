@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `settings-helper` (PHASE6 P6.0b): the one root process that applies what a
+// `settings-helper` (docs/desktop/session.md §9): the one root process that applies what a
 // System Preferences pane changes system-wide. Not a session service: it is
 // started by the system (rc.d on FreeBSD, a unit on Linux) and listens on
 // `OTO_SETTINGS_SOCKET` (default `/var/run/otorongo/settings-helper.sock`),
@@ -8,7 +8,7 @@
 // else is `SettingsHelperCore`: only `wheel` and root are served, only with a
 // key that an administrator's password gave (root needs none), and only closed
 // `SettingsPlan`s are applied. The password is checked by PAM's service
-// `otorongo`, through `auth-helper` when it runs (docs/AUTH-HELPER.md).
+// `otorongo`, through `auth-helper` when it runs (docs/desktop/session.md §4).
 //
 // One request, one reply, one connection at a time; a client that says nothing
 // is dropped at the timeout.

@@ -285,7 +285,7 @@ public struct TextRendering: Sendable, Equatable {
     public var hinting: Bool
     public init(antialias: Bool = true, hinting: Bool = false) { self.antialias = antialias; self.hinting = hinting }
     /// Jaguar's default for CRTs: grayscale smoothing, no hinting. To be
-    /// confirmed against the references (PHASE1 P1.18).
+    /// confirmed against the references (docs/frameworks/text.md §4).
     public static let jaguar = TextRendering()
 }
 

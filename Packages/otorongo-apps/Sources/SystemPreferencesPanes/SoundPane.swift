@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Sound (PHASE6 S2), composed (`refcheck/sysprefs-sound-composed.md`; the
+// Sound (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-sound-composed.md`; the
 // gallery's `volume` is the volume menu extra, not this pane). Jaguar has
 // three tabs, Sound Effects, Output and Input. What exists here is the output
 // volume and mute, kept in the defaults; the tabs for what is not built say

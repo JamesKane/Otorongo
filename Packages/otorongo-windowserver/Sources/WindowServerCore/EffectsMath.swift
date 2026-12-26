@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The arithmetic of the effects (PHASE6 S4): easing, a retargetable tween, the
-// warps the scene applies to a window's nodes (scale to the Dock, genie, sheet
-// slide) and Exposé's grid. All of it is pure values with no compositor, no
-// clock and no allocation on the paths the frame calls, so the tests drive it
-// with numbers. Exposé's grid is from ADE's Ebb (`EbbLayout`, behaviour
-// only, relicensed BSD-2-Clause by the owner).
+// The arithmetic of the effects (docs/desktop/windowserver.md §6): easing, a
+// retargetable tween, the warps the scene applies to a window's nodes (scale to
+// the Dock, genie, sheet slide) and Exposé's grid. All of it is pure values
+// with no compositor, no clock and no allocation on the paths the frame calls,
+// so the tests drive it with numbers. Exposé's grid is from ADE's Ebb
+// (`EbbLayout`, behaviour only, relicensed BSD-2-Clause by the owner).
 //
 // Timing is injected everywhere: a tween is asked for its value at a time it
 // is given, so nothing here reads a clock or sleeps.

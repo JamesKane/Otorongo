@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// bootstrapd: the session's name service (PHASE3 P3.7). loginwindow starts it
+// bootstrapd: the session's name service (docs/desktop/services.md §2). loginwindow starts it
 // first, with its end of a control connection as descriptor 3:
 //
 //   bootstrapd [--socket PATH] [--control-fd N] [--hold SECONDS] [--max-clients N] [--verbose]

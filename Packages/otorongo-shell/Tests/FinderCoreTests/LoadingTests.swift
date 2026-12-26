@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Reading what a window shows, off the main thread (PHASE4 S5.6): one disk
-// that hangs stops the window showing it and nothing else; nothing stale is
-// shown or chosen; what waits for a read runs when it lands.
+// Reading what a window shows, off the main thread
+// (docs/desktop/shell.md §5.11): one disk that hangs stops the window showing
+// it and nothing else; nothing stale is shown or chosen; what waits for a read
+// runs when it lands.
 
 import Foundation
 import Testing

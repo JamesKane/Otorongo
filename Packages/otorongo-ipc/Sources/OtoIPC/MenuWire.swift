@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// MenuWire: an application's vocabulary on the control plane (PHASE3 P3.7,
-// SERVICES-IPC-BUNDLES §4). Imported from ADE's MenuWire (AbyssBSD
+// MenuWire: an application's vocabulary on the control plane
+// (docs/desktop/services.md §4.1). Imported from ADE's MenuWire (AbyssBSD
 // desktop/de/menuwire/Wire.swift, 381a0bc4), relicensed BSD-2-Clause by the
 // owner. Changes: names go through `bootstrapd` (Bootstrap.swift); the D-Bus
 // `target` is gone; key names and slugs are read as bytes; packing throws.
@@ -26,7 +26,7 @@
 // **Large replies.** A record holds `IPC.maxRecord` at most, and a long menu
 // is bigger. A reply over `maxInline` bytes goes as an envelope instead:
 // `payload`, a descriptor of sealed memory holding the packed reply, and
-// `length`, its size (SERVICES-IPC-BUNDLES §3). One small record on a fresh
+// `length`, its size (docs/desktop/services.md §3.3). One small record on a fresh
 // connection never makes the application wait for its reader, which sending
 // the reply in pieces could.
 

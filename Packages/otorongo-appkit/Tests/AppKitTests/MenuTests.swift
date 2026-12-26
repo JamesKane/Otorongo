@@ -308,7 +308,7 @@ func sampleMenu(_ t: MenuTarget) -> NSMenu {
     }
 }
 
-/// The main menu over MenuWire, end to end: a stand-in for the Phase 4 menu
+/// The main menu over MenuWire, end to end: a stand-in for the menu
 /// bar asks from another thread while the app's run loop serves it.
 @MainActor @Suite(.serialized) struct MenuWireExportTests {
     /// Run `body` off the main thread while the run loop turns, until done.

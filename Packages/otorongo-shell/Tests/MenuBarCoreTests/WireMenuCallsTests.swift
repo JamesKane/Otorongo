@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The bar's calls over MenuWire (PHASE4 S2.3), to an application served in
-// this process from the same run loop, and to one that never answers.
+// The bar's calls over MenuWire (docs/desktop/shell.md §3.4), to an application
+// served in this process from the same run loop, and to one that never answers.
 
 import Testing
 import Foundation

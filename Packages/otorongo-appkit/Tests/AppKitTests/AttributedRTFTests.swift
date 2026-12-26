@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// PHASE5 T4: attributed strings to RTF and back. The bytes are OtoRTF's own
+// docs/frameworks/appkit-text.md §9: attributed strings to RTF and back. The bytes are OtoRTF's own
 // tests'; these check what the adapter makes of them.
 
 import Foundation

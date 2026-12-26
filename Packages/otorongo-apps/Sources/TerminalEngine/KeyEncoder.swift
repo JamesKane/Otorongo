@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Adapted from ADE's de/terminal (e329b0c2^, SALVAGE), changed to take
+// Adapted from ADE's de/terminal (e329b0c2^, docs/dev/engineering.md §2.3), changed to take
 // Cocoa's characters (function keys in 0xF700…, as `NSEvent` reports them)
 // instead of X11 keysyms.
 //
-// KeyEncoder — a key press into the bytes a terminal sends (PHASE5 T5).
+// KeyEncoder — a key press into the bytes a terminal sends (docs/desktop/applications.md §3.4).
 //
 // xterm's encodings, which is what `TERM=xterm-256color` tells a program to
 // expect: text as UTF-8; Control folds a letter to its C0 byte; Option is Meta

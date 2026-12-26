@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Sheets and drawers (PHASE5 T3, otorongo_window_v1). An application says a
-// window hangs from another of its own; the WindowServer keeps it there:
-// centred under the parent's title bar (a sheet) or at its side (a drawer),
+// Sheets and drawers (docs/desktop/windowserver.md §4.4, otorongo_window_v1). An
+// application says a window hangs from another of its own; the WindowServer keeps it
+// there: centred under the parent's title bar (a sheet) or at its side (a drawer),
 // in front of the parent, moving with it, and holding the keyboard the
 // parent would have had. The parent is modal to its sheet in the client
 // (AppKit drops the input it gets then); here a click on the parent brings

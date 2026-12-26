@@ -2,7 +2,7 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- SPDX-License-Identifier: BSD-2-Clause -->
 <!-- The menu bar's measured geometry, for what draws menu titles outside
-     SystemUIServer: AppKit's in-window menu strip (ADR-0004, PHASE4 S6.3).
+     SystemUIServer: AppKit's in-window menu strip (docs/frameworks/appkit.md §7.5).
      The values are the bar's own (Themes/Aqua/METRICS.md, "Menu bar titles";
      empty and full), which MenuBarCore's MenuBarMetrics holds as well.
      menubar.screenCorner is the rounding the `menubar` list draws in black at

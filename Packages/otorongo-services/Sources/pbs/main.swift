@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `pbs`, the pasteboard server (PHASE4 S4.2, D8). `loginwindow` starts it as
+// `pbs`, the pasteboard server (docs/desktop/services.md §4.2). `loginwindow` starts it as
 // a shell process and a service (`--shell-service com.otorongo.pbs=PATH`):
 // the selection is behind the privileged socket. It exits when the
 // WindowServer goes.

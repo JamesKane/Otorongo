@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Keyboard (PHASE6 S2), laid out from the references `keyboard-1` (Settings:
+// Keyboard (docs/desktop/applications.md §7.4), laid out from the references `keyboard-1` (Settings:
 // Key Repeat Rate, Delay Until Repeat, a field to test them in) and
 // `keyboard-2` (Full Keyboard Access).
 //

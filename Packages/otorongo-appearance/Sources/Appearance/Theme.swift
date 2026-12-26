@@ -2,7 +2,7 @@
 //
 // A theme: named colours, metrics and parameters, font families per role,
 // and draw lists. Loaded from `Theme.plist` and `parts/*.dl` in a theme
-// directory. A theme is data, never code (APPEARANCE §3): unknown keys are
+// directory. A theme is data, never code (docs/frameworks/appearance.md §7.2): unknown keys are
 // refused, and so is a draw list that names a token the theme lacks.
 
 import Foundation

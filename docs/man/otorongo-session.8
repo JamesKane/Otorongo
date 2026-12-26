@@ -119,8 +119,11 @@ OTO_PREFIX=/home/me/stage/usr/local otorongo-session
 .Xr open 1 ,
 .Xr otorongo-bundle 1
 .Pp
-.Pa docs/adr/0008-install-layout.md ,
-.Pa docs/USER-GUIDE.md
+.Pa docs/desktop/session.md ,
+.Pa docs/dev/packaging.md ,
+.Pa docs/guide/user-guide.md
 .Sh BUGS
 Another account cannot be logged in from the greeter until a loginwindow runs as root.
-Restart and Shut Down end the session with a message but do not act on the machine until then.
+Restart and Shut Down run
+.Xr shutdown 8 ,
+which acts only for root and for members of the group operator.

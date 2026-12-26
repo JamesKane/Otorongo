@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The `zwlr_foreign_toplevel_manager_v1` client (wlr-foreign-toplevel-management,
-// a standard protocol: ADR-0004). The Dock reads every window through it and
+// a standard protocol: docs/desktop/windowserver.md §4.3). The Dock reads every window through it and
 // tells the WindowServer where each window's tile is (`set_rectangle`), so a
 // minimise or restore flies to the real tile. Only a shell's privileged
 // connection is offered it. Bound only when asked for (`bindForeignToplevels`).

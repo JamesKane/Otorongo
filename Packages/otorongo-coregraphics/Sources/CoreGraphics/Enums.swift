@@ -2,7 +2,7 @@
 //
 // Quartz's enumerations, with Apple's raw values, so a C face for the
 // personality can declare CF_ENUM/CF_OPTIONS headers with the same values
-// and convert by raw value (ADR-0003, Phase 1 amendment).
+// and convert by raw value (docs/frameworks/coregraphics.md §1.7).
 
 public enum CGLineCap: Int32, Sendable { case butt = 0, round = 1, square = 2 }
 public enum CGLineJoin: Int32, Sendable { case miter = 0, round = 1, bevel = 2 }

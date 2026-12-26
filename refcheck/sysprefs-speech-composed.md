@@ -2,9 +2,9 @@
 
 # refcheck: System Preferences, Speech
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-17
-- Code: `Packages/otorongo-apps/Sources/SystemPreferencesPanes/SpeechPane.swift` (PHASE6 S2), pane id `speech`
+- Code: `Packages/otorongo-apps/Sources/SystemPreferencesPanes/SpeechPane.swift` (docs/desktop/applications.md §7.4), pane id `speech`
 
 ## Sources looked for
 

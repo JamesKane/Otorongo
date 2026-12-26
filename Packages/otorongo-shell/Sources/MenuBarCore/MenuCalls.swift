@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The bar's calls to an application (PHASE4 S2.3). Nothing here waits: each
-// call returns at once and answers on the main run loop. The seam lets tests
-// stand in for the application.
+// The bar's calls to an application (docs/desktop/shell.md §3.4). Nothing here
+// waits: each call returns at once and answers on the main run loop. The seam
+// lets tests stand in for the application.
 
 @unsafe @preconcurrency import Dispatch
 import Foundation

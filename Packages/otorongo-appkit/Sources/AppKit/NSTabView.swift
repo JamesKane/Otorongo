@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTabView and NSTabViewItem (PHASE5 T2), drawn with Appearance's `tabpane`
+// NSTabView and NSTabViewItem (docs/frameworks/appkit-controls.md §8), drawn with Appearance's `tabpane`
 // and `tab` (verified: power-1, display-1, timedate-1). Tabs sit centred
 // above the pane, 23 px tall, side by side; the selected one opens into the
 // pane's band (`tab.merge`). A tab is its label's width and 12 px each side

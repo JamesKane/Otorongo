@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// One application's menus in the bar (PHASE4 S2.3), with the test answering
-// for the application.
+// One application's menus in the bar (docs/desktop/shell.md §3.4), with the
+// test answering for the application.
 
 import Testing
 import Foundation

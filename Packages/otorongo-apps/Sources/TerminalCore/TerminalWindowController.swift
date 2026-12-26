@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // One Terminal window: a shell on a pty, drawn in a grid, with a scroller
-// (PHASE5 T5). The window is Jaguar's `commandprompt`: 503 by 366, 80 by 24
+// (docs/desktop/applications.md §3). The window is Jaguar's `commandprompt`: 503 by 366, 80 by 24
 // cells of 10-point Monaco in a content area 488 wide beside a scroller whose
 // foot makes room for the grow box. When the shell ends the window stays,
 // saying "[Process completed]", as Jaguar's did.

@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Dock's auto-hide (PHASE6 §10, PHASE7 S7). With Turn Hiding On the Dock slides off the edge it
-// stands on; the pointer going to that edge slides it back; the pointer leaving it, after a short
-// while, slides it away again. The Dock stays over the windows when it is out (it holds no exclusive
-// zone while hiding is on, so windows have the whole screen).
+// The Dock's auto-hide (docs/desktop/shell.md §4.9). With Turn Hiding On the Dock slides off the
+// edge it stands on; the pointer going to that edge slides it back; the pointer leaving it, after a
+// short while, slides it away again. The Dock stays over the windows when it is out (it holds no
+// exclusive zone while hiding is on, so windows have the whole screen).
 //
 // This is only the arithmetic and the little state machine, with no clock of its own: every call is given
 // the time, so the tests drive it with numbers and nothing sleeps.

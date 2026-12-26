@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Drag and drop between AppKit and the real WindowServer (PHASE4 S5.5).
+// Drag and drop between AppKit and the real WindowServer (docs/frameworks/appkit-exchange.md §2).
 
 import Testing
 
@@ -58,8 +58,7 @@ extension Sessions {
         #expect(beside.b > beside.r + 40, "the desktop beside it: \(beside)")
     }
 
-    /// The release is the drag's, so what follows with no button is a move
-    /// (Fable's drag review, 4).
+    /// The release is the drag's, so what follows with no button is a move.
     @Test func afterADragThePointerIsMovedNotDragged() throws {
         guard let s = try session("1") else { return }
         try drag(s, from: from, to: to)
@@ -113,8 +112,8 @@ extension Sessions {
         #expect(s.said("drag ended 1"), "\(s.appLines)")
     }
 
-    /// A drag asked for with no button held isn't carried (Fable's drag
-    /// review, 1): its source hears so, and the next one works.
+    /// A drag asked for with no button held isn't carried: its source hears
+    /// so, and the next one works.
     @Test func aDragTooLateToBeCarriedEndsAndTheNextWorks() throws {
         guard let s = try session("late") else { return }
         // Pressed, moved and released: the drag is asked for at the release.

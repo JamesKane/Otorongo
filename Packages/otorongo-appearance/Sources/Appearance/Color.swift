@@ -82,7 +82,7 @@ struct Color: Sendable, Equatable, CustomStringConvertible {
 
     // MARK: Graphite
 
-    /// The Graphite variant's recolouring of a colour (APPEARANCE: a colour variant of
+    /// The Graphite variant's recolouring of a colour (docs/frameworks/appearance.md §10: a colour variant of
     /// Aqua, not another style): chroma scaled down by `scale` for hues from `from` to `to`
     /// degrees (OKLCH; Aqua's blues sit near 240–265), fading out over `feather` degrees at
     /// each end. Lightness and alpha are kept, so every gradient keeps its relief and the

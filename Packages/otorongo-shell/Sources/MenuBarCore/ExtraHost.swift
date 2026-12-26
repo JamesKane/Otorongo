@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The bar's side of the menu extras (PHASE4 S2.6): helpers connect to its
-// service and send their items (OtoIPC's MenuExtraWire); an item lasts as
-// long as its helper's connection. Only the user's own processes are heard,
-// and any of those may put an item in the bar.
+// The bar's side of the menu extras (docs/desktop/shell.md §3.7): helpers
+// connect to its service and send their items (OtoIPC's MenuExtraWire); an item
+// lasts as long as its helper's connection. Only the user's own processes are
+// heard, and any of those may put an item in the bar.
 
 import Foundation
 @_spi(Otorongo) import AppKit

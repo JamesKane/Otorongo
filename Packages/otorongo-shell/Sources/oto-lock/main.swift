@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// oto-lock (PHASE6 S3): lock the screen. It needs the WindowServer's
-// privileged connection (`ext-session-lock`), so loginwindow starts it as a
-// shell service, or a test points WAYLAND_DISPLAY at the privileged socket.
+// oto-lock (docs/desktop/session.md §7.1): lock the screen. It needs the
+// WindowServer's privileged connection (`ext-session-lock`), so loginwindow starts it
+// as a shell service, or a test points WAYLAND_DISPLAY at the privileged socket.
 // It locks, covers every output, asks for the password of the person whose
 // session it is (PAM), and unlocks when it is right. Killed while locked, the
 // session stays locked: that is the protocol's point.

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Universal Access (PHASE6 S2), laid out from the references `accessibility-1`
+// Universal Access (docs/desktop/applications.md §7.4), laid out from the references `accessibility-1`
 // to `accessibility-4`: Seeing (zoom, white on black, grayscale), Hearing
 // (flash the screen for an alert), Keyboard (Sticky Keys, Slow Keys) and Mouse
 // (Mouse Keys), with the three switches at the foot.

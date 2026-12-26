@@ -156,7 +156,7 @@ package final class SurfaceScene: FrameSink {
     /// draws them (SurfaceRecord). Nil: wlroots' own textures.
     package var renderer: UnsafeMutablePointer<wlr_renderer>?
     /// The acquire point of a surface's current buffer, under explicit sync
-    /// (P2.7 sets it). Nil: no waits.
+    /// (docs/desktop/windowserver.md §3.3). Nil: no waits.
     package var acquire: ((UnsafeMutablePointer<wlr_surface>) -> (UnsafeMutablePointer<wlr_drm_syncobj_timeline>?, UInt64))?
     /// Textures drawn behind an acquire wait, all told.
     package private(set) var acquireWaits = 0

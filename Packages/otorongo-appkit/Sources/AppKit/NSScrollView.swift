@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSScrollView (PHASE4 S5.2): a clip view, its scrollers and a border.
+// NSScrollView (docs/frameworks/appkit-controls.md §3): a clip view, its scrollers and a border.
 // Jaguar's scrollers take their own room: the vertical one at the right, the
 // horizontal one at the bottom, and a blank square where they meet (drawn
 // white; no reference shows that corner in a plain scroll view).
@@ -204,7 +204,7 @@ open class NSScrollView: NSView {
         needsDisplay = true
     }
 
-    // MARK: The grow box's corner (PHASE5 T4)
+    // MARK: The grow box's corner
 
     /// The scroll view is in the window's bottom right corner, under its grow box: its vertical
     /// scroller stops a scroller's width short and the corner is a white square with a grey edge
@@ -212,7 +212,7 @@ open class NSScrollView: NSView {
     /// for, so the Finder's windows, checked against their references without it, stay as they are.
     @_spi(Otorongo) open var leavesRoomForGrowBox = false { didSet { if leavesRoomForGrowBox != oldValue { tile() } } }
 
-    // MARK: The ruler (PHASE5 T4)
+    // MARK: The ruler (docs/frameworks/appkit-text.md §8)
 
     /// Whether the scroll view has a horizontal ruler to show; `rulersVisible` shows it.
     open var hasHorizontalRuler = false { didSet { if hasHorizontalRuler != oldValue { tile() } } }

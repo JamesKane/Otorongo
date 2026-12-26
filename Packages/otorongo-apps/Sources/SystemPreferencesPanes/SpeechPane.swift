@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Speech (PHASE6 S2), composed (`refcheck/sysprefs-speech-composed.md`).
+// Speech (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-speech-composed.md`).
 // Jaguar's pane has Speech Recognition and Text to Speech tabs. Recognition is
 // not built. For Text to Speech the voice and the speaking rate are kept in
 // the defaults; no speech synthesiser reads them yet.

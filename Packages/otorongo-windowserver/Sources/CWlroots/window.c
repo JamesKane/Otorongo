@@ -1,10 +1,10 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * otorongo_window_v1 (PHASE5 T3): a window hangs from another of the same
- * application, as a sheet from the title bar or a drawer from a side. The
- * wire side only; where the window goes and what it covers is Swift's,
- * through the hooks (Compositor.swift). C for the same reason as the rest of
- * this target: libwayland's implementation tables.
+ * otorongo_window_v1 (docs/desktop/windowserver.md §4.4): a window hangs from
+ * another of the same application, as a sheet from the title bar or a drawer
+ * from a side. The wire side only; where the window goes and what it covers is
+ * Swift's, through the hooks (Compositor.swift). C for the same reason as the
+ * rest of this target: libwayland's implementation tables.
  */
 #include "cwlroots.h"
 #include "otorongo-window-v1-protocol.h"

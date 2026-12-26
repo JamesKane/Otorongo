@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What Activity Monitor shows, from the system's process table (PHASE5 T7):
+// What Activity Monitor shows, from the system's process table (docs/desktop/applications.md §5):
 // each process as a row, with CPU use worked out between two samples and
 // memory as a share of what the machine has. No AppKit here, and nothing
 // that reads the system unless it is told where to: the source, the clock

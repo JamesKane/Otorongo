@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The real menu bar (SystemUIServer, PHASE4 S2.5) over Currency Converter
+// The real menu bar (SystemUIServer, docs/desktop/shell.md §3) over Currency Converter
 // under a headless WindowServer. The fonts are substitutes, so the pointer
 // is only sent where text widths don't matter: the system menu, just right
 // of it (the application menu), and rows of an open menu; the other menus

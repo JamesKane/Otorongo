@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The attributed-string keys AppKit defines, NSParagraphStyle and NSTextTab
-// (PHASE5 T1). Spellings follow Apple's public documentation. A paragraph
+// (docs/frameworks/appkit-text.md §7). Spellings follow Apple's public documentation. A paragraph
 // style is an attribute value, so it derives from `OtoAttributeValue` (the
 // run array of Foundation's attributed string needs that; see its header).
 

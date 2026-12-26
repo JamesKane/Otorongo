@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Adapted from ADE's de/terminal (e329b0c2^, SALVAGE): the same author's code.
-// VTParser — bytes from a program into terminal actions (PHASE5 T5).
+// Adapted from ADE's de/terminal (e329b0c2^, docs/dev/engineering.md §2.3): the same author's code.
+// VTParser — bytes from a program into terminal actions (docs/desktop/applications.md §3.2).
 //
 // The state machine is the one Paul Williams drew for DEC's VT500 series
 // (vt100.net/emu/dec_ansi_parser), cut to what an xterm-subset needs: ground,

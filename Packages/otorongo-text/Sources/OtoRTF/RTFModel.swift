@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The neutral document model RTF is read into and written from (PHASE5 T4).
+// The neutral document model RTF is read into and written from (docs/frameworks/text.md §8).
 // It knows nothing of AppKit: AppKit's adapter turns it into an attributed
 // string and back. Lengths are in points (RTF's twips are divided by 20, its
 // half-points by 2); text is UTF-16, as `NSString` indexes it.

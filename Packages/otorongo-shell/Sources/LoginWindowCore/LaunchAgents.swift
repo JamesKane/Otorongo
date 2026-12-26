@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Services declared in property lists (PHASE4 S4.4, SERVICES-IPC-BUNDLES §2),
-// with `launchd.plist(5)`'s key names, as Apple's documentation gives them:
-// `Label`, `ProgramArguments`, `MachServices`, `KeepAlive` and `Disabled`.
-// One that isn't kept alive starts when its service is first looked up.
+// Services declared in property lists (docs/desktop/session.md §2.7,
+// docs/desktop/services.md §2.6), with `launchd.plist(5)`'s key names, as
+// Apple's documentation gives them: `Label`, `ProgramArguments`,
+// `MachServices`, `KeepAlive` and `Disabled`. One that isn't kept alive starts
+// when its service is first looked up.
 //
 // What is read (**Proposed**): XML only; `ProgramArguments[0]` an absolute
 // path; at most one name in `MachServices`, since a process is granted one;

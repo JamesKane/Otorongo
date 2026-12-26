@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The standard protocols of P2.7 and the privileged socket and shell
-// protocol of P2.8, each with a real client: a headless WindowServer at
-// 1000 Hz and the C test client, in turn on the test's thread.
+// The standard protocols, the privileged socket and the shell protocol
+// (docs/desktop/windowserver.md §4), each with a real client: a headless
+// WindowServer at 1000 Hz and the C test client, in turn on the test's thread.
 
 import Foundation
 import Testing
@@ -17,7 +17,7 @@ import Glibc
 
 private let red: UInt32 = 0xFFFF_0000, blue: UInt32 = 0xFF00_00FF, grey: UInt32 = 0xFF80_8080
 
-/// What only the shell may bind (WINDOWSERVER-AND-SHELL §4.2).
+/// What only the shell may bind (docs/desktop/windowserver.md §4.2).
 private let privilegedInterfaces = [
     "zwlr_layer_shell_v1", "zwlr_screencopy_manager_v1", "zwlr_foreign_toplevel_manager_v1",
     "ext_foreign_toplevel_list_v1", "zwlr_output_manager_v1", "ext_session_lock_manager_v1", "otorongo_shell_v1",
@@ -95,7 +95,7 @@ extension Wlroots {
         #expect(tc_shell_applications(shell) == 2 && tc_shell_windows(shell) == 3)
     }
 
-    // MARK: otorongo-menu-v1 (PHASE3 P3.7)
+    // MARK: otorongo-menu-v1 (docs/desktop/windowserver.md §4.4)
 
     /// An application says where its menus live; the shell hears the front
     /// application's address, and only that, and follows it as it changes.
@@ -217,7 +217,7 @@ extension Wlroots {
     }
 
     /// An application behind can't put itself in front by asking; the one in
-    /// front can let another come (PHASE4 S3.0).
+    /// front can let another come (docs/desktop/windowserver.md §5.2).
     @Test func onlyTheApplicationInFrontCanHandOverTheFront() throws {
         let h = try Harness()
         let back = try h.connect(), front = try h.connect()

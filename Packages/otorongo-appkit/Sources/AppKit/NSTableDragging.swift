@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Dragging a table's and an outline's rows, and dropping on them (PHASE4
-// S5.6), from Apple's public documentation: the current methods, with a
-// pasteboard writer for each row.
+// Dragging a table's and an outline's rows, and dropping on them
+// (docs/frameworks/appkit-controls.md §4.4), from Apple's public documentation: the current
+// methods, with a pasteboard writer for each row.
 //
 // A press that moves more than a few points asks for the dragged rows'
 // writers: the selected rows where the press was on one, else that row. With

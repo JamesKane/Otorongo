@@ -25,9 +25,9 @@ package final class SessionServices: DockServices {
         }
     }
 
-    /// How long `lsd` is waited for: `loginwindow` starts it and the Dock
-    /// together, and nothing yet starts a service when it is asked for
-    /// (S4.4). Waiting is on the call's own thread.
+    /// How long `lsd` is waited for at login (docs/desktop/shell.md §4.2):
+    /// `loginwindow` starts it and the Dock together. Waiting is on the
+    /// call's own thread.
     private nonisolated static let patience = 50
     private nonisolated static let pause: useconds_t = 100_000
 

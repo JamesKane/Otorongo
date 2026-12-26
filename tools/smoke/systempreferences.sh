@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 S1: System Preferences runs in a real (headless) session. A click on
+# System Preferences (docs/desktop/applications.md §7.1) runs in a real (headless) session. A click on
 # the General icon of Show All shows that pane, and a click on the toolbar's
 # Show All returns to the list (the program traces `select general` and
 # `showAll`, OTO_PREFS_TRACE); left alone, it uses next to no CPU.

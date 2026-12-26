@@ -1,23 +1,26 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-livescene: a screen made by the real WindowServer, for reference checks
-// of what it draws itself: the Aqua frames and the window shadows (PHASE2
-// P2.12). It runs a headless WindowServer in-process, opens windows with the
-// test client, places them through remembered places, makes one active,
-// hides the pointer and writes the main display as a PNG.
+// of what it draws itself: the Aqua frames and the window shadows
+// (docs/desktop/windowserver.md §9). It runs a headless WindowServer
+// in-process, opens windows with the test client, places them through
+// remembered places, makes one active, hides the pointer and writes the main
+// display as a PNG.
 //
 //   oto-livescene --width W --height H --out FILE.png [--desktop #rrggbb]
 //                 [--window x,y,w,h,#rrggbb,title ...] [--active N]
 //                 [--app PATH [--scene NAME]]
 //                 [--effect scale|genie|expose[:PROGRESS] [--hover N]]
 //
-// `--effect` freezes a window effect part way (PHASE6 S4) and captures it:
-// `scale` or `genie` minimises the active window and holds the flight at
-// PROGRESS (0 to 1, default 0.5); `expose` opens Exposé, holds it at
-// PROGRESS (default 1) and, with `--hover N`, puts the pointer on window N.
+// `--effect` freezes a window effect part way
+// (docs/desktop/windowserver.md §6.5) and captures it: `scale` or `genie`
+// minimises the active window and holds the flight at PROGRESS (0 to 1, default
+// 0.5); `expose` opens Exposé, holds it at PROGRESS (default 1) and, with
+// `--hover N`, puts the pointer on window N.
 //
-// With `--app`, the windows are an AppKit app's own (PHASE3 P3.10): the app
-// at PATH is started against this WindowServer with `--scene NAME`, and each
+// With `--app`, the windows are an AppKit app's own
+// (docs/dev/reference-screens.md): the app at PATH is started against this
+// WindowServer with `--scene NAME`, and each
 // `--window` names one of its windows by title (the colour is ignored). The
 // app draws its own Aqua frame; this places it through remembered places
 // (its app id is the executable's name), makes one active, waits until the

@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * The machine's facts for System Profiler (backlog D42): sysctl values, the
- * kernel environment, the boot time, the volumes with their sizes and the
+ * The machine's facts for System Profiler (docs/desktop/applications.md §6.1):
+ * sysctl values, the kernel environment, the boot time, the volumes with their sizes and the
  * network interfaces with their addresses. See oto_platform.h.
  */
 #if defined(__linux__) && !defined(_GNU_SOURCE)

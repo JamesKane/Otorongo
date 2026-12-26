@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-terminalscene: a Terminal window showing what the `commandprompt`
-// reference shows, for otorongo-refcheck's live scenes (PHASE5 T5). No shell
+// reference shows, for otorongo-refcheck's live scenes (docs/desktop/applications.md §3). No shell
 // runs: the reference's text is fed to the screen as a program's output. A
 // development tool, not part of the product.
 //

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Displays (PHASE6 S2), laid out from the references `display-1` (the Display
+// Displays (docs/desktop/applications.md §7.4), laid out from the references `display-1` (the Display
 // tab: resolutions, colours, refresh rate, two checkboxes) and `display-2`
 // (the Color tab: the profile list and Calibrate).
 //

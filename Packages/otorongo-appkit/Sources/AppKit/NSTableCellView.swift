@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTableCellView (PHASE4 S5.6), from Apple's public documentation: a cell
+// NSTableCellView (docs/frameworks/appkit-controls.md §4.1), from Apple's public documentation: a cell
 // of a view-based table, with a picture and a text field. The table gives it
 // the data source's object value, and says when its row is drawn selected,
 // which it passes on as a background style: to the cell of each control in

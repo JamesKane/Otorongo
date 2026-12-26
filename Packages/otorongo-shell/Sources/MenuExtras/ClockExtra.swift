@@ -2,7 +2,7 @@
 //
 // The clock: the day and time in words, as `empty` shows it ("Wed 4:10 PM").
 // Its menu's items are from memory, unverified (no gallery shot shows the
-// menu); only the date is real, and nothing in it can be chosen yet (D13).
+// menu); only the date is real, and nothing in it can be chosen yet.
 
 @_spi(Otorongo) import OtoIPC
 #if canImport(Glibc)

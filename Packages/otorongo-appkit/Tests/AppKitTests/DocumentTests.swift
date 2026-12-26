@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// PHASE5 T3: the document family. An app opens and saves through a sheet.
+// docs/frameworks/appkit-windows.md §12: the document family. An app opens and saves through a sheet.
 
 import Foundation
 import Testing

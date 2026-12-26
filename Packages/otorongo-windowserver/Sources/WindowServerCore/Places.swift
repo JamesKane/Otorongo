@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Remembered window places: a window reopens where it was left, by app and
-// title, as Jaguar's windows do (WINDOWSERVER-AND-SHELL §5). ADE kept them in
-// a PoolConfig file (undertow WindowPlaces.swift, e329b0c2^/381a0bc4,
+// title, as Jaguar's windows do (docs/desktop/windowserver.md §5.1). ADE kept
+// them in a PoolConfig file (undertow WindowPlaces.swift, e329b0c2^/381a0bc4,
 // relicensed BSD-2-Clause by the owner); here they live in the
 // WindowServer's preferences domain, as everything else Otorongo remembers.
 

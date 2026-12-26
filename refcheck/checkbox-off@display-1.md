@@ -36,6 +36,6 @@ None recorded.
   shadow masked (that method counts translucency twice,
   refcheck/parts-controls.md); the shadow is judged over a real background
   by the live check `appkit-checkbox-off@display-1`, which passes.
-- 2026-11-28 (PHASE3 §12 review): the side shadow became a vertical gradient
+- 2026-11-28: the side shadow became a vertical gradient
   measured from display-1 and power-1 (it darkens down the box and fades at
   its foot); re-recorded on that render.

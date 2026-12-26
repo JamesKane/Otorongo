@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The running applications, as any client has them (otorongo-workspace-v1,
-// PHASE4 S5.5).
+// docs/desktop/windowserver.md §4.4).
 
 #if canImport(Glibc)
 import Glibc

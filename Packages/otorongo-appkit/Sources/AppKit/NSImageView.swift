@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSImageView (PHASE4 S5.6), from Apple's public documentation: a picture
+// NSImageView (docs/frameworks/appkit-controls.md §2), from Apple's public documentation: a picture
 // in a frame. Not here: editing it by dragging, cut and paste, frame styles
 // and animation. A click goes to the view behind, as nothing here takes it.
 

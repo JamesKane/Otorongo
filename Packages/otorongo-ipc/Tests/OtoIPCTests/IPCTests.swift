@@ -185,7 +185,7 @@ final class CurrentIPCTests: XCTestCase {
     /// Without MSG_NOSIGNAL this raises SIGPIPE and the process dies silently
     /// with status 141 — which is exactly how `abyssctl quit` failed about one
     /// run in three on FreeBSD, looking for all the world like a supervisor
-    /// that ignored the request (HANDOFF §2.33). If this test ever hangs or
+    /// that ignored the request (docs/desktop/services.md §3.2). If this test ever hangs or
     /// crashes the whole suite rather than failing, that protection is gone.
     func testWritingToAClosedPeerErrorsRatherThanKillingUs() throws {
         var sv: [Int32] = [-1, -1]
@@ -277,7 +277,7 @@ final class CurrentIPCTests: XCTestCase {
     /// connections on FreeBSD only — and then `recvmsg` returns EAGAIN whenever
     /// the request hasn't landed yet, and the service drops a good client. That
     /// failed roughly half of all `abyssctl quit` calls, and passed every time
-    /// on Linux (HANDOFF §2.33).
+    /// on Linux (docs/dev/engineering.md §10.3).
     func testAcceptedConnectionsAreBlockingEvenFromANonBlockingListener() throws {
         let dir = try scratchRuntimeDir()
         defer { unsetenv("OTO_RUNTIME_DIR"); _ = rmdirTree(dir) }

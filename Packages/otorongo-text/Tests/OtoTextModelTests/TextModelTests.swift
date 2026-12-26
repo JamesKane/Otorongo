@@ -140,7 +140,7 @@ final class TextModelTests: XCTestCase {
         XCTAssertNil(l.vertical(from: p(0, 3), by: -1, goalX: 3))
     }
 
-    // MARK: - Regressions (PHASE1 P1.9)
+    // MARK: - Regressions (docs/frameworks/text.md §9)
 
     /// Find Previous with the caret at the very end finds the match nearest
     /// the start too (ADE's Swift missed it).

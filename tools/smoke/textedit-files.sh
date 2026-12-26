@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE5 T3/T4 exit: TextEdit opens and saves through the real panels. A real
+# TextEdit opens and saves through the real panels (docs/frameworks/appkit-windows.md §10). A real
 # (headless) session; the keys are typed through the virtual keyboard. A new
 # document is typed into and saved with Command-S (the Save sheet: a name, Return),
 # and the file is read back from disk; then Command-O opens the Open panel,

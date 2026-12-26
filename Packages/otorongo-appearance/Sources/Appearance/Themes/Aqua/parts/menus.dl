@@ -3,7 +3,7 @@
 # Coordinates are the widget's own (0 0 its top-left, y down). See
 # DrawList.swift for the format. Started from ADE's lists (e329b0c2^),
 # relicensed BSD-2-Clause by the owner; every list is re-verified against the
-# Mac OS X 10.2 references (docs/REFERENCE-SCREENS.md).
+# Mac OS X 10.2 references (docs/dev/reference-screens.md).
 
 # A pull-down (or pop-up) menu's paper: the band pinstripe (#ffffff
 # #fafafa #e9e9e9 #fafafa, white on rows 0, 4, 8 … of the menu), 95 %
@@ -48,14 +48,14 @@ end
 # arrow is a solid #59595a triangle, 10 rows tall (item rows 3–12) and 7 px
 # wide, its tip 10.5 px from the menu's right edge (full: Services ▸,
 # x231–238, y80–89). No gallery shot shows a
-# check mark: composed in the item's text colour (REFERENCE-SCREENS §5).
+# check mark: composed in the item's text colour (docs/dev/reference-screens.md §5).
 list menu.check
   path 8 h/2+1 8+3 h/2+4 8+8 h/2-4
   stroke $color 1.6 round
 end
 
 # A mixed item's mark, a dash where the check would be. No gallery shot
-# shows one: composed to match menu.check (REFERENCE-SCREENS §5).
+# shows one: composed to match menu.check (docs/dev/reference-screens.md §5).
 list menu.mixed
   path 8 h/2 16 h/2
   stroke $color 1.6 round

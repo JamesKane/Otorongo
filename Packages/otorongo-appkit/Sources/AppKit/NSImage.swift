@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSImage (PHASE4 S1.3), from Apple's public documentation: what the menu
+// NSImage (docs/frameworks/appkit-windows.md §8), from Apple's public documentation: what the menu
 // bar and the Dock need to show an icon. The public members below have
 // documentation pages today, except lockFocus() and unlockFocus(), whose
 // pages exist, date them to Mac OS X 10.0 and mark them deprecated in

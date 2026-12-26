@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// SessionLock: the screen lock's client side (PHASE6 S3), `ext-session-lock-v1`
-// (ADR-0004: a standard protocol). The compositor offers it on the
+// SessionLock: the screen lock's client side (docs/desktop/session.md §7.1), `ext-session-lock-v1`
+// (docs/desktop/windowserver.md §4.3: a standard protocol). The compositor offers it on the
 // privileged connection only. A lock covers every output with a `LockWindow`;
 // while it stands the compositor shows nothing else and sends keys to these
 // surfaces alone.

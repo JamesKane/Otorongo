@@ -11,7 +11,6 @@ Written in mdoc. Read one with `man ./otorongo-bundle.1` (or `mandoc`/`groff -ma
 | [open(1)](open.1) | start an application, open a document or show a folder |
 | [otorongo-session(8)](otorongo-session.8) | start a desktop session (the page is the installed script's, `@PREFIX@` is its install prefix) |
 
-`defaults(1)` reads and writes the preference domains, `~/.config/<domain>.plist` ([ADR-0006](../adr/0006-app-bundles-and-plists.md)).
+`defaults(1)` reads and writes the preference domains, `~/.config/<domain>.plist` ([docs/desktop/services.md](../desktop/services.md)).
 
-`otorongo-bundle`'s flags may grow; its page describes the interface of December 2026, and `otorongo-bundle --help` prints
-the current one.
+`otorongo-bundle --help` prints the tool's current flags.

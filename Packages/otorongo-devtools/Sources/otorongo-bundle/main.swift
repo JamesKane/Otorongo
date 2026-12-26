@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// otorongo-bundle: make Foo.app from a SwiftPM product (PHASE3 P3.8, PHASE7 S2).
+// otorongo-bundle: make Foo.app from a SwiftPM product (docs/desktop/services.md §5.3, docs/desktop/applications.md §9.1).
 //
 //   swift build -c release --product Foo
 //   otorongo-bundle --build-dir .build/release --product Foo --identifier org.example.Foo

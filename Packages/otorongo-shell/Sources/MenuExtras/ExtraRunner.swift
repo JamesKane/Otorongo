@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A menu extra's helper process (PHASE4 S2.6): connect to the menu bar, send
-// the item whenever it changes, hear what the person chose, and end when the
-// bar does. No run loop: one descriptor and a timeout.
+// A menu extra's helper process (docs/desktop/shell.md §3.7): connect to the
+// menu bar, send the item whenever it changes, hear what the person chose, and
+// end when the bar does. No run loop: one descriptor and a timeout.
 
 @_spi(Otorongo) import OtoIPC
 @_spi(Otorongo) import OtoPlatform

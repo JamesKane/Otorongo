@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Window and menu shadows (PHASE2 P2.10). The compositor draws them from the
-// window's geometry; each kind is blurred once per scale into a nine-slice,
-// and a window of any size reuses it, so no frame ever blurs.
+// Window and menu shadows (docs/desktop/windowserver.md §5.4). The compositor
+// draws them from the window's geometry; each kind is blurred once per scale
+// into a nine-slice, and a window of any size reuses it, so no frame ever
+// blurs.
 //
 // The shadow is a blurred rectangle: the window, spread by `spread` at the
 // sides and the foot, its top edge `dy − topSpread` below the window's,
@@ -10,20 +11,20 @@
 // clipped at the window's top edge: nothing is drawn above it.
 //
 // The active window's shadow is fitted to three references over white,
-// which agree to a level (refcheck/metrics-chrome.md "Window shadow",
-// PHASE2 P2.12): `aboutgui`, `texteditor` and `menu-1`. Beside the window,
+// which agree to a level (refcheck/metrics-chrome.md "Window shadow"):
+// `aboutgui`, `texteditor` and `menu-1`. Beside the window,
 // 14 px from `#9f9f9f` to `#fdfdfd`; under it, 23 px from `#515151` to
 // `#fefefe`; the corners and the top of the sides as a separable product of
 // the two. σ 6.475, spread 0.5, 7.875 down, top edge 2 above that, 76 %
-// black: every measured pixel within 5 levels (ADE's single-offset fit of
-// Phase 2's first pass erred by 16 at the top of the sides).
+// black: every measured pixel within 5 levels (a single-offset fit, as ADE's
+// was, errs by 16 at the top of the sides).
 //
-// Unverified (REFERENCE-SCREENS §5 route, refcheck/window-shadow-inactive.md):
-// the inactive shadow. No reference shows an inactive window's shadow on a
-// plain background; Jaguar's is smaller and lighter, and the values here
-// keep the active shape at a smaller σ and offset. The menu shadow follows
-// METRICS.md "Menu shadow" (`#999999` just under the menu, to the right and
-// below) and is unverified too.
+// Unverified (docs/dev/reference-screens.md §5 route,
+// refcheck/window-shadow-inactive.md): the inactive shadow. No reference shows
+// an inactive window's shadow on a plain background; Jaguar's is smaller and
+// lighter, and the values here keep the active shape at a smaller σ and offset.
+// The menu shadow follows METRICS.md "Menu shadow" (`#999999` just under the
+// menu, to the right and below) and is unverified too.
 
 @_spi(Otorongo) import CoreGraphics
 @_spi(Otorongo) import Appearance

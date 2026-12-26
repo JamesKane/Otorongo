@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Services (PHASE5 T6): the menu a registry fills, the responder chain that
+// Services (docs/frameworks/appkit-exchange.md §3): the menu a registry fills, the responder chain that
 // decides what is enabled, a service run with a requestor's selection and
 // its result read back, and the provider that answers one. The registry and
 // the carrier are the tests' own, so no process or socket is involved.

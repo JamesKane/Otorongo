@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The WindowServer's messages to `dbus-bridge` (ForeignMenuWire, PHASE4
-// S6.2), sent without ever making the compositor wait.
+// The WindowServer's messages to `dbus-bridge` (ForeignMenuWire,
+// docs/desktop/foreign-apps.md §2.2), sent without ever making the compositor
+// wait.
 //
 // Looking a service up asks bootstrapd and waits for its answer, and a
 // bridge that is slow to read could hold a send: neither may happen on the

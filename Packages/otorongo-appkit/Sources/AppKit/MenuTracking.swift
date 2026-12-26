@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Menu tracking (PHASE3 P3.6): a pop-up or context menu open on screen,
+// Menu tracking (docs/frameworks/appkit.md §7.3): a pop-up or context menu open on screen,
 // its highlighted row, its submenus and its keys. The behaviour is ADE's
 // AquaMenu (AbyssBSD desktop/de/aqua/AquaMenu.swift and Commands.swift,
 // 381a0bc4, relicensed BSD-2-Clause by the owner): rows of 19 px with 4 px
@@ -39,7 +39,7 @@ public enum MenuMetrics {
     /// Key equivalents end this far inside the right edge.
     public static let keyRightInset: CGFloat = 13
     /// Between the longest title, keyed or not, and the key column (full:
-    /// "About Address Book" ends 12 px before ⌘H and ⌘Q; PHASE4 S2.9).
+    /// "About Address Book" ends 12 px before ⌘H and ⌘Q; docs/dev/reference-screens.md).
     public static let keyGap: CGFloat = 12
     /// Room for the submenu arrow at the right (w−19 … w−10.5).
     public static let arrowRoom: CGFloat = 24
@@ -198,7 +198,7 @@ public final class MenuTracker {
         let text = Appearance.theme.color("menuText") ?? CGColor(gray: 0, alpha: 1)
         let onHighlight = Appearance.theme.color("menuTextOnHighlight") ?? CGColor(gray: 1, alpha: 1)
         // No reference shows a disabled item: Jaguar's grey, about half
-        // black (REFERENCE-SCREENS §5; unverified).
+        // black (docs/dev/reference-screens.md §5; unverified).
         let disabled = CGColor(gray: 0.5, alpha: 1)
         for (i, r) in rows.enumerated() {
             let line = CGRect(x: 0, y: r.y, width: w, height: r.height)

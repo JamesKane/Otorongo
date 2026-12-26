@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// wlr-layer-shell, server side (PHASE2 P2.7): what the shell is built on.
-// The desktop is a BACKGROUND surface, the menu bar a TOP strip with an
-// exclusive zone, the Dock a BOTTOM shelf. Offered only on the privileged
-// socket (P2.8): an ordinary app cannot draw over the menu bar.
+// wlr-layer-shell, server side (docs/desktop/windowserver.md §5.3): what the
+// shell is built on. The desktop is a BACKGROUND surface, the menu bar a TOP
+// strip with an exclusive zone, the Dock a TOP shelf at an edge. Offered only on the
+// privileged socket (docs/desktop/windowserver.md §4.2): an ordinary app cannot
+// draw over the menu bar.
 //
 // From ADE (e329b0c2^/381a0bc4, undertow LayerShell.swift), relicensed
 // BSD-2-Clause by the owner. `LayerArrange.place` is ADE's pure placement

@@ -1,6 +1,6 @@
 # refcheck: gadget-lights-hover
 
-- Verdict: **no gallery reference** (REFERENCE-SCREENS §5), unverified
+- Verdict: **no gallery reference** (docs/dev/reference-screens.md §5), unverified
 - Date: 2026-11-28
 - Parts: `gadget.close`, `gadget.minimize`, `gadget.zoom`, states `hover`
   and `pressed` (active window, regular size)

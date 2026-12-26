@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A TextEdit document (PHASE5 T4): rich text (RTF) or plain text. The text is
+// A TextEdit document (docs/desktop/applications.md §2): rich text (RTF) or plain text. The text is
 // in a text storage the document owns, so the window can come and go; the
 // file's bytes are read and written here.
 //

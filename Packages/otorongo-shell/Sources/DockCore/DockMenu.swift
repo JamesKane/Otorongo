@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // What a tile's menu offers: held down, or pressed with the other button
-// (PHASE4 S3.6). Aqua Human Interface Guidelines (2002), "Dock Menus": "The
-// menu lists the application's open windows and contains the Show In Finder
-// and Quit commands. If the tile has not been permanently added to the Dock,
-// the command Keep In Dock also appears"; an application's own items go
-// "above the standard Dock menu items". Its Figure 3-2 (iTunes) shows the
+// (docs/desktop/shell.md §4.4). Aqua Human Interface Guidelines (2002), "Dock
+// Menus": "The menu lists the application's open windows and contains the Show
+// In Finder and Quit commands. If the tile has not been permanently added to
+// the Dock, the command Keep In Dock also appears"; an application's own items
+// go "above the standard Dock menu items". Its Figure 3-2 (iTunes) shows the
 // order: the windows, a separator, the application's items, a separator,
 // Show In Finder and Quit (refcheck/dock-menu.md). The Finder's own tile
 // offers neither to quit it nor to take it out, nor to show itself.

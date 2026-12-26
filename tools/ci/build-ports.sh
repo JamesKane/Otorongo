@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# Build Otorongo's ports (./ports, PHASE7 S3) against a FreeBSD ports tree, unprivileged, in the CI jail:
+# Build Otorongo's ports (./ports, docs/dev/packaging.md §3.1) against a FreeBSD ports tree, unprivileged, in the CI jail:
 #
 #   tools/dev freebsd tools/ci/build-ports.sh [options] [PORT...]
 #

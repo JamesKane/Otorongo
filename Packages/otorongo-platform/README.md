@@ -1,3 +1,3 @@
 # otorongo-platform
 
-See [docs/ARCHITECTURE.md §6.1](../../docs/ARCHITECTURE.md) for what this package is and what it may depend on, and [docs/PHASE1.md](../../docs/PHASE1.md) for its Phase 1 work.
+See [docs/overview/architecture.md §6.1](../../docs/overview/architecture.md) for what this package is and what it may depend on, and [docs/frameworks/overview.md §2.1](../../docs/frameworks/overview.md) for what it holds.

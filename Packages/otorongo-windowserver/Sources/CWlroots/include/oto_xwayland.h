@@ -1,9 +1,10 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * XWayland, behind a small C interface (P6.0d: opt-in). wlroots' XWayland
- * headers pull in xcb; Swift never sees them. Every type here is opaque, and
- * the whole interface exists on a wlroots built without XWayland too, where
- * `tw_xwayland_available` is false and the rest does nothing.
+ * XWayland, behind a small C interface (docs/desktop/foreign-apps.md §4:
+ * opt-in). wlroots' XWayland headers pull in xcb; Swift never sees them. Every
+ * type here is opaque, and the whole interface exists on a wlroots built
+ * without XWayland too, where `tw_xwayland_available` is false and the rest
+ * does nothing.
  */
 #ifndef OTO_XWAYLAND_H
 #define OTO_XWAYLAND_H

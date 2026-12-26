@@ -2,13 +2,13 @@
 
 # refcheck: the Finder's screens with no reference
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-01
 
 ## Sources looked for
 
 None of the gallery's ten `filemanager`, `trashcan` and `empty` images that
-Phase 4 uses (`filemanager-1`–`4`, `trashcan`, `empty`) shows anything below;
+the Finder uses (`filemanager-1`–`4`, `trashcan`, `empty`) shows anything below;
 `filemanager-5`–`7` are column view. The only alert-style dialogs are in
 `logout` and `shutdownwindow-*`, which the Finder's panel follows (below).
 For the rest, §5's first two steps are **not done** (a second Jaguar source;

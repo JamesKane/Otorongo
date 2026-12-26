@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // `org.freedesktop.Notifications` on the application's session "bus"
-// (PHASE4 S7.N, FOREIGN-APPS §3), answered by the bridge as a `BusService`.
+// (docs/desktop/foreign-apps.md §3.5), answered by the bridge as a `BusService`.
 // Written from the Desktop Notifications Specification 1.2's interface
-// (a protocol is an interface, ADR-0002 amendments; no one's code read).
+// (a protocol is an interface, docs/dev/engineering.md §2.2; no one's code read).
 //
 // Pure apart from two seams: `send` puts a signal on one application's
 // connection, and `display` is the banner, if one is there. The service is

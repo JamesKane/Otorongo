@@ -1,4 +1,4 @@
-# Parts: containers and Finder (PHASE1 P1.13/P1.19, group G3)
+# Parts: containers and Finder (group G3)
 
 Owner files: `Themes/Aqua/parts/containers.dl`, `parts/finder.dl` (in
 `Packages/otorongo-appearance/Sources/Appearance/`). Region recipes for these
@@ -10,7 +10,7 @@ not in the gallery set).
 
 Status: **pass** = the check passes; **deviations** = recorded with the
 remaining differences listed in the record; **unverified** = no gallery
-reference (REFERENCE-SCREENS §5).
+reference (docs/dev/reference-screens.md §5).
 
 | Part | States / params | Reference (region) | Status | Record |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ reference: 9 (`progress.indeterminate`, `listview.stripe`, `groupbox`,
 `finder.namefield.caret`, `segmented.label` text, `listview.selection`'s
 focused blue). Not compared: `finder.viewswitch` (artwork).
 
-## Outline and table header parts (PHASE4 S5.3)
+## Outline and table header parts (docs/frameworks/appkit-controls.md §4.3 and §5)
 
 In `parts/outline.dl`, drawn pixel by pixel from the pixels measured, so the
 checks of the reference each was measured from hold by construction; the open

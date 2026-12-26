@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Golden images: each part, frozen **after** it passed its reference check
-// (REFERENCE-SCREENS §2 step 6). A golden guards against regressions; it is
+// (docs/dev/reference-screens.md §2 step 6). A golden guards against regressions; it is
 // never the reference.
 //
 // Goldens/<group>.plist lists the renders: an array of

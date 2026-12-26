@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The padlock's part that decides (PHASE6 P6.0b): a click on a shut lock asks
+// The padlock's part that decides (docs/desktop/applications.md §7.3): a click on a shut lock asks
 // for an administrator's name and password in a sheet, and `settings-helper`
 // answers with the key that the pane's changes then carry; a click on an open
 // one gives the key up. The pane only shows what the helper holds: a change

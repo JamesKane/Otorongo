@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Hot corners (PHASE7 S7): the tracker and the settings alone, then on a real headless WindowServer with the
-// clock and the lock moved by hand. Nothing waits: the dwell timer is never armed in a way a test sees, the test
-// calls `hotCornerDwellElapsed` after moving its own clock.
+// Hot corners (docs/desktop/windowserver.md §6.2): the tracker and the settings alone, then on a real
+// headless WindowServer with the clock and the lock moved by hand. Nothing waits: the dwell timer is never
+// armed in a way a test sees, the test calls `hotCornerDwellElapsed` after moving its own clock.
 
 import Foundation
 import Testing

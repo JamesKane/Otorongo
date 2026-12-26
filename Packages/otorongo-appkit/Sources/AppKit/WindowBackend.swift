@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The seam under NSWindow (PHASE3 P3.4): what a window needs from the
+// The seam under NSWindow (docs/frameworks/appkit.md §5): what a window needs from the
 // system it is shown on. There are two: Wayland (an xdg_toplevel per
-// window, WaylandClient, P3.1) and the offscreen one here, which draws into
+// window, WaylandClient, docs/frameworks/appkit.md §4) and the offscreen one here, which draws into
 // a bitmap and lets tests post events, so most of AppKit is tested with no
 // compositor.
 //
@@ -56,7 +56,7 @@ public protocol WindowBackendProvider: AnyObject {
     /// Whether a menu bar shows the application's menus: under Wayland, the
     /// compositor offers `otorongo_menu_manager_v1` (Otorongo's
     /// WindowServer, whose bar is SystemUIServer's). Where none does, each
-    /// document window shows them in a strip of its own (ADR-0004,
+    /// document window shows them in a strip of its own (docs/frameworks/appkit.md §7.5,
     /// MenuStrip.swift).
     var _showsMenuBar: Bool { get }
 }
@@ -102,7 +102,7 @@ public protocol WindowBackend: AnyObject {
     /// The pointer went down in the grow box: the system resizes it.
     func beginResize()
     /// Where the window wants to be. A Wayland client cannot place itself;
-    /// this is a hint (PHASE3 P3.4, "Window position is a deviation").
+    /// this is a hint (docs/frameworks/appkit-windows.md §1.3).
     func setPlacementHint(_ origin: NSPoint)
     /// Where the app's menus are published (a MenuWire service name), for
     /// the WindowServer (`otorongo-menu-v1`); "" withdraws it.

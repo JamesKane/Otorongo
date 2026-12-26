@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The WindowServer executable (PHASE2.md). The binary is also its own bench:
-// flags in, a verdict out, a non-zero exit when an assertion fails.
+// The WindowServer executable (docs/desktop/windowserver.md). The binary is
+// also its own bench: flags in, a verdict out, a non-zero exit when an
+// assertion fails.
 //
 //   WindowServer run             [--socket PATH] [--privileged-socket PATH]
 //   WindowServer headless        --socket PATH [--privileged-socket PATH] [--width N] [--height N] [--hz N]
@@ -15,7 +16,8 @@
 // `run` is a session on DRM, or nested inside another Wayland compositor
 // (wlroots chooses from the environment); `headless --socket` is the same
 // session on headless outputs, for tests and loginwindow's own. Without
-// `--socket`, `headless` is the scene bench of P2.2–P2.4.
+// `--socket`, `headless` is the scene bench
+// (docs/desktop/windowserver.md §13.2).
 
 import CAllocProbe
 import Foundation
@@ -72,7 +74,8 @@ for k in options.keys where !known.contains(k) { say(2, "WindowServer: unknown o
 @MainActor func serve(_ kind: WlrootsSession.Kind) -> Int32 {
     let server: Server
     // XWayland is opt-in: `--xwayland 1`, else OTO_XWAYLAND, else the
-    // `xwayland` key of the WindowServer's defaults (docs/design/FOREIGN-APPS.md §4).
+    // `xwayland` key of the WindowServer's defaults
+    // (docs/desktop/foreign-apps.md §4).
     let settings = UserDefaults(suiteName: "org.otorongo.WindowServer")
     let xwayland = XWindowPolicy.enabled(
         option: options["xwayland"], environment: ProcessInfo.processInfo.environment,
@@ -88,7 +91,8 @@ for k in options.keys where !known.contains(k) { say(2, "WindowServer: unknown o
     }
     defer { server.shutdown() }
     // `--reduce-effects 1` (or OTO_REDUCE_EFFECTS): every effect takes no
-    // time, so a bench or a test is deterministic (docs/EFFECTS.md).
+    // time, so a bench or a test is deterministic
+    // (docs/desktop/windowserver.md §6.1).
     if options["reduce-effects"] == 1 { server.compositor.effectSettings.reduce = true }
     if case .auto = kind { Server.requestRealtime() }
     let outs = server.outputs.map { "\($0.name) (\($0.backendName))" }.joined(separator: ", ")
@@ -174,8 +178,8 @@ if mode == "headless", paths["socket"] != nil {
     for _ in 0..<warmup { server.frame() }
     let commitsBefore = server.compositor.clientCommits
     // `--watch-reply 1`: measure with C6's watch armed on a client's window,
-    // as when a menu is on its way (PHASE4 S2.8). Arming is off the frame
-    // path and not counted; what takes and times the reply is.
+    // as when a menu is on its way (docs/desktop/windowserver.md §3.2). Arming
+    // is off the frame path and not counted; what takes and times the reply is.
     let watching = (options["watch-reply"] ?? 0) != 0
     let repliesBefore = server.replyLatency.count
     if watching {

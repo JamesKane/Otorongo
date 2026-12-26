@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A shell on a pseudo-terminal, and the screen its output draws (PHASE5 T5).
+// A shell on a pseudo-terminal, and the screen its output draws (docs/desktop/applications.md §3.1).
 //
 // The session owns the emulator's `Screen`, the program on its pty and the
 // run loop's interest in it: a read source on the pty's master, on the main

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The hook before the main run loop sleeps (P3.1's run-loop finding).
+// The hook before the main run loop sleeps (docs/frameworks/appkit.md §4.4).
 //
 // A request made outside a Wayland event handler (a timer that commits a
 // frame, a menu command that sets the clipboard) sits in libwayland's buffer

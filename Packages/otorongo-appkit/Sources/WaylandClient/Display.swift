@@ -190,7 +190,7 @@ public final class Display {
     public var offersDecorationChoice: Bool { unsafe decorationManager != nil }
     public var canActivate: Bool { unsafe activation != nil }
     /// Whether the compositor takes a surface's menu address
-    /// (`otorongo-menu-v1`, an optional Otorongo protocol, ADR-0004).
+    /// (`otorongo-menu-v1`, an optional Otorongo protocol, docs/desktop/windowserver.md §4.3).
     public var offersMenuAddresses: Bool { unsafe menuManager != nil }
 
     private var outputs: [OutputInfo] = []
@@ -244,7 +244,7 @@ public final class Display {
     var observerForTesting: AnyObject? { observer }
     private var flushScheduled = false
     /// How requests made outside an event handler reach the compositor on
-    /// this Foundation (P3.1's run-loop finding): an observer before the run
+    /// this Foundation (docs/frameworks/appkit.md §4.4): an observer before the run
     /// loop sleeps when there is one, otherwise a coalesced main-queue flush.
     public private(set) var flushMechanism = "none"
 

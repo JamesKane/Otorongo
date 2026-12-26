@@ -1,6 +1,6 @@
 # The two-SDK test: Currency Converter
 
-Phase 3's exit criterion 3 ([PHASE3.md §1.1](../docs/PHASE3.md)): the same
+The two-SDK test ([docs/frameworks/overview.md §4.3](../docs/frameworks/overview.md)): the same
 source builds and runs on a Mac with Apple's toolchain and on Otorongo, and
 behaves the same. The sample is
 [`Packages/otorongo-samples`](../Packages/otorongo-samples): three Swift
@@ -8,8 +8,8 @@ files, no nib.
 
 ## The shim (all of it)
 
-ADR-0003's Phase 0 amendment, proven on a Mac by
-[`action-probe`](action-probe/) (PHASE3 P3.0b):
+The shim of [docs/frameworks/overview.md §2.8](../docs/frameworks/overview.md) and §6, shown on a
+Mac by [`action-probe`](action-probe/):
 
 - action methods are declared `@IBAction`;
 - selectors are written `Selector("convert:")`, never `#selector` (Swift
@@ -65,19 +65,19 @@ behaved differently, as for the action probe.
 
 - **Must match:** what each step above shows and does, the menus' titles,
   key equivalents and enablement, the converted value.
-- **Excluded:** where the window appears (PHASE3 P3.4: a Wayland client
+- **Excluded:** where the window appears (docs/frameworks/appkit-windows.md §1.3: a Wayland client
   can neither read nor set its global position, so `center()` is a hint
   Otorongo's WindowServer may place differently); the default button's
   pulse (Otorongo draws it still, `refcheck/default-button-pulse.md`); the
   About panel's exact look (Otorongo's is unverified, and a Mac's has the
-  app icon); hiding and unhiding, which on Otorongo has no Dock until
-  Phase 4; fonts (Otorongo uses Noto Sans, docs/decisions/system-font.md).
+  app icon); hiding and unhiding, which the Otorongo half runs without a
+  Dock; fonts (Otorongo uses Noto Sans, docs/frameworks/text.md §10).
 
 ## The Otorongo half (CI)
 
 `Packages/otorongo-integration`'s `SampleTests` run the same binary under a
 headless WindowServer with virtual input: steps 2 and 4 by keyboard, and a
-stand-in for the Phase 4 menu bar that finds the app's menus through
+stand-in for the menu bar that finds the app's menus through
 `otorongo-menu-v1` and describes, validates (step 5) and activates them
 over MenuWire, ending with Quit (step 7).
 

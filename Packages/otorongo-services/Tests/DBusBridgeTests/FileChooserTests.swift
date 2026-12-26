@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The FileChooser portal (PHASE5 T3): a foreign application asks for a file
+// The FileChooser portal (docs/desktop/foreign-apps.md §3.6): a foreign application asks for a file
 // and is answered with Otorongo's own panel. The bridge's half only: what it
 // makes of the request, what it answers, and the backend that runs the panel
 // program and reads what it says.

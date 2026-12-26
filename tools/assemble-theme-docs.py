@@ -11,18 +11,18 @@ groups = [("chrome", "Window chrome, menus and the shell"), ("controls", "Contro
           ("containers", "Containers and Finder"), ("icons", "Icons and cursors")]
 intros = {
     "parts": ("Aqua: the part inventory", """Every part Otorongo's Aqua theme draws, its states and sizes, the
-reference it is checked against, and its status (PHASE1 P1.13). It is
+reference it is checked against, and its status (docs/frameworks/appearance.md §5). It is
 assembled from the four groups' files in `refcheck/parts-*.md`; edit those,
 then regenerate this file with `tools/assemble-theme-docs.sh`.
 
 Status values: **verified** (passes its reference check), **verified with
 deviations** (passes except for recorded, deliberate differences),
-**no-reference route** (REFERENCE-SCREENS §5: drawn from verified parts and
+**no-reference route** (docs/dev/reference-screens.md §5: drawn from verified parts and
 secondary sources, not yet checked against a Jaguar image), and **own
 artwork** (icons: size and placement verified, image deliberately not
 Apple's)."""),
     "metrics": ("Aqua: measured metrics", """Every figure the Aqua theme is built on, measured from the Guidebook Gallery
-Mac OS X 10.2 references and cited by reference ID (PHASE1 P1.18). It is
+Mac OS X 10.2 references and cited by reference ID (docs/frameworks/appearance.md §5). It is
 assembled from `refcheck/metrics-*.md` and `refcheck/SURVEY-NOTES.md`;
 regenerate it with `tools/assemble-theme-docs.sh`."""),
 }

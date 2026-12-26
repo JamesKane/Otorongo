@@ -4,7 +4,7 @@
 // (left, centre, justified, right), each 28 by 24 with a 1-point grey
 // border, the chosen one pressed in. The rest of Jaguar's strip (the line
 // spacing fields, the lock buttons, the tab-type buttons) is not built:
-// "ruler-lite" (PHASE5 §2). The buttons send the text view's alignment
+// "ruler-lite" (docs/desktop/applications.md §2.2). The buttons send the text view's alignment
 // actions up the responder chain, as the Format menu's items do.
 
 import AppKit

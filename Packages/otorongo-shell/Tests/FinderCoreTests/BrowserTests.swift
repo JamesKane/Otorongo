@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The browser window (PHASE4 S5.6), drawn off screen over a system the test
-// speaks for.
+// The browser window (docs/desktop/shell.md §5.3), drawn off screen over a
+// system the test speaks for.
 
 import Foundation
 import Testing

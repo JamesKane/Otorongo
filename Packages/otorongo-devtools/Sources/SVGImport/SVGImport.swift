@@ -6,7 +6,7 @@
 // BSD-2-Clause by the owner, with the Rust port's later fixes (clip-path,
 // mask and filter refused by name; round joins and caps inherited
 // separately; "no gradient with that id") and Otorongo's additions for the
-// Tango Icon Library 0.8.90 (PHASE1 P1.19, icons):
+// Tango Icon Library 0.8.90 (docs/frameworks/appearance.md §12):
 //
 //   - editor and metadata elements are skipped: any namespaced element
 //     (sodipodi:*, inkscape:*, rdf:*, cc:*, dc:*), metadata, title, desc;

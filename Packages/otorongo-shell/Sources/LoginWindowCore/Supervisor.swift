@@ -3,8 +3,8 @@
 // loginwindow's session leader: start bootstrapd, then the WindowServer,
 // then the shell processes and services, then the login items; keep the shell
 // running; start the services that wait to be looked up when bootstrapd asks
-// (PHASE4 S4.4); end the session in order (PHASE2 P2.14,
-// WINDOWSERVER-AND-SHELL §7.4). From ADE's `anchor`
+// (docs/desktop/services.md §2.6); end the session in order
+// (docs/desktop/session.md §8.1). From ADE's `anchor`
 // (e329b0c2^, Supervisor.swift), relicensed BSD-2-Clause by the owner, and
 // rebuilt on OtoPlatform and OtoIPC. Dropped from ADE: the bus, the portal,
 // jails, the lock screen and the Setup Assistant.
@@ -57,8 +57,8 @@ public final class Supervisor {
     private let controlPath: String?
     private let handleSignals: Bool
     private let echo: Bool
-    /// Asked when someone requests a Force Quit (⌥⌘-Esc reaches loginwindow
-    /// through the WindowServer from P2.8): the app's id; true if it was
+    /// Asked when someone requests a Force Quit (`force-quit` on the control
+    /// socket, docs/desktop/session.md §2.5): the app's id; true if it was
     /// found. Until the Force Quit window exists, nil refuses every request.
     public var onForceQuit: ((String) -> Bool)?
 
@@ -203,10 +203,12 @@ public final class Supervisor {
         return nil
     }
 
-    /// The login window (PHASE6 S3): run to its answer before any shell component starts. Nil to go on with the
-    /// session; otherwise why not. This loginwindow runs as the person whose session it is, so the greeter
-    /// is a lock on the front door and cannot become someone else: that takes a root loginwindow that sets
-    /// the user and group IDs before it starts the session (recorded in PHASE6 §10).
+    /// The login window (docs/desktop/session.md §3): run to its answer before
+    /// any shell component starts. Nil to go on with the session; otherwise why
+    /// not. This loginwindow runs as the person whose session it is, so the
+    /// greeter is a lock on the front door and cannot become someone else: that
+    /// takes a root loginwindow that sets the user and group IDs before it
+    /// starts the session (docs/desktop/session.md §12).
     private func runGreeter(_ argv: [String]) -> String? {
         log("greeter started (\(argv.first ?? "?"))")
         let r = Spawn.run(argv, stderr: .inherit, environment: layout.sessionEnvironment)
@@ -432,7 +434,7 @@ public final class Supervisor {
         if let ws = windowServer.take() { _ = try? ws.reap() }
         windowServerFD = -1
         // The WindowServer is the session: when it goes, everything goes,
-        // and nothing is restarted (ADE HANDOFF §2.97).
+        // and nothing is restarted (docs/desktop/session.md §2.3).
         log("the WindowServer exited; ending the session")
         ending = .died
         stopping = true
@@ -489,7 +491,7 @@ public final class Supervisor {
 
     /// Only bootstrapd and the WindowServer are the session; any other
     /// component that gives up or can't start is left off, with the reason
-    /// in the journal (PHASE4 D1).
+    /// in the journal (docs/desktop/session.md §2.3).
     private func disable(_ r: Running, _ why: String) {
         r.isDisabled = true
         log("\(why); \(r.spec.name) is disabled")

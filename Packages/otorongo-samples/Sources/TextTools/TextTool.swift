@@ -2,7 +2,7 @@
 //
 // TextTools' model, with no window: what each service does to a piece of
 // text, and the log of what was asked. Written for Otorongo's samples
-// (PHASE7 S6); not derived from any Apple sample code.
+// (docs/desktop/applications.md §8); not derived from any Apple sample code.
 
 import Foundation
 

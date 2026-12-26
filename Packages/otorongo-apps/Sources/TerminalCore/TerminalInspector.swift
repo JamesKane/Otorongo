@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The Terminal Inspector (Show Info, ⌘I): a panel with a pop-up choosing a
-// pane and the pane's lines below (PHASE5 carry-over, PHASE6 S5). It is
+// pane and the pane's lines below (docs/desktop/applications.md §3.5). It is
 // composed from verified controls (`refcheck/terminal-inspector-composed.md`);
 // the gallery has no picture of it. It follows the window in front, and
 // changes only what the engine can change: the history's length, the clearing

@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// otorongo-foreign: renders Aqua parts for toolkits that are not ours (S6).
+// otorongo-foreign: renders Aqua parts for toolkits that are not ours
+// (docs/desktop/foreign-apps.md §5).
 //
 //   otorongo-foreign assets  <assets.tsv> <outdir>      GTK theme PNGs
 //   otorongo-foreign cursors <outdir>                    Xcursor files + aliases

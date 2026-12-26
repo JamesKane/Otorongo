@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `org.freedesktop.portal.Settings` (PHASE4 S7): what a foreign application
+// `org.freedesktop.portal.Settings` (docs/desktop/foreign-apps.md §3.6): what a foreign application
 // asks the desktop about its look. The values are Aqua's and nothing else's:
 // each is derived from the theme (Themes/Aqua/Theme.plist) and recorded in
 // `AquaSettings`, whose test reads the plist and fails if they drift. A

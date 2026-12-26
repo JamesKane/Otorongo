@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSPopUpButton and NSPopUpButtonCell (PHASE3 P3.6): thin subclasses of
+// NSPopUpButton and NSPopUpButtonCell (docs/frameworks/appkit.md §7.6): thin subclasses of
 // NSButton and NSButtonCell over `PopUpMenuModel`, which holds the items,
 // the selection, the pull-down rules and the menu tracking.
 //
-// Drawn with the verified `popup` part (Phase 1; `popup.small` for small
+// Drawn with the verified `popup` part (`popup.small` for small
 // and mini control sizes, unverified), its label the selected item's title
 // (a pull-down's first item). Pressing the button opens its menu over it
 // through the menu surface provider; a choice selects the item (a pop-up

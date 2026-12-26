@@ -5,12 +5,13 @@ import CompilerPluginSupport
 import Foundation
 
 // swift-syntax (the macros' only external dependency) comes from GitHub unless OTO_VENDORED_SYNTAX_DIR names a checkout of
-// it (tag 604.0.0, the version in Package.resolved): the ports build offline and extract it as a distfile (ports/, PHASE7 S3).
+// it (tag 604.0.0, the version in Package.resolved): the ports build offline and extract it as a distfile (ports/,
+// docs/dev/packaging.md §1.2).
 let syntax: Package.Dependency = ProcessInfo.processInfo.environment["OTO_VENDORED_SYNTAX_DIR"].map { .package(path: $0) }
     ?? .package(url: "https://github.com/swiftlang/swift-syntax.git", "602.0.0"..<"700.0.0")
 
-// AppKit (PHASE3.md): Jaguar's Cocoa in the modern SDK's spellings. A kit:
-// it depends only downward (ADR-0007) and never on the WindowServer,
+// AppKit (docs/frameworks/appkit.md): Jaguar's Cocoa in the modern SDK's spellings. A kit:
+// it depends only downward (docs/overview/architecture.md §6.1) and never on the WindowServer,
 // services or shell.
 let package = Package(
     name: "otorongo-appkit",
@@ -28,7 +29,7 @@ let package = Package(
     ],
     targets: [
         // `@Responder`: the action table, generated natively from @IBAction
-        // methods; nothing where Objective-C exists (spike B).
+        // methods; nothing where Objective-C exists (docs/frameworks/overview.md §2.8).
         .macro(name: "AppKitMacros", dependencies: [
             .product(name: "SwiftSyntaxMacros", package: "swift-syntax"),
             .product(name: "SwiftCompilerPlugin", package: "swift-syntax"),
@@ -36,11 +37,11 @@ let package = Package(
         // `Selector` and action tables: the lowest module AppKit's classes see.
         .target(name: "OtoRuntime", dependencies: ["AppKitMacros"],
                 swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error), .unsafeFlags(["-enable-library-evolution"])]),
-        // AppKit's enums and option sets, in C (ADR-0003, Phase 0 amendment).
+        // AppKit's enums and option sets, in C (docs/frameworks/overview.md §6).
         .target(name: "CAppKit"),
         // libwayland-client through pkg-config.
         .systemLibrary(name: "CWaylandClient", pkgConfig: "wayland-client"),
-        // ADE's `surface`, adapted (P3.1). Internal: AppKit is its only user.
+        // ADE's `surface`, adapted (docs/frameworks/appkit.md §4). Internal: AppKit is its only user.
         // Generated client code for the protocols WaylandClient speaks
         // (tools/gen-protocols.sh), and the shm helper.
         .target(name: "CWaylandProtocols", dependencies: ["CWaylandClient"]),
@@ -50,7 +51,7 @@ let package = Package(
             "CWaylandClient", "CWaylandProtocols", "CXkb",
             .product(name: "OtoPlatform", package: "otorongo-platform"),
         ], swiftSettings: [.strictMemorySafety()]),
-        // The run-loop proof (P3.1): one Foundation main run loop serving
+        // The run-loop proof (docs/frameworks/appkit.md §4.4): one Foundation main run loop serving
         // Wayland, a socket and a timer. Run by WaylandClientTests.
         .executableTarget(name: "wc-runloop-probe", dependencies: ["WaylandClient", "CWaylandProtocols"], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
         .target(name: "AppKit", dependencies: [

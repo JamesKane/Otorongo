@@ -89,7 +89,7 @@ Each lies inside a region the recipe accepts, citing the record whose deviations
 
 ## Deviations (deliberate)
 
-- masked: window shadow (the WindowServer draws it, Phase 2; WINDOWSERVER-AND-SHELL §5)
+- masked: window shadow (the WindowServer draws it; docs/desktop/windowserver.md §5.4)
 - masked: text runs (Noto Sans substitutes for Lucida Grande; baselines placed from the reference and checked on the overlay)
 - masked: icons and the padlock (own artwork; refcheck/parts-icons.md)
 - traffic lights (row 11, column 30, regions 23-56,5-17): procedural gel shading; outline exact (gadget.close-active.md, gadget.minimize-active.md, gadget.zoom-disabled.md)

@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// AppKit's drawing additions to Foundation's NSAffineTransform (PHASE4
-// S1.3). Apple's documentation dates set(), concat() and transform(_:)
-// of a path to Mac OS X 10.0. NSAffineTransform itself is Foundation's.
+// AppKit's drawing additions to Foundation's NSAffineTransform
+// (docs/frameworks/appkit-windows.md §8). Apple's documentation dates set(), concat() and
+// transform(_:) of a path to Mac OS X 10.0. NSAffineTransform itself is Foundation's.
 
 extension NSAffineTransform {
     private var cgAffineTransform: CGAffineTransform {

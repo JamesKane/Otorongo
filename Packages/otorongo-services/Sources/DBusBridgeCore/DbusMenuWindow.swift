@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // One Qt window's menus, kept as the application last said them and served
-// as a `MenuProvider` (PHASE4 S7.Q), the way WindowMenus does GTK's: nothing
+// as a `MenuProvider` (docs/desktop/foreign-apps.md §3.3), the way WindowMenus does GTK's: nothing
 // waits. `GetLayout` fills a copy, `LayoutUpdated` and
 // `ItemsPropertiesUpdated` keep it current, `validate` and `describe` read
 // the copy, and `activate` sends `Event` without waiting. A call that isn't

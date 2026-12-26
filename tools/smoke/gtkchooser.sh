@@ -1,8 +1,8 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE5 T3, the foreign half of the exit: a stock GTK 3 application's file
-# chooser is answered by Otorongo's. loginwindow starts the WindowServer,
+# The file chooser portal (docs/desktop/foreign-apps.md §3.6): a stock GTK 3 application's
+# file chooser is answered by Otorongo's. loginwindow starts the WindowServer,
 # bootstrapd and dbus-bridge headless; the bridge runs the program named by
 # OTO_FILECHOOSER: Otorongo's own `oto-filechooser`, whose Open panel is driven
 # by virtual keys (the path typed into Go to:, then Return). GTK, told to use

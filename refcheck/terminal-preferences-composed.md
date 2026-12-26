@@ -2,10 +2,10 @@
 
 # refcheck: Terminal Preferences
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-17
 - Code: `Packages/otorongo-apps/Sources/TerminalCore/TerminalPreferencesWindow.swift`,
-  `TerminalPreferences.swift` (PHASE5 carry-over, PHASE6 S5)
+  `TerminalPreferences.swift` (docs/desktop/applications.md §3.6)
 
 ## Sources looked for
 

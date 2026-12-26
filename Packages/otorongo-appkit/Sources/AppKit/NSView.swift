@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSView (PHASE3 P3.4): frame and bounds, the view tree, hit-testing,
+// NSView (docs/frameworks/appkit-windows.md §7): frame and bounds, the view tree, hit-testing,
 // drawing with a CGContext per window, dirty marking, springs-and-struts
 // autoresizing and the key-view loop. Views are not layers: the window draws
-// its tree once per frame (FRAMEWORKS §2.7).
+// its tree once per frame (docs/frameworks/appkit-windows.md §7.2).
 //
 // **What a view is asked to draw** is the part of it that shows: its
 // `dirtyRect` is what its ancestors leave visible, and a view nothing shows

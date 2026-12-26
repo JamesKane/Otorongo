@@ -2,10 +2,10 @@
 
 # refcheck: the in-window menu strip
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-01
-- Code: `Packages/otorongo-appkit/Sources/AppKit/MenuStrip.swift` (PHASE4 S6.3,
-  ADR-0004)
+- Code: `Packages/otorongo-appkit/Sources/AppKit/MenuStrip.swift` (docs/frameworks/appkit.md §7.5,
+  docs/desktop/windowserver.md §4.3)
 
 ## Sources looked for
 

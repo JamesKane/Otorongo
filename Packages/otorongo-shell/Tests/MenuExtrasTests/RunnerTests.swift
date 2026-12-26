@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the bar says reaches an extra (PHASE4 S2.6, S3.0).
+// What the bar says reaches an extra (docs/desktop/shell.md §3.7).
 
 import Testing
 @_spi(Otorongo) import OtoIPC

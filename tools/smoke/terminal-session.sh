@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE5 T5, the real-process half of Terminal's exit: the real `Terminal`
+# Terminal (docs/desktop/applications.md §3) as a real process: the real `Terminal`
 # program runs in a real (headless) session. loginwindow starts the
 # WindowServer; Terminal opens its window and a shell; the virtual keyboard
 # types `touch FILE` and Return; the file appearing is proof that a key went

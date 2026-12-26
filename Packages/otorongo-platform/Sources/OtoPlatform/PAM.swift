@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Checking a password through PAM (PHASE6 S3), for the login window. The C
+// Checking a password through PAM (docs/desktop/session.md §4), for the login window. The C
 // beneath opens libpam when asked (oto_pam.c), so a system without it answers
 // `unavailable` and nothing else changes.
 
@@ -30,7 +30,7 @@ public enum PAM {
     ///
     /// For the service `otorongo` and no explicit `library`, the privileged authentication helper is asked when its
     /// socket is there (`OTO_AUTH_SOCKET`, else `/var/run/otorongo/auth.sock`): the session user cannot read the
-    /// password database, root's helper can (docs/AUTH-HELPER.md). With no helper, PAM runs in this process.
+    /// password database, root's helper can (docs/desktop/session.md §4). With no helper, PAM runs in this process.
     public static func authenticate(service: String = "login", user: String, password: String,
                                     library: String? = nil,
                                     environment: [String: String] = ProcessInfo.processInfo.environment) -> Result {

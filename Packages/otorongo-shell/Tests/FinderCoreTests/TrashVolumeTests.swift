@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Trash and file work, a volume at a time (PHASE4 S5.6): a volume that
-// hangs leaves what is on the others to be seen and done.
+// The Trash and file work, a volume at a time (docs/desktop/shell.md §5.8): a
+// volume that hangs leaves what is on the others to be seen and done.
 
 import Foundation
 import Testing

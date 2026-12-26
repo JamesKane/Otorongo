@@ -1,6 +1,6 @@
 # otorongo-samples
 
-Sample apps for the two-SDK test: the same sources build against Otorongo's AppKit and, on a Mac, Apple's. See [samples/TWO-SDK.md](../../samples/TWO-SDK.md) and [docs/PHASE3.md](../../docs/PHASE3.md) P3.9. They use public `AppKit` only (ARCHITECTURE §6.1).
+Sample apps for the two-SDK test: the same sources build against Otorongo's AppKit and, on a Mac, Apple's. See [samples/TWO-SDK.md](../../samples/TWO-SDK.md) and [docs/frameworks/overview.md §4.3](../../docs/frameworks/overview.md). They use public `AppKit` only (docs/overview/architecture.md §6.1).
 
 | Sample | What it shows | README |
 |---|---|---|

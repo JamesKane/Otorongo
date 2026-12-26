@@ -12,7 +12,7 @@
   (`refcheck/regions/chrome/part-*.plist`).
 
 **Statuses:** ✅ verified (passes the bar); ⚠️ verified with recorded
-deviations; ◻️ no gallery reference (REFERENCE-SCREENS §5).
+deviations; ◻️ no gallery reference (docs/dev/reference-screens.md §5).
 
 | Part | States / sizes | Reference, crop or scene | Status | Record |
 |---|---|---|---|---|
@@ -48,9 +48,9 @@ deviations; ◻️ no gallery reference (REFERENCE-SCREENS §5).
 | `rule.separator` | — | regions `part-rule-separator-tab` (`display-1` y221), `part-rule-separator-window` (`appearance-1` y200, y319) | ✅ | `part-rule-separator-tab.md`, `part-rule-separator-window.md` |
 | `rule.separator.vertical` | — | region `part-rule-separator-vertical` (`keyboard-1` x311) | ✅ | `part-rule-separator-vertical.md` |
 | `sheet`, `sheet.dim` | $progress | none in the gallery | ◻️ composed from the body pinstripe and a #9b9b9b edge | — |
-| `menubar` | — | `empty` 0,0,1024,22 (titles and extras masked); `full` passes too | ✅ (corners refitted to 6 px, PHASE4 S2.9) | `menubar.md` |
+| `menubar` | — | `empty` 0,0,1024,22 (titles and extras masked); `full` passes too | ✅ (corners refitted to 6 px) | `menubar.md` |
 | `menubar.highlight` | — | `full` 45,0,118,22 | ✅ | `menubar.highlight.md` |
-| `menubar.clock` | label | `empty` (text only) | ◻️ text placement is AppKit's (Phase 3) | — |
+| `menubar.clock` | label | `empty` (text only) | ◻️ text placement is AppKit's | — |
 | `menubar.system` | selected | `empty`, `full` (the Apple menu) | ◻️ **not verified on purpose**: the reference is Apple's logo; Otorongo needs its own mark | — |
 | `status.volume.3` | selected | scene `part-volume` (`empty` x888–909) | ⚠️ the waves' shade within 2.9 ΔE | `status.volume.3.md` |
 | `status.volume.0/1/2` | selected | level 3 minus waves | ◻️ derived from the verified level 3 | — |

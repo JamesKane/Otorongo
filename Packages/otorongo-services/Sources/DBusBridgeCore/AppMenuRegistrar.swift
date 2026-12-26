@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `com.canonical.AppMenu.Registrar` (PHASE4 S7.Q): the name a Qt application
+// `com.canonical.AppMenu.Registrar` (docs/desktop/foreign-apps.md §3.3): the name a Qt application
 // looks for. Qt exports its menu bar as `com.canonical.dbusmenu` only if
 // somebody owns this name on the session bus when it starts; without it Qt
 // draws the menu bar in the window. Owning it is what tells Qt "a global menu
 // is available". The bridge owns it through the BusService seam, so to Qt it
-// is on the bus and never a bus (ADR-0005).
+// is on the bus and never a bus (docs/overview/architecture.md §8.5).
 //
 //   RegisterWindow(u windowId, o menuObjectPath)
 //   UnregisterWindow(u windowId)
@@ -20,7 +20,7 @@
 // exact. Mapping a registration to a window by the caller's process (for Qt
 // without KDE's platform plugin, which never says a surface) needs the
 // WindowServer to tell the bridge which menu-less windows each process has;
-// that message isn't built (docs/phase4-s7-qt.md), and the registrations are
+// that message isn't built (docs/desktop/foreign-apps.md §2.4), and the registrations are
 // kept for it.
 
 import DBusWire

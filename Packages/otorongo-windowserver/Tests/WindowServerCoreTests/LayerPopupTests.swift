@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Menus hanging from a layer surface, as the menu bar's do (PHASE4 S2.4):
-// where they go, who has the keys, and what dismisses them.
+// Menus hanging from a layer surface, as the menu bar's do
+// (docs/desktop/windowserver.md §5.3): where they go, who has the keys, and
+// what dismisses them.
 
 import Testing
 import CWaylandTestClient
@@ -99,9 +100,9 @@ extension Wlroots {
         #expect(d.h.spin { tc_keyboard_focus_is(d.app, d.window) })
     }
 
-    /// C6 (PHASE4 S2.8): a menu the person asked for is followed from the
-    /// press or key to the flip showing its first content; a menu that opens
-    /// with no new input is not.
+    /// C6 (docs/desktop/windowserver.md §3.2): a menu the person asked for is
+    /// followed from the press or key to the flip showing its first content; a
+    /// menu that opens with no new input is not.
     @Test func aMenuAskedForIsTimedOnceAndOthersNotAtAll() throws {
         let d = try Desk()
         let watch = d.h.compositor.stage.replyWatch

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSResponder: the responder chain (FRAMEWORKS §2.7). Natively it is also
+// NSResponder: the responder chain (docs/frameworks/appkit.md §6.1). Natively it is also
 // the root of the action tables `@Responder` writes (OtoRuntime), so its
 // subclasses' `@IBAction` methods are reachable by selector.
 

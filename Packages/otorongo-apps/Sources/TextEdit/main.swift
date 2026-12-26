@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// TextEdit (PHASE5 T4): Jaguar's text editor, for rich text (RTF) and plain
+// TextEdit (docs/desktop/applications.md §2): Jaguar's text editor, for rich text (RTF) and plain
 // text. Everything it does is in TextEditCore, which its tests run.
 
 import AppKit

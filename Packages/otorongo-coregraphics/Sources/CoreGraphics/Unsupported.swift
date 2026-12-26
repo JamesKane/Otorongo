@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// No silent stubs (ARCHITECTURE §7): something an Otorongo kit accepts but
+// No silent stubs (docs/overview/architecture.md §7): something an Otorongo kit accepts but
 // cannot honour says so, once, on stderr, and then does the nearest
 // documented thing. Shared by the kits above CoreGraphics (SPI).
 

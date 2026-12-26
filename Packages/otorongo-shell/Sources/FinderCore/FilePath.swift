@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A path as the system has it: bytes (PHASE4 S5.6). A name need not be text,
-// so what is acted on is always the bytes, and a String is only ever made to
-// show it.
+// A path as the system has it: bytes (docs/desktop/shell.md §5). A name need
+// not be text, so what is acted on is always the bytes, and a String is only
+// ever made to show it.
 
 /// An absolute path, with no trailing slash but the root's.
 package struct FilePath: Hashable, Sendable, CustomStringConvertible {

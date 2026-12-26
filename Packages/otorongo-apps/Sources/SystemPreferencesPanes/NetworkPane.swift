@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Network (PHASE6 S2), composed (`refcheck/sysprefs-network-composed.md`): the
+// Network (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-network-composed.md`): the
 // interfaces the system has, read-only, with the Configure pop-up Jaguar has
 // shown dimmed. **Changing a configuration is not built**, and nothing here
 // writes to the system.

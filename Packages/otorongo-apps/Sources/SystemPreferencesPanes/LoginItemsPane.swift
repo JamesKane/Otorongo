@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Login Items (PHASE6 S2), composed (`refcheck/sysprefs-loginitems-composed.md`):
+// Login Items (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-loginitems-composed.md`):
 // the applications opened when the user logs in, a list with Add and Remove.
 // The list is kept in the defaults as an array of paths; the session reads it
 // at login. Add asks through the open panel.

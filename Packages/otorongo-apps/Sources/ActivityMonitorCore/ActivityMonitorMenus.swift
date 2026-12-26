@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Activity Monitor's menus. The references show the window, not the menu
-// bar; Process is composed (Quit Process and Force Quit Process, which P5.0i
-// puts with this application), recorded as such.
+// bar; Process is composed (Quit Process and Force Quit Process, which
+// docs/desktop/applications.md §5.2 puts with this application), recorded as such.
 
 import AppKit
 

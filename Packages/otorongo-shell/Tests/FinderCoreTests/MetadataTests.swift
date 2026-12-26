@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The icons' places (PHASE4 S5.6), in a folder of the test's own: kept in
-// attributes where the file system takes them, else in the folder's file.
+// The icons' places (docs/desktop/shell.md §5.10), in a folder of the test's
+// own: kept in attributes where the file system takes them, else in the
+// folder's file.
 
 import Foundation
 import Testing

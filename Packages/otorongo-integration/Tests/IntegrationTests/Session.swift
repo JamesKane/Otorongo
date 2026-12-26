@@ -175,7 +175,7 @@ final class Session: @unchecked Sendable {
     }
 
     /// With `privileged`, the WindowServer also serves its privileged
-    /// socket, which only this process (its parent) may connect to (P2.8).
+    /// socket, which only this process (its parent) may connect to (docs/desktop/windowserver.md §4.2).
     /// With `shellApp`, the app is a shell process: its connection is one
     /// this process made to the privileged socket, handed over as standard
     /// input and named by `WAYLAND_SOCKET`, as loginwindow does it.

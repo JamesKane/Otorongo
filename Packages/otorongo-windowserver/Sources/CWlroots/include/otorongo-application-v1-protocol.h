@@ -26,8 +26,8 @@ struct wl_resource;
  * the Dock hides or shows it. The shell protocol is privileged, so this one
  * is separate; it names no application but the sender's own.
  *
- * It is an optional enhancement (ADR-0004): without it an application can
- * only take its own windows down.
+ * It is an optional enhancement (docs/desktop/windowserver.md §4.3): without
+ * it an application can only take its own windows down.
  *
  * @section page_ifaces_otorongo_application_v1 Interfaces
  * - @subpage page_iface_otorongo_application_v1 - the application this connection belongs to

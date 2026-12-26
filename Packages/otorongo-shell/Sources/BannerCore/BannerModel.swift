@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The notification banners' layout and state (PHASE4 S7.N), pure: what a
-// notification looks like as a card of words and buttons, how the cards
-// stack, and what a point on them means. Text is measured by a closure, so
-// the tests and the picture agree on nothing but the rules.
+// The notification banners' layout and state (docs/desktop/shell.md §1.1),
+// pure: what a notification looks like as a card of words and buttons, how the
+// cards stack, and what a point on them means. Text is measured by a closure,
+// so the tests and the picture agree on nothing but the rules.
 //
 // Composed, not copied: Jaguar had no notifications (refcheck/
 // notification-banner-composed.md). Coordinates here run down from the

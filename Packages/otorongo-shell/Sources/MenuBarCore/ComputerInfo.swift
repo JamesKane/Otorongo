@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What About This Computer says about the machine (PHASE4 S2.5).
+// What About This Computer says about the machine (docs/desktop/shell.md §3.3).
 
 import Foundation
 @_spi(Otorongo) import OtoPlatform

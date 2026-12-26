@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What type a document is, and which application opens it (PHASE4 S5.6).
+// What type a document is, and which application opens it (docs/desktop/services.md §4.4.2).
 //
 // A type is told from the file name's extension alone, by this table of our
 // own (the names are the registered media types, or the usual ones). No file

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `lsd`: the session's one launcher (PHASE4 S3.3, D7). `loginwindow` starts
+// `lsd`: the session's one launcher (docs/desktop/services.md §4.4). `loginwindow` starts
 // it as an ordinary service, **not** a shell process: it has no privileged
 // display to pass on.
 //

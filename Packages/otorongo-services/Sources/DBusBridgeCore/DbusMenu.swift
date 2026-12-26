@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A Qt application's menus, read as our vocabulary (PHASE4 S7.Q). Adapted
-// from ADE's QtMenus (AbyssBSD desktop/de/dbusmenus, 894c55a9^) with SALVAGE
-// §3's fixes: every value is read as bytes, every count and depth is
+// A Qt application's menus, read as our vocabulary (docs/desktop/foreign-apps.md §3.3). Adapted
+// from ADE's QtMenus (AbyssBSD desktop/de/dbusmenus, 894c55a9^) with the fixes of
+// docs/dev/engineering.md §2.3: every value is read as bytes, every count and depth is
 // bounded, and what a hostile peer sends is refused or cut, never trusted.
 // Pure: D-Bus values in, a `MenuBarModel` out.
 //

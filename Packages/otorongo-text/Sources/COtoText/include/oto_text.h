@@ -11,7 +11,7 @@
  * Each font holds **two FT_Faces** of the same file: one HarfBuzz shapes with
  * (its size is set per call), one cairo rasterizes from (cairo sets its own
  * sizes). Sharing one face let a shape call change the size cairo was
- * drawing at (ADE HANDOFF §2.6).
+ * drawing at (docs/frameworks/text.md §2.2; ADE HANDOFF §2.6).
  */
 #ifndef OTO_TEXT_H
 #define OTO_TEXT_H

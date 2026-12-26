@@ -1,6 +1,6 @@
 # refcheck: caret-blink
 
-- Verdict: **no gallery reference** (REFERENCE-SCREENS §5), unverified
+- Verdict: **no gallery reference** (docs/dev/reference-screens.md §5), unverified
 - Date: 2026-11-28
 - Code: `FieldEditor` in `Packages/otorongo-appkit/Sources/AppKit/NSTextField.swift`
 
@@ -17,7 +17,7 @@ twice a second, the rate commonly given for Mac OS X's text caret), and
 shown again at once whenever the text or the caret moves. While a range is
 selected no caret is drawn. The timer uses `Timer(fire:interval:repeats:block:)`:
 `Timer(timeInterval:repeats:block:)` fires at once on this Foundation
-(PHASE3 P3.1).
+(docs/dev/engineering.md §10.2).
 
 ## To verify
 

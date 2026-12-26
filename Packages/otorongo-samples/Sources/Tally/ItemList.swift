@@ -2,7 +2,7 @@
 //
 // Tally's model and its file format, with no window: a list of named
 // counts, saved as a small JSON file. Written for Otorongo's samples
-// (PHASE7 S6); not derived from any Apple sample code.
+// (docs/desktop/applications.md §8); not derived from any Apple sample code.
 //
 // File format (`.tally`, UTF-8 JSON):
 //   {"format":"org.otorongo.samples.tally","items":[{"name":"Apples","quantity":3}],"version":1}

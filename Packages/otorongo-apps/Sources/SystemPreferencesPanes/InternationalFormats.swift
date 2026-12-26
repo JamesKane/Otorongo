@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What International's Formats tabs decide (PHASE6 S2): how a date, a time and
+// What International's Formats tabs decide (docs/desktop/applications.md §7.4): how a date, a time and
 // a number are written. These are values with no views, so that the pane and
 // its tests share them. English names are built in; the language lists and the
 // region presets are Otorongo's own small tables.

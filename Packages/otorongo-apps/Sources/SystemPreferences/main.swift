@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// System Preferences (PHASE6 S1). Everything it does is in SystemPreferencesCore.
+// System Preferences (docs/desktop/applications.md §7). Everything it does is in SystemPreferencesCore.
 
 import AppKit
 import SystemPreferencesCore

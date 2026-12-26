@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// loginwindow: the session leader (PHASE2 P2.14), started on a VT (or nested
+// loginwindow: the session leader (docs/desktop/session.md §2), started on a VT (or nested
 // in a development session) by the user whose session it is. `--autologin`
 // starts the session at once; `--greeter PATH` runs the login window first
-// (oto-greeter, PHASE6 S3) and starts the session when it says that person
+// (oto-greeter, docs/desktop/session.md §3) and starts the session when it says that person
 // logged in.
 //
 //   loginwindow --vt-active              (print the active VT's number)
@@ -22,9 +22,10 @@
 // system name NAME, and --shell-service one process that is both. They start
 // in the order given.
 //
-// --lock names the screen lock (oto-lock, PHASE6 S3), started with the privileged connection when the
-// control socket is asked to `lock` (the system menu's Lock Screen, the idle time) and not before; it
-// defaults to the oto-lock beside this program, when there is one. --no-lock gives the session none.
+// --lock names the screen lock (oto-lock, docs/desktop/session.md §7), started with the privileged
+// connection when the control socket is asked to `lock` (the system menu's Lock Screen, the idle time)
+// and not before; it defaults to the oto-lock beside this program, when there is one. --no-lock gives
+// the session none.
 //
 // --agents reads the services declared in DIR's property lists (see
 // LaunchAgents.swift), in place of the system's directory. Where an agent has
@@ -176,8 +177,9 @@ for complaint in complaints + declared.complaints {
     FileHandle.standardError.write(Data("loginwindow: \(complaint)\n".utf8))
 }
 
-// No `DISPLAY` reaches the session unless XWayland runs (P6.0d, opt-in): the one this process was started
-// under (a development session nested in X11) goes to the WindowServer alone, whose nested backend needs it.
+// No `DISPLAY` reaches the session unless XWayland runs (docs/desktop/foreign-apps.md §4, opt-in): the
+// one this process was started under (a development session nested in X11) goes to the WindowServer
+// alone, whose nested backend needs it.
 var windowServerEnvironment = ["XDG_RUNTIME_DIR": layout.runtimeDir]
 if let inherited = env["DISPLAY"] { windowServerEnvironment["DISPLAY"] = inherited }
 unsafe unsetenv("DISPLAY")

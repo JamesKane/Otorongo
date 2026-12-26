@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the review of the hung-drive work found (PHASE4 S5.6): each case
-// failed before its fix.
+// Cases of a hung drive that the Finder must survive
+// (docs/desktop/shell.md §5.11): each case failed before its fix.
 
 import Foundation
 import Testing

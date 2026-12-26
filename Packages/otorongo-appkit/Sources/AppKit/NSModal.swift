@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The modal loop (PHASE4 S5, for NSAlert), from Apple's public pages for
+// The modal loop (docs/frameworks/appkit-windows.md §4, for NSAlert), from Apple's public pages for
 // `runModal(for:)`, `stopModal()`, `stopModal(withCode:)`, `abortModal()`,
 // `modalWindow` and `NSApplication.ModalResponse`.
 //

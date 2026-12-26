@@ -1,6 +1,6 @@
 # refcheck: default-button-pulse
 
-- Verdict: **no gallery reference** (REFERENCE-SCREENS §5), unverified;
+- Verdict: **no gallery reference** (docs/dev/reference-screens.md §5), unverified;
   **pulse not drawn**
 - Date: 2026-11-28
 - Part: `button.default` (verified still: `button-default@shutdownwindow-1.md`)

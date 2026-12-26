@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What a pasteboard type is called between processes (PHASE4 S4.1): the
+// What a pasteboard type is called between processes (docs/desktop/services.md §4.2): the
 // table from uniform type identifiers to the MIME types a Wayland selection
-// offers, and `text/uri-list`. Here so that `pbs` (S4.2) uses the same one.
+// offers, and `text/uri-list`. Here so that `pbs` uses the same one.
 
 /// A type is known to AppKit by a uniform type identifier and to the rest of
 /// the desktop by MIME types.

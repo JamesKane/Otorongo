@@ -25,18 +25,13 @@ wlroots, seatd and libinput.
 
 *A real session, captured by the WindowServer itself (`tools/screenshot-desktop.sh`): menu bar, Dock and Finder desktop, with System Preferences (General), Terminal, Activity Monitor and TextEdit open.*
 
-**Status (2026-12-17):** Phases 0 to 5 are done (the shell, the apps, panels and sheets); Phase 6 (System Preferences and its panes, the login window with PAM, the screen lock, window effects and Exposé, the GTK, icon and cursor themes) is built and in its final checks: see [docs/PHASE6.md](docs/PHASE6.md). Earlier: Phases 0 and 1 ("Pixels") are done; Phase 2
-("WindowServer") is complete headless and nested, with its run on real
-hardware still open. Otorongo draws Jaguar's Aqua
-(`CoreGraphics` on cairo, a HarfBuzz text engine, a theme of draw lists, every
-part checked against the Mac OS X 10.2 screenshots), and its WindowServer, a
-wlroots compositor in Swift, runs foreign Wayland apps in server-drawn Aqua
-frames with Jaguar's shadows, headless and nested. Phase 3 ("AppKit core") is
-complete on Otorongo: a Jaguar-era Cocoa app in Swift (`Packages/otorongo-samples`)
-runs with AppKit's own Aqua frame and controls, its menus served over MenuWire;
-its Mac half of the two-SDK test waits for the owner. The exit checklists are
-in [docs/PHASE1.md §12](docs/PHASE1.md), [docs/PHASE2.md §12](docs/PHASE2.md)
-and [docs/PHASE3.md §12](docs/PHASE3.md).
+Otorongo draws Jaguar's Aqua itself: `CoreGraphics` on cairo, a HarfBuzz text engine, and a theme of draw
+lists whose every part is checked against Mac OS X 10.2 screenshots. Its AppKit is Jaguar's Cocoa in the modern
+SDK's spellings, in Swift. Its WindowServer is a wlroots compositor in Swift; applications written for other
+toolkits get server-drawn Aqua frames and put their menus in the menu bar. The session has a login window with
+PAM, the menu bar, the Dock, the Finder, System Preferences, TextEdit, Terminal, Preview, Activity Monitor and
+System Profiler. What is built, what is not and what comes next are in
+[docs/overview/roadmap.md](docs/overview/roadmap.md).
 
 ## Working in the tree
 
@@ -59,43 +54,34 @@ tools/gen-protocols.sh                  # regenerate Wayland protocol code from 
 | `Packages/otorongo-appearance` | Aqua as data: the draw-list runner and the bundled theme (`Sources/Appearance/Themes/Aqua`) |
 | `Packages/otorongo-devtools` | `otorongo-refcheck` (reference checks) and `svg2dl` (SVG to draw lists) |
 | `Packages/otorongo-appkit` | **AppKit** (Jaguar's Cocoa in the modern SDK's spellings), `WaylandClient`, `OtoRuntime` (`Selector`, `@Responder`) |
-| `Packages/otorongo-services` | `bootstrapd` (the session's name service) and the `otomenu` CLI |
+| `Packages/otorongo-services` | the session's services: `bootstrapd`, the pasteboard server, Launch Services, notifications, `dbus-bridge`, `defaults`, `open` |
 | `Packages/otorongo-samples` | sample apps for the two-SDK test (`CurrencyConverter`) |
 | `Packages/otorongo-integration` | tests only: real apps under a headless WindowServer, with virtual input |
 | `Packages/otorongo-windowserver` | the **WindowServer** (wlroots compositor), its test clients and benches |
-| `Packages/otorongo-shell` | `loginwindow` (session leader); the rest of the shell arrives in Phase 4 |
+| `Packages/otorongo-shell` | `loginwindow` (the session leader), the greeter and the lock, `SystemUIServer` (the menu bar) and its extras, the Dock, the Finder |
+| `Packages/otorongo-apps` | TextEdit, Terminal, Preview, Activity Monitor, System Profiler, System Preferences and its panes |
 | `Protocols/` | Wayland protocol XML: upstream, wlr and Otorongo's own (`otorongo-shell-v1`) |
 | `bench/` | benchmark results (not committed) |
 | `Themes/Aqua` | generated `PARTS.md` (every part and its status) and `METRICS.md` (every measured figure) |
 | `refcheck/` | reference records, scene recipes, survey notes, tolerances |
 | `tools/` | `dev`, CI jail and VM scripts, reference fetch, icon rebuild, survey tools |
-| `spikes/` | Phase 0 spike code |
+| `spikes/` | experiments that settled early questions (Objective-C interoperation, macros, linking) |
 
 ## Documents
 
+[docs/README.md](docs/README.md) is the index. Where to start:
+
 | Read | For |
 |---|---|
-| [docs/VISION.md](docs/VISION.md) | who it is for, the commitments, non-goals |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | processes, framework stack, communication, layout |
-| [docs/PERSONALITY-BRIDGE.md](docs/PERSONALITY-BRIDGE.md) | how Otorongo feeds the AbyssBSD `Abi::Darwin64` personality |
-| [docs/design/FRAMEWORKS.md](docs/design/FRAMEWORKS.md) | AppKit, CoreGraphics, the text system, core services |
-| [docs/design/WINDOWSERVER-AND-SHELL.md](docs/design/WINDOWSERVER-AND-SHELL.md) | the compositor, protocols, window rules, menu bar, Dock, Finder, loginwindow |
-| [docs/design/FOREIGN-APPS.md](docs/design/FOREIGN-APPS.md) | GTK/Qt/X11 apps, global menus, `dbus-bridge` |
-| [docs/design/APPEARANCE.md](docs/design/APPEARANCE.md) | Aqua as data |
-| [docs/design/SERVICES-IPC-BUNDLES.md](docs/design/SERVICES-IPC-BUNDLES.md) | bootstrap, pasteboard, Launch Services, bundles |
-| [docs/REFERENCE-SCREENS.md](docs/REFERENCE-SCREENS.md) | the rule that every screen is verified against real Jaguar, and the reference catalogue |
-| [docs/SALVAGE.md](docs/SALVAGE.md) | what was, and will be, resurrected from ADE's Swift tree |
-| [docs/ROADMAP.md](docs/ROADMAP.md) | phases, risks, open questions |
-| [docs/PHASE1.md](docs/PHASE1.md) | Phase 1: the plan, what each step found, and the exit checklist |
-| [docs/PHASE2.md](docs/PHASE2.md) | Phase 2: the WindowServer plan, findings and exit checklist |
-| [docs/HANDOFF.md](docs/HANDOFF.md) | where the work stands, what waits on the owner, how to resume |
-| [docs/PHASE3.md](docs/PHASE3.md) | Phase 3: the AppKit plan, findings and exit checklist |
-| [samples/TWO-SDK.md](samples/TWO-SDK.md) | the two-SDK test: building the sample on a Mac |
-| [docs/USER-GUIDE.md](docs/USER-GUIDE.md) | the desktop for someone who used Jaguar: login, menu bar, Dock, Finder, System Preferences, Exposé, lock, installing and building apps |
-| [docs/COMING-FROM-COCOA.md](docs/COMING-FROM-COCOA.md) | for a Mac developer: what differs in the source, how to build and run, what is not there, the same source on a Mac |
-| [docs/API-COVERAGE.md](docs/API-COVERAGE.md) | the public classes and members, generated from the source by `tools/docs/api-coverage.py`, and what is absent |
-| [docs/man/](docs/man/README.md) | `otorongo-bundle(1)`, `open(1)`, `otorongo-session(8)` |
-| [docs/spikes/](docs/spikes/README.md) | Phase 0 spike results |
-| [docs/decisions/system-font.md](docs/decisions/system-font.md) | the system font study (Noto Sans, DejaVu Sans Mono) |
+| [docs/overview/vision.md](docs/overview/vision.md) | who it is for, the commitments, non-goals |
+| [docs/overview/architecture.md](docs/overview/architecture.md) | processes, the framework stack, communication, packages |
+| [docs/overview/roadmap.md](docs/overview/roadmap.md) | what is built, what comes next, open items |
+| [docs/guide/user-guide.md](docs/guide/user-guide.md) | the desktop, for someone who used Jaguar |
+| [docs/guide/coming-from-cocoa.md](docs/guide/coming-from-cocoa.md) | the frameworks, for a Mac developer |
+| [docs/frameworks/](docs/frameworks/overview.md) | CoreGraphics, the text libraries, the appearance theme, AppKit, the generated API coverage |
+| [docs/desktop/](docs/desktop/windowserver.md) | the WindowServer, the session, the shell, the applications, the services, foreign applications |
+| [docs/dev/](docs/dev/engineering.md) | the rules for code, building and testing, reference screens, packaging, platforms |
+| [docs/designs/macos-personality.md](docs/designs/macos-personality.md) | Otorongo's kits under AbyssBSD's macOS personality (designed, not built) |
+| [docs/man/](docs/man/README.md) | the manual pages |
+| [samples/TWO-SDK.md](samples/TWO-SDK.md) | building the sample against Apple's SDK on a Mac |
 | [refcheck/README.md](refcheck/README.md) | how screens and parts are checked against the references |
-| [docs/adr/](docs/adr/README.md) | decisions |

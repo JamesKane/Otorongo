@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `@Responder` (PHASE3 P3.2, from spike B): every `@IBAction` method of the
+// `@Responder` (docs/frameworks/overview.md §2.8): every `@IBAction` method of the
 // class gets an entry in a generated action table, natively. Where
 // Objective-C exists, `@IBAction` already implies `@objc`, the runtime
 // dispatches, and the macro writes nothing (the two-SDK shim).

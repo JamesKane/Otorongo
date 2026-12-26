@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The general pasteboard on the Wayland selection (PHASE4 S4.1), until `pbs`
-// keeps it (S4.2). So what a program copied goes when it quits, and a copy
+// The general pasteboard on the Wayland selection (docs/frameworks/appkit-exchange.md §1.2), where `pbs`
+// doesn't keep it. So what a program copied goes when it quits, and a copy
 // the server refused (no recent input to quote) is still believed here.
 //
 // The connection belongs to the thread that serves it: the one that runs

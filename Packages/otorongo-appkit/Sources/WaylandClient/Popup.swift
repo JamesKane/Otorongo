@@ -1,8 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Popup: a grabbing xdg_popup, the surface a menu draws in. From ADE's
-// `surface/Popup.swift` (381a0bc4), relicensed BSD-2-Clause by the owner;
-// the layer-surface parent is dropped (the menu bar is Phase 4).
+// `surface/Popup.swift` (381a0bc4), relicensed BSD-2-Clause by the owner.
 //
 // `grab` routes input to the popup and makes the compositor send
 // `popup_done` on a click outside, which is how a menu is dismissed. A grab

@@ -1,10 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Damage-limited drawing at the compositor level (P2.13): after each event a
-// person can cause, the buffer the WindowServer presented (drawn only where
-// the scene said something changed, over whatever that buffer held before)
-// must equal the same scene drawn whole. `DamageTests` checks the scene's
-// arithmetic; this checks that every event really reaches it.
+// Damage-limited drawing at the compositor level
+// (docs/desktop/windowserver.md §3.3): after each event a person can cause, the
+// buffer the WindowServer presented (drawn only where the scene said something
+// changed, over whatever that buffer held before) must equal the same scene
+// drawn whole. `DamageTests` checks the scene's arithmetic; this checks that
+// every event really reaches it.
 
 import Foundation
 import Testing

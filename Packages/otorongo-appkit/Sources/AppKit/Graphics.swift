@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // NSGraphicsContext, NSColor (the part a window and its views need now),
-// NSScreen and NSCursor (PHASE3 P3.3–P3.4). Controls add to NSColor and
-// NSFont in P3.5.
+// NSScreen and NSCursor (docs/frameworks/appkit-windows.md §8). Controls add to NSColor and
+// NSFont.
 
 @_spi(Otorongo) internal import Appearance
 
@@ -131,7 +131,7 @@ open class NSScreen: NSObject {
 #endif
 @MainActor
 open class NSCursor: NSObject {
-    /// The cursor-shape name the WindowServer draws (PHASE2 P2.11).
+    /// The cursor-shape name the WindowServer draws (docs/desktop/windowserver.md §5.4).
     @_spi(Otorongo) public let shapeName: String
 
     init(shapeName: String) { self.shapeName = shapeName; super.init() }

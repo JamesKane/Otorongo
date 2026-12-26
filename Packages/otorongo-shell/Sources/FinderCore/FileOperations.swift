@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the Finder does to files (PHASE4 S5.6): make a folder, rename, copy,
-// move and duplicate. All of it on the names' bytes.
+// What the Finder does to files (docs/desktop/shell.md §5.7): make a folder,
+// rename, copy, move and duplicate. All of it on the names' bytes.
 //
 // **Nothing here destroys anything.** No operation writes over what is
 // there: a name already taken is refused, or another is found. A move to

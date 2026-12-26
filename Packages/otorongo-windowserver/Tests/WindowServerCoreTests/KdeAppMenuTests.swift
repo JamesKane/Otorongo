@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// org_kde_kwin_appmenu_manager (PHASE4 S7.Q) with real clients: the global
-// exists only while a menu bar runs, a Qt window's dbusmenu address reaches
-// dbus-bridge (here a recorder standing in for the sender) as a `dbusmenu`
-// set and its address reaches the shell, and whatever a client sends costs
-// nobody else anything.
+// org_kde_kwin_appmenu_manager (docs/desktop/foreign-apps.md §2.4) with real
+// clients: the global exists only while a menu bar runs, a Qt window's dbusmenu
+// address reaches dbus-bridge (here a recorder standing in for the sender) as a
+// `dbusmenu` set and its address reaches the shell, and whatever a client sends
+// costs nobody else anything.
 
 import Testing
 import CWlroots

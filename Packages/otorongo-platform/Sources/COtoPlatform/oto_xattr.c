@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * A file's extended attributes in the user's namespace (PHASE4 S5.6, for the
+ * A file's extended attributes in the user's namespace (docs/desktop/shell.md §5.10, for the
  * Finder's metadata). See oto_platform.h.
  */
 #define _GNU_SOURCE

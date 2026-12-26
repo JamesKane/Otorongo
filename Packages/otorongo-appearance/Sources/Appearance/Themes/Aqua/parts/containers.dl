@@ -3,7 +3,7 @@
 # Coordinates are the widget's own (0 0 its top-left, y down). See
 # DrawList.swift for the format. Started from ADE's lists (e329b0c2^),
 # relicensed BSD-2-Clause by the owner; every list is re-verified against the
-# Mac OS X 10.2 references (docs/REFERENCE-SCREENS.md).
+# Mac OS X 10.2 references (docs/dev/reference-screens.md).
 
 # A progress bar (copying-1/2: emulator-rendered, so colours are checked with
 # care). The rect is the bar plus its shading: 2 px each side, 3 rows below;
@@ -39,7 +39,7 @@ list progress
 end
 
 # The indeterminate ("barber pole") bar. The gallery has no image of it
-# (REFERENCE-SCREENS §5): it is composed from the determinate bar's verified
+# (docs/dev/reference-screens.md §5): it is composed from the determinate bar's verified
 # fill, with Jaguar's light diagonal stripes 8 px wide every 16 px; $phase
 # (0-16) animates them. Not verified against a reference.
 list progress.indeterminate

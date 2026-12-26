@@ -2,9 +2,9 @@
 
 # refcheck: System Preferences, Sound
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-17
-- Code: `Packages/otorongo-apps/Sources/SystemPreferencesPanes/SoundPane.swift` (PHASE6 S2), pane id `sound`
+- Code: `Packages/otorongo-apps/Sources/SystemPreferencesPanes/SoundPane.swift` (docs/desktop/applications.md §7.4), pane id `sound`
 
 ## Sources looked for
 
@@ -14,7 +14,7 @@ The gallery has no Sound pane. `volume` is the volume menu extra, not this pane,
 
 | Part | As composed | From |
 |---|---|---|
-| Tabs | Sound Effects, Output, Input | tab view part (Phase 3) |
+| Tabs | Sound Effects, Output, Input | tab view part |
 | Slider | "Output volume:" horizontal slider and a Mute check box | slider and check box parts |
 | Rule | etched separator | General |
 

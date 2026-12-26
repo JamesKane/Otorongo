@@ -98,7 +98,7 @@ package final class PopupSurface {
             let g = unsafe p.popup.pointee.base.pointee.current.geometry
             return (o.x, o.y, g.x, g.y)
         }
-        // A layer surface's popup (the menu bar's menus, Phase 4).
+        // A layer surface's popup (the menu bar's menus).
         if let l = compositor.layers.first(where: { unsafe $0.surface == parent && $0.mapped }) {
             return (l.rect.x, l.rect.y, 0, 0)
         }

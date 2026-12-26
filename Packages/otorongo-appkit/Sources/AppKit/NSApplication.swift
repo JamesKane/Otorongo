@@ -2,9 +2,9 @@ import CoreFoundation
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // NSApplication: the shared application, its run loop, event dispatch and
-// the search for an action's target (PHASE3 P3.3, FRAMEWORKS §2.7).
+// the search for an action's target (docs/frameworks/appkit.md §3, §6).
 //
-// One run loop serves everything (spike A): window backends and service
+// One run loop serves everything (docs/frameworks/appkit.md §3.2): window backends and service
 // sockets are DispatchSources on the main queue, which the run loop drains.
 // Events are queued by `postEvent(_:atStart:)` and dispatched in order on
 // the next turn of the loop, as Cocoa does.
@@ -160,7 +160,7 @@ open class NSApplication: NSResponder {
 
     public weak var delegate: (any NSApplicationDelegate)?
 
-    /// The menus: shown by the menu bar (Phase 4), published over MenuWire
+    /// The menus: shown by the menu bar, published over MenuWire
     /// (MenuExport.swift), and searched for key equivalents. Where no bar
     /// shows them, document windows show them in a strip (MenuStrip.swift).
     open var mainMenu: NSMenu? {
@@ -360,7 +360,7 @@ open class NSApplication: NSResponder {
         if let w = WaylandBackendProvider() {
             // The compositor going away ends the application, as an X client ends when its server does: with the
             // connection gone nothing can be shown, and a process left behind keeps the session's descriptors open
-            // (found by the smokes of D4, which left the sample application running after the session ended).
+            // (an application would otherwise keep running after the session has ended).
             w.display.onDisconnect = {
                 FileHandle.standardError.write(Data("AppKit: the compositor closed the connection\n".utf8))
                 exit(0)
@@ -655,7 +655,7 @@ open class NSApplication: NSResponder {
     /// copyright, from the main bundle's Info.plist (`CFBundleName`,
     /// `CFBundleShortVersionString`, `CFBundleVersion`,
     /// `NSHumanReadableCopyright`), else the process name. Unverified
-    /// against a reference (REFERENCE-SCREENS §5): the gallery's About
+    /// against a reference (docs/dev/reference-screens.md §5): the gallery's About
     /// panels are the Finder's "About This Mac", not an application's.
     @IBAction open func orderFrontStandardAboutPanel(_ sender: Any?) {
         if let p = aboutPanel { p.makeKeyAndOrderFront(nil); return }
@@ -843,7 +843,7 @@ open class NSApplication: NSResponder {
 }
 
 /// Run an app: the shared application's run loop (Cocoa's
-/// `NSApplicationMain`, without a nib: Phase 3 loads none).
+/// `NSApplicationMain`, without a nib: none is loaded).
 @MainActor @discardableResult
 public func NSApplicationMain(_ argc: Int32, _ argv: UnsafeMutablePointer<UnsafeMutablePointer<CChar>?>) -> Int32 {
     NSApplication.shared.run()

@@ -28,13 +28,13 @@ let package = Package(
         // The editing model: pure, no fonts (imported from ADE's textmodel).
         // It has no unsafe code, and strict memory safety keeps it that way.
         .target(name: "OtoTextModel", swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
-        // UndoManager: the toolchain's Foundation has none (spike P5.0a). No
+        // UndoManager: the toolchain's Foundation has none (docs/frameworks/text.md §6). No
         // dependency but Foundation, no run loop.
         .target(name: "OtoUndo", swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
         // The base class of AppKit's attribute values (NSFont, NSColor, ...), so
-        // Foundation's NSAttributedString can hold them (spike P5.0a).
+        // Foundation's NSAttributedString can hold them (docs/frameworks/text.md §7).
         .target(name: "OtoAttributes", swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
-        // RTF as bytes, into a neutral model: no AppKit, no fonts (PHASE5 T4).
+        // RTF as bytes, into a neutral model: no AppKit, no fonts (docs/frameworks/text.md §8).
         .target(name: "OtoRTF", swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
         .testTarget(name: "OtoTextTests", dependencies: ["OtoText"], resources: [.copy("Fonts")],
                     swiftSettings: [.unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),

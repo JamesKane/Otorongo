@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The effects on a real headless WindowServer (PHASE6 S4): minimise and
-// restore, the genie, the sheet's slide and Exposé. The frames the harness
-// serves tick the effects with real vblank times; the tests that need an
-// exact moment call `effectsTick` with one of their own, so none waits.
+// The effects on a real headless WindowServer
+// (docs/desktop/windowserver.md §6.6): minimise and restore, the genie, the
+// sheet's slide and Exposé. The frames the harness serves tick the effects with
+// real vblank times; the tests that need an exact moment call `effectsTick`
+// with one of their own, so none waits.
 
 import Testing
 import CWlroots

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// An application hiding and showing itself (otorongo-application-v1, PHASE4
-// S2.7), and hearing when the shell does.
+// An application hiding and showing itself (otorongo-application-v1,
+// docs/desktop/windowserver.md §4.4), and hearing when the shell does.
 
 import Testing
 import Foundation

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: BSD-2-Clause
-// Phase 0 spike (a). Each probe prints PASS/FAIL/INFO lines; nothing here is
+// Experiment (docs/dev/engineering.md §3.3). Each probe prints PASS/FAIL/INFO lines; nothing here is
 // production code.
 
 import Foundation

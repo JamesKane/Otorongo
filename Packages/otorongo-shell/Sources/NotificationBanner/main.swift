@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NotificationBanner (PHASE4 S7.N): the floating banners that show what
-// applications say to org.freedesktop.Notifications. loginwindow starts it as
-// a shell process and a service (`--shell-service
+// NotificationBanner (docs/desktop/shell.md §1.1): the floating banners that
+// show what applications say to org.freedesktop.Notifications. loginwindow
+// starts it as a shell process and a service (`--shell-service
 // com.otorongo.notifications=PATH`): the layer surface needs the privileged
 // connection it is handed (`WAYLAND_SOCKET`).
 //

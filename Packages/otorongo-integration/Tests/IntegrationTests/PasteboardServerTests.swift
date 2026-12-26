@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `pbs`'s server (PHASE4 S4.2) against a real WindowServer, in this process
+// `pbs`'s server (docs/desktop/services.md §4.2) against a real WindowServer, in this process
 // and a turn at a time, with short limits. The other programs are data
 // control clients on the privileged socket, which this process, the
 // WindowServer's parent, may use; the applications are connections of ours.

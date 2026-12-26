@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The D-Bus wire format (PHASE4 S6.1), written from the D-Bus Specification
-// for `dbus-bridge`. This is a codec only: there is no bus here (ADR-0005),
+// The D-Bus wire format (docs/desktop/foreign-apps.md §3.1), written from the D-Bus Specification
+// for `dbus-bridge`. This is a codec only: there is no bus here (docs/overview/architecture.md §8.5),
 // no socket and no authentication.
 //
 // Everything is read and written as bytes. Whatever a peer sends is refused

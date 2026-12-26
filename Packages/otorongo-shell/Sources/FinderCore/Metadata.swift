@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the Finder remembers about a file (PHASE4 S5.6, D12): where its icon
-// was put. **Proposed:** an extended attribute on the file itself, in the
-// user's namespace, saying which folder the place is in, so that a file
+// What the Finder remembers about a file (docs/desktop/shell.md §5.10): where
+// its icon was put. **Proposed:** an extended attribute on the file itself, in
+// the user's namespace, saying which folder the place is in, so that a file
 // moved elsewhere has none there. Where the attribute can't be set (a file
 // system that keeps none; on Linux a link or a special file), the folder's
 // `.otorongo-folder` has it instead, by name. Never `.DS_Store`.

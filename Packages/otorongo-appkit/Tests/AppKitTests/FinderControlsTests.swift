@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the Finder needed of AppKit (PHASE4 S5.6): image and cell views, the
-// segmented control, the search field, file icons, the title bar's icon, a
-// toolbar's measured widths, and rows dragged from tables and outlines.
+// What the Finder needed of AppKit (docs/frameworks/appkit-controls.md §2, §4): image and cell
+// views, the segmented control, the search field, file icons, the title bar's icon, a toolbar's
+// measured widths, and rows dragged from tables and outlines.
 
 import Foundation
 import Testing

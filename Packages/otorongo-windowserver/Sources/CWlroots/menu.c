@@ -1,9 +1,9 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * otorongo_menu_manager_v1 (PHASE3 P3.7): which MenuWire service a surface's
- * menus live at. New for Otorongo, after ADE's abyss_menu_manager_v1 (menus.c,
- * 381a0bc4). C for the same reason as the rest of this target: libwayland's
- * implementation tables and destroy listeners.
+ * otorongo_menu_manager_v1 (docs/desktop/windowserver.md §4.4): which MenuWire
+ * service a surface's menus live at. New for Otorongo, after ADE's
+ * abyss_menu_manager_v1 (menus.c, 381a0bc4). C for the same reason as the rest
+ * of this target: libwayland's implementation tables and destroy listeners.
  *
  * The WindowServer keeps one record per surface that has an address, and
  * forgets it when the surface goes. The policy (which address the menu bar

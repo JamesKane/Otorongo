@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Where a session's sockets live and what each process is told about them
-// (PHASE2 P2.14). New for Otorongo; ADE's anchor read the same facts from
-// its plan file.
+// (docs/desktop/session.md §10). New for Otorongo; ADE's anchor read the same
+// facts from its plan file.
 
 import Foundation
 @_spi(Otorongo) import OtoPlatform
@@ -12,27 +12,29 @@ import Foundation
 @_spi(Otorongo)
 public struct SessionLayout: Equatable, Sendable {
     /// `$XDG_RUNTIME_DIR`, made by `loginwindow` when the system gave none
-    /// (FreeBSD sets none, ADE HANDOFF §2.31).
+    /// (FreeBSD sets none: docs/desktop/session.md §10).
     public let runtimeDir: String
     /// The WindowServer's ordinary Wayland socket: every app's
     /// `WAYLAND_DISPLAY`.
     public let waylandSocket: String
-    /// The privileged socket (mode 0600, WINDOWSERVER-AND-SHELL §4.2). Only
-    /// `loginwindow` connects to it, once for each shell process, and hands
-    /// the connection over; its path is never put in anyone's environment.
+    /// The privileged socket (mode 0600, docs/desktop/windowserver.md §4.2).
+    /// Only `loginwindow` connects to it, once for each shell process, and
+    /// hands the connection over; its path is never put in anyone's
+    /// environment.
     public let privilegedSocket: String
-    /// `bootstrapd`'s socket (PHASE3 P3.7): where OtoIPC's `Bootstrap`
-    /// looks for it.
+    /// `bootstrapd`'s socket (docs/desktop/services.md §2.1): where OtoIPC's
+    /// `Bootstrap` looks for it.
     public let bootstrapSocket: String
     /// Where `dbus-bridge` listens: the session's D-Bus "bus" for GTK, which
-    /// is a bridge and never a bus (ADR-0005, FOREIGN-APPS §3).
+    /// is a bridge and never a bus (docs/desktop/foreign-apps.md §3).
     public let dbusSocket: String
     /// The X display XWayland answers on (":1"), once the WindowServer runs
     /// one: what `DISPLAY` is for everything the session starts. Nil while
     /// XWayland is off, and then no `DISPLAY` is given at all.
     public var display: String?
     /// Where the WindowServer publishes that display (`--x-display-file`),
-    /// only when it was asked to run XWayland (P6.0d, opt-in).
+    /// only when it was asked to run XWayland (docs/desktop/foreign-apps.md §4,
+    /// opt-in).
     public var xDisplayFile: String { socketDir + "/x-display" }
 
     public init(runtimeDir: String) {
@@ -50,7 +52,7 @@ public struct SessionLayout: Equatable, Sendable {
     /// What every session process is told: where the runtime directory is
     /// and which display to use. Not `GTK_CSD=0`: plain GTK 3 apps ask for
     /// server-side frames without it, and header-bar apps keep their own
-    /// frames (PHASE2 P2.0c, revised by the owner 2026-11-28).
+    /// frames (docs/desktop/session.md §10).
     public var sessionEnvironment: [String: String] {
         var env = ["XDG_RUNTIME_DIR": runtimeDir, "WAYLAND_DISPLAY": waylandSocket,
                    "DBUS_SESSION_BUS_ADDRESS": "unix:path=" + dbusSocket]
@@ -86,8 +88,9 @@ public struct SessionLayout: Equatable, Sendable {
     /// What a child is told, given whether it is a shell process. A shell
     /// process also gets `WAYLAND_SOCKET=3`: libwayland connects through
     /// that descriptor and removes the variable, so nothing the shell
-    /// launches inherits the privileged connection (ADE HANDOFF §2.65).
-    /// Its children get `WAYLAND_DISPLAY`, the ordinary socket.
+    /// launches inherits the privileged connection
+    /// (docs/desktop/session.md §2.4). Its children get `WAYLAND_DISPLAY`, the
+    /// ordinary socket.
     public func environment(for spec: ComponentSpec) -> [String: String] {
         var env = sessionEnvironment
         if spec.privileged { env["WAYLAND_SOCKET"] = "3" }
@@ -144,8 +147,8 @@ public struct SessionLayout: Equatable, Sendable {
 ///
 /// **Connecting is the readiness test.** The file appearing is not: `bind`
 /// makes it and `listen` is a separate call, so a client that came in
-/// between gets ECONNREFUSED (ADE HANDOFF §2.42). The connection is dropped
-/// at once; it reaches no protocol.
+/// between gets ECONNREFUSED (docs/desktop/session.md §2.2). The connection is
+/// dropped at once; it reaches no protocol.
 @_spi(Otorongo)
 public func socketAccepts(_ path: String, transport: IPC.Transport = .stream) -> Bool {
     (try? IPC.connect(path: path, transport: transport)) != nil
@@ -153,12 +156,12 @@ public func socketAccepts(_ path: String, transport: IPC.Transport = .stream) ->
 
 /// Jaguar's login items: `AutoLaunchedApplicationDictionary` in the
 /// `loginwindow` preferences domain, an array of dictionaries whose `Path`
-/// names what to open. Phase 2 opens executables; `.app` bundles wait for
-/// Launch Services (Phase 4).
+/// names what to open. Executables are started; an `.app` bundle is not
+/// opened through Launch Services (docs/desktop/session.md §12).
 @_spi(Otorongo)
 public enum LoginItems {
     /// The `org.otorongo.loginwindow` domain where stock `UserDefaults`
-    /// keeps it (ADR-0006, Phase 0 amendment): in `$XDG_CONFIG_HOME` when
+    /// keeps it (docs/desktop/session.md §2.6): in `$XDG_CONFIG_HOME` when
     /// that is an absolute path, else in `~/.config`.
     public static func defaultsPath(home: String, environment: [String: String]) -> String {
         var dir = home + "/.config"

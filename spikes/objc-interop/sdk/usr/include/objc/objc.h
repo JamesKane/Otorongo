@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 // Clean-room minimal Objective-C runtime types for the Otorongo ObjC-interop
-// spike. Written from the publicly documented Apple ObjC 2.0 ABI; not derived
+// experiment. Written from the publicly documented Apple ObjC 2.0 ABI; not derived
 // from Apple SDK headers, objc4 (APSL) or any GPL source.
 #ifndef OTO_SPIKE_OBJC_H
 #define OTO_SPIKE_OBJC_H

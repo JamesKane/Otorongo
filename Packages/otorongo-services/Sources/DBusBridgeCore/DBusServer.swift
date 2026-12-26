@@ -3,7 +3,7 @@
 // The bridge's D-Bus sockets: applications connect to it as their session
 // bus (`DBUS_SESSION_BUS_ADDRESS=unix:path=…`). Adapted from ADE's
 // BridgeEndpoint (AbyssBSD desktop/de/dbusbridge, e329b0c2^), with the
-// corrections its Rust port made and SALVAGE §3 lists:
+// corrections its Rust port made and docs/dev/engineering.md §2.3 lists:
 //
 // - A write's byte count is success, not failure (ADE's Swift took any
 //   nonzero result of sending descriptors as an error), and a short write
@@ -20,7 +20,7 @@
 // passes a limit; a peer that stops answering times out its calls. Nobody
 // waits for anybody.
 //
-// It is a bridge, never a bus (ADR-0005): every connection talks to the
+// It is a bridge, never a bus (docs/desktop/foreign-apps.md §3): every connection talks to the
 // driver (Driver.swift) and to the bridge, never to another connection. A
 // message to any other name is answered ServiceUnknown at once, so nothing
 // waits on a portal that isn't here. Nothing is started by name.

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// How processes talk to `notifyd` (PHASE4 S4.3), service
+// How processes talk to `notifyd` (docs/desktop/services.md §4.3), service
 // `com.otorongo.notifyd`: one connection, messages one way each, none
 // answered. A process says
 //

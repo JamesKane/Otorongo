@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// AppKit's control goldens (PHASE3 P3.10): each control, drawn by AppKit
+// AppKit's control goldens (docs/dev/reference-screens.md §2): each control, drawn by AppKit
 // alone, frozen once its live reference check passed
 // (refcheck/scenes.md, "Live AppKit windows"). They lock what passed;
-// ControlTests prove the same renders equal the Phase 1 parts.
+// ControlTests prove the same renders equal the theme's parts.
 //
 // `OTO_GOLDEN_UPDATE=appkit swift test` rewrites them (CLAUDE.md: one
 // group at a time, only after the checks pass).

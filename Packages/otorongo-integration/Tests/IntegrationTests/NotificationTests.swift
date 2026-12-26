@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // A distributed notification between two AppKit programs, through the real
-// `notifyd` (PHASE4 S4.3).
+// `notifyd` (docs/desktop/services.md §4.3).
 
 import Testing
 

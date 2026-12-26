@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The controller: reads the rate and the amount, writes the result. Written
-// for Otorongo in the style of a Jaguar-era Cocoa sample (PHASE3 P3.9); not
+// for Otorongo in the style of a Jaguar-era Cocoa sample (docs/frameworks/overview.md §4.3); not
 // derived from any Apple sample code.
 
 import AppKit
@@ -20,8 +20,8 @@ final class Converter: NSObject {
     /// written to standard output, which is how the integration tests read
     /// it (a Mac sends it to the console, where it does no harm).
     /// "%.2f" by hand: on Apple's Foundation `String(format:)` is an unsafe
-    /// call, which this package's strict memory safety refuses (found by the
-    /// first Mac build, 2026-12-17).
+    /// call, which this package's strict memory safety refuses
+    /// (docs/guide/coming-from-cocoa.md §14).
     static func twoDecimals(_ value: Double) -> String {
         let cents = Int((abs(value) * 100).rounded())
         let fraction = cents % 100

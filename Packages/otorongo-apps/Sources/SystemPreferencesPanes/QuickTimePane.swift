@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// QuickTime (PHASE6 S2), composed (`refcheck/sysprefs-quicktime-composed.md`).
+// QuickTime (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-quicktime-composed.md`).
 // Jaguar's pane has Plug-In, Connection, Streaming and Media Keys tabs. What
 // is kept here is the connection speed and "Play movies automatically"; the
 // media player reads neither yet.

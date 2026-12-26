@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What `pbs` knows and decides (PHASE4 S4.2, D8): who holds each pasteboard,
+// What `pbs` knows and decides (docs/desktop/services.md §4.2): who holds each pasteboard,
 // what is on it, and where a read goes. No Wayland, no sockets: events go in,
 // and what to do comes out as `Action`s.
 //

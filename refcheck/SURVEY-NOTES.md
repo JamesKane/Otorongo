@@ -1,4 +1,4 @@
-# Reference survey notes (P1.18 groundwork)
+# Reference survey notes
 
 - Date: 2026-11-27
 - Images: the 97 Guidebook Gallery Mac OS X 10.2 references in
@@ -9,14 +9,15 @@
   was read along, so it can be re-measured.
 - Status: **groundwork**. The numbers are exact pixel readings from these
   images, but they are not yet cross-checked between references, except
-  where marked ✓✓. Crop rectangles are a first pass by eye. P1.18 turns
-  them into `Themes/Aqua/METRICS.md`, and P1.13 into `PARTS.md`.
+  where marked ✓✓. Crop rectangles are a first pass by eye. The checked
+  figures are in `Themes/Aqua/METRICS.md` and the parts' statuses in `PARTS.md`
+  (docs/frameworks/appearance.md §5).
 
 ## 1. What the images are
 
 - **All are 1×, Aqua Blue, and PNG (lossless).** No JPEG artefacts or
   scaling. None is Graphite, so Graphite can't be verified from this set
-  (as PHASE1 §2 already assumes).
+  (docs/dev/reference-screens.md §4).
 - **Window shots include the drop shadow.** The window's top edge is at
   image y = 0, so there is no shadow above. There are 14 px of shadow left
   and right, and about 23 px below. Content coordinates in these notes are
@@ -99,7 +100,7 @@ e8 e0 e4 ef e1 d9 de` (grey levels, hex).
 | List rows | about 18 px pitch | `tasks-1` (by eye; to measure) |
 | Focus ring | a soft blue halo about 3 px wide outside the field (`#c9d6e1 #aec8df #92b9db`) | `tasks-1` row y47, col x150 |
 | Progress bar (determinate) | track x277–679, y255–269 body (top `#a3a3a3`) + bottom rim and shadow y270–272; fill is aqua blue from the left | `copying-1` (empty), `copying-2/3` (small fill), `copying-4/5/6` (other layout, y238–) |
-| Progress bar (barber pole) | **not found in this set.** Every `copying-*` view is determinate (`copying-1` empty, the others partly filled). A barber pole needs a second source (REFERENCE-SCREENS §5) | — |
+| Progress bar (barber pole) | **not found in this set.** Every `copying-*` view is determinate (`copying-1` empty, the others partly filled). A barber pole needs a second source (docs/dev/reference-screens.md §5) | — |
 
 ### 2.5 Dock and desktop
 
@@ -180,7 +181,7 @@ caption and the image size are known so far.
 | `copying-1…6` | viewed (1) | Installer (not Otorongo's): used only for the progress bar. Emulator-rendered. No barber pole found. |
 | `texteditor`, `commandprompt`, `calculator-1…3`, `clock-1/2`, `addressbook-1/2`, `keyboardmap`, `volume`, `help`, `search-1/2`, `trashcan`, `browser`, `mediaplayer` | caption | App references for later phases. `addressbook-*` and `mediaplayer` are likely brushed metal: check before use. |
 
-## 5. Open questions for P1.18
+## 5. Open questions
 
 1. ~~The default push button~~: found in `shutdownwindow-1` ("Shut Down").
    It is the same size as a normal button: body y115–135 (21 px), top rim

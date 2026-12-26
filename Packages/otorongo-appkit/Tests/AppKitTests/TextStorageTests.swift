@@ -4,7 +4,7 @@
 // beginEditing and endEditing, and AppKit's own values (fonts, colours,
 // paragraph styles) sit in neighbouring runs, which Foundation's attributed
 // string can't do for a Swift class without the attribute-value base
-// (spike P5.0a).
+// (docs/frameworks/text.md §7).
 
 import Testing
 @testable @_spi(Otorongo) import AppKit

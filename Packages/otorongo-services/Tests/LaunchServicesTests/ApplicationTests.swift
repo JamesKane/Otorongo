@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Bundles, the index of applications, and launching (PHASE4 S3.1–S3.3).
+// Bundles, the index of applications, and launching (docs/desktop/services.md §5, §4.4).
 
 import Foundation
 import Testing
@@ -76,7 +76,7 @@ import Testing
     @Test func theSessionsDirectoriesComeFromItsEnvironment() {
         let index = ApplicationIndex(environment: ["HOME": "/h", "XDG_DATA_DIRS": "relative:/data"])
         #expect(index.applicationDirectories.first == "/h/Applications")
-        // ADR-0008: the packages' applications are in PREFIX/Applications.
+        // docs/dev/packaging.md §5: the packages' applications are in PREFIX/Applications.
         #expect(index.applicationDirectories.contains("/usr/local/Applications"))
         #expect(index.dataDirectories == ["/h/.local/share", "/data"])
     }
@@ -145,7 +145,7 @@ import Testing
     }
 }
 
-/// Which application a running process is (the Dock asks, S3.6).
+/// Which application a running process is (the Dock asks).
 @Suite struct ProcessIdentityTests {
     @Test func aProgramInABundleOrAnEntrysOwnProgramIsKnown() {
         let tree = Tree()

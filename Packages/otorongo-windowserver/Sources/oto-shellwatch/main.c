@@ -1,8 +1,8 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * oto-shellwatch: a stand-in for the Phase 4 menu bar, for tests (PHASE3
- * exit criterion 6). It binds otorongo_shell_v1 on a privileged connection
- * and prints one line per `focused` event:
+ * oto-shellwatch: a stand-in for the menu bar, for tests
+ * (docs/desktop/windowserver.md §13.4). It binds otorongo_shell_v1 on a
+ * privileged connection and prints one line per `focused` event:
  *
  *     focused <app number> <menu address>
  *
@@ -13,10 +13,10 @@
  *     list <applications> <windows> <hidden: the last application's, or 0>
  *
  * The privileged socket accepts only connections its WindowServer's parent
- * made (P2.8), so the parent connects and hands the connected socket over:
- * `oto-shellwatch --fd 0` with it as standard input, as loginwindow hands
- * shell processes theirs. A path also works, for a WindowServer this
- * process's parent started. Not part of the product.
+ * made (docs/desktop/windowserver.md §4.2), so the parent connects and hands
+ * the connected socket over: `oto-shellwatch --fd 0` with it as standard input,
+ * as loginwindow hands shell processes theirs. A path also works, for a
+ * WindowServer this process's parent started. Not part of the product.
  */
 #include <fcntl.h>
 #include <stdio.h>

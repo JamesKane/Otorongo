@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// WaylandClient: AppKit's connection to the compositor (PHASE3 P3.1), from
+// WaylandClient: AppKit's connection to the compositor (docs/frameworks/appkit.md §4), from
 // ADE's `surface` (381a0bc4), relicensed BSD-2-Clause by the owner.
 //
 // - `Display`: the connection, globals, input routing, key repeat, and the

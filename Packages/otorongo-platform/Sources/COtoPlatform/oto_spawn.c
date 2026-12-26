@@ -3,8 +3,8 @@
  *
  * See oto_platform.h. **Every fork in Otorongo is in this file.**
  *
- * The rule (ADE HANDOFF §2.25): after fork, the child of a multi-threaded
- * process may call only async-signal-safe functions until it execs. Another
+ * The rule (docs/dev/engineering.md §8; ADE HANDOFF §2.25): after fork, the
+ * child of a multi-threaded process may call only async-signal-safe functions until it execs. Another
  * thread may have held the allocator's lock, or stdio's, at the instant of
  * the fork, and the child inherits that lock held by a thread that does not
  * exist in it.
@@ -13,8 +13,8 @@
  * shared library is looked up on its first use, under the runtime linker's
  * lock, which another thread may have held at the fork. FreeBSD 15.1's libc,
  * libthr and libsys are not linked to bind at load, so even a call POSIX
- * calls async-signal-safe can hang a child before it execs: seen
- * 2026-11-30, lsd's launch with both children stopped in ld-elf's lock, one
+ * calls async-signal-safe can hang a child before it execs: seen in
+ * lsd's launch, with both children stopped in ld-elf's lock, one
  * at its first syscall() and one at its first write(). So a child calls only
  * _Fork and syscall(2), the latter through the child_* helpers below, and
  * every parent calls bind_for_children() first, which uses syscall() once
@@ -69,8 +69,9 @@
 /*
  * Signal state in a child, by raw system call.
  *
- * Found in P1.2: libc's sigaction(2) and sigprocmask(2) wrappers are not
- * safe in a _Fork child even though POSIX lists them as async-signal-safe.
+ * libc's sigaction(2) and sigprocmask(2) wrappers are not safe in a _Fork
+ * child even though POSIX lists them as async-signal-safe
+ * (docs/dev/engineering.md §8).
  * glibc's sigaction takes an internal rwlock, and FreeBSD's libthr wraps
  * both calls with its own locking. _Fork runs no atfork handlers to reset
  * those locks, so a child forked while another thread was inside
@@ -300,7 +301,7 @@ int oto_child_spawn(const char *path, char *const argv[], char *const envp[],
     if (pid == 0) {
         /* CHILD: async-signal-safe calls only. A clean signal state: exec
          * keeps the mask and SIG_IGN, and the spawning thread may block
-         * SIGTERM (found in P1.2: such a child could not be terminated). */
+         * SIGTERM (such a child could not be terminated). */
         child_default_signals();
         if (stdout_fd >= 0) {
             /* dup2(fd, fd) leaves close-on-exec set: clear it by hand. */
@@ -352,7 +353,7 @@ int oto_child_reap(oto_child *c, int *status) {
     /* Wait first, then close. FreeBSD 15.1: closing a pdfork descriptor
      * makes the kernel reap the child (and SIGKILL it if it is running), so
      * a waitpid after the close finds no child and the status is lost
-     * (measured in P1.2; ADE's HANDOFF §2.108 said a zombie was left). */
+     * (docs/dev/engineering.md §8; ADE's HANDOFF §2.108 said a zombie was left). */
     int st = 0;
     pid_t r;
     do {
@@ -371,9 +372,9 @@ void oto_child_release(oto_child *c) {
     if (c == NULL || c->fd < 0) return;
     /* End the child, then wait for it, on both systems. A pidfd's close does
      * neither; and FreeBSD's pdfork descriptor did both when it closed on 15.1
-     * (P1.2) but does not on 15.2 (the zombie stays, a running child lives on:
-     * found by T5's jail run, where closing a Terminal window must end its
-     * shell). Doing it ourselves is right on either. */
+     * but does not on 15.2 (the zombie stays, a running child lives on, and
+     * closing a Terminal window must end its shell). Doing it ourselves is
+     * right on either. */
     (void)kill((pid_t)c->pid, SIGKILL);
     while (waitpid((pid_t)c->pid, NULL, 0) < 0 && errno == EINTR) {}
     close(c->fd);

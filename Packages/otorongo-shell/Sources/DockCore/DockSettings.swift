@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the person chose in Dock preferences (PHASE6 S2: the pane saves them under Jaguar's
-// `com.apple.dock` names in the domain `org.otorongo.dock`) and what the Dock does with it.
+// What the person chose in Dock preferences (docs/desktop/shell.md §4.10: the pane saves them
+// under Jaguar's `com.apple.dock` names in the domain `org.otorongo.dock`) and what the Dock
+// does with it.
 //
 // The Dock reads them from its defaults at start. When the pane changes one it saves, then posts
 // `DockSettings.changedNotification` through `notifyd` with the whole choice as one line of text

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSOutlineView (PHASE4 S5.3): a table whose rows are the items of a tree,
+// NSOutlineView (docs/frameworks/appkit-controls.md §5): a table whose rows are the items of a tree,
 // those of an expanded item's children under it. The data source is asked
 // for children when an item is first shown expanded, and again after it has
 // been collapsed or reloaded. **So only an item that has been asked for can
@@ -8,7 +8,7 @@
 // expanded, or collapsed since; expand from the top, or all with
 // `expandChildren`.
 //
-// **What an item is** (PHASE4, the Cocoa review's rule): an item that is
+// **What an item is** (docs/frameworks/appkit-controls.md §5): an item that is
 // `Hashable` is its hash value's equal, so an equal one given again is the
 // same item, and stays expanded (every `NSObject` is, by `isEqual(_:)`, as
 // Apple's page asks); any other object is itself, by identity. A value that

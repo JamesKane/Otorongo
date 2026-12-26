@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSWorkspace and NSRunningApplication (PHASE4 S5.5), over a system the test
+// NSWorkspace and NSRunningApplication (docs/frameworks/appkit-exchange.md §4), over a system the test
 // speaks for: it sends the listings, says what each process is, and decides
 // when that answer comes.
 

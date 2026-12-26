@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- SPDX-License-Identifier: BSD-2-Clause
-     A window of the widgets the theme styles, for looking at the theme (docs/FOREIGN-THEME.md):
+     A window of the widgets the theme styles, for looking at the theme (docs/desktop/foreign-apps.md §5):
        GTK_THEME=Otorongo-Aqua gtk4-builder-tool screenshot out.png tools/foreign/qa/widgets-gtk4.ui -->
 <interface>
   <object class="GtkWindow" id="w">

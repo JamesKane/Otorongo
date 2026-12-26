@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE5 T5: Terminal's `vi` and `top` draw correctly. oto-terminalsmoke runs
+# Terminal's `vi` and `top` draw correctly (docs/desktop/applications.md §3.2). oto-terminalsmoke runs
 # them on a pty through the real session and emulator and checks the screen:
 # no window server is needed. On Linux and in the FreeBSD jail the programs
 # differ (nvi and FreeBSD's top), which is why this runs in both.

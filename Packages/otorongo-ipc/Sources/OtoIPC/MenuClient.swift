@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// MenuClient: asking an application what it can do (PHASE3 P3.7). Imported
+// MenuClient: asking an application what it can do (docs/desktop/services.md §4.1). Imported
 // from ADE's MenuWire (AbyssBSD desktop/de/menuwire/Client.swift, 381a0bc4),
 // relicensed BSD-2-Clause by the owner. Changes: services are found through
 // `bootstrapd` (or its fallback); the D-Bus `target` is gone.
 //
 // The first consumer is `otomenu`, which cannot draw a menu at all; the menu
-// bar (Phase 4) is the second. Both go through this. `otomenu` makes the plain
+// bar is the second. Both go through this. `otomenu` makes the plain
 // calls and waits. The bar must not, so each has a `begin` form that returns
 // at once with a `PendingReply`, whose descriptor the bar folds into its run
 // loop as an application folds in `MenuService.fd`.
@@ -305,7 +305,7 @@ extension MenuClient {
 
     /// The exchange on a thread of its own, which the socket's timeouts end;
     /// and a deadline, which answers if the thread has not. Neither uses the
-    /// main queue, which need not be running (docs/HANDOFF.md §6).
+    /// main queue, which need not be running (docs/dev/engineering.md §10.2).
     private static func start<Value: Sendable>(
         _ request: Msg, timeout: Double,
         connect: @escaping @Sendable () throws(MenuWireError) -> OwnedFD,
@@ -330,7 +330,7 @@ extension MenuClient {
             }
         }
         // A thread that sleeps, not `asyncAfter`: a pending libdispatch
-        // timer keeps a processor busy on FreeBSD (PHASE4 §11).
+        // timer keeps a processor busy on FreeBSD (docs/dev/engineering.md §10.2).
         pending.deadlineLive.store(true, ordering: .releasing)
         let bounded = detachThread {
             defer { pending.deadlineLive.store(false, ordering: .releasing) }

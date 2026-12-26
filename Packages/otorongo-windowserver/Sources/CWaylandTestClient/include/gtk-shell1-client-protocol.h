@@ -21,10 +21,10 @@ extern "C" {
  * desktop shows their menus, and to say where a window's menus are
  * exported on D-Bus. This file is Otorongo's own, written from the facts
  * of that interface (names, order, versions, argument types and enum
- * values) as ADR-0002's amendment of 2026-11-30 allows; nothing else of
+ * values) as docs/dev/engineering.md §2.2 allows; nothing else of
  * GTK's description is in it, and that description isn't vendored. The
  * WindowServer implements only what working with GTK needs: the rest is
- * accepted and ignored (PHASE4 S6.2).
+ * accepted and ignored (docs/desktop/foreign-apps.md §2.3).
  *
  * The names, order and argument types must stay exactly GTK's: they are
  * the wire.

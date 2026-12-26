@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE7 S7: hot corners, in a real (headless) session. Screen Effects' Hot Corners tab stores what each corner
+# Hot corners (docs/desktop/windowserver.md §6.2), in a real (headless) session. Screen Effects' Hot Corners tab stores what each corner
 # does; the WindowServer watches the pointer and, when it has rested in a corner for 0.3 s, acts: the screen
 # effect (the screen lock, since the effects are not built, asked for only with a password) through loginwindow,
 # or Exposé. Driven with the virtual pointer, the settings written as the pane writes them:

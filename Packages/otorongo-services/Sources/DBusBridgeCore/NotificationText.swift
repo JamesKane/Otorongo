@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What an application's notification says, made safe to show (PHASE4 S7.N):
+// What an application's notification says, made safe to show (docs/desktop/foreign-apps.md §3.5):
 // pure functions on bytes. D-Bus has checked that a string is UTF-8; this
 // makes it a bounded line or paragraph with no markup and no control codes,
 // and an image of any pixel format a bounded picture of one format.

@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Who may use the privileged socket (P2.8): mode 0600 stops other users,
-// and the peer check stops this user's applications. Only the
-// WindowServer's parent (loginwindow, which connects for each shell process)
-// keeps a connection; anyone else connecting by path is closed at once.
-// Here the test is the WindowServer's parent, and one of the test clients,
-// started by the test, plays an application.
+// Who may use the privileged socket (docs/desktop/windowserver.md §4.2): mode
+// 0600 stops other users, and the peer check stops this user's applications.
+// Only the WindowServer's parent (loginwindow, which connects for each shell
+// process) keeps a connection; anyone else connecting by path is closed at
+// once. Here the test is the WindowServer's parent, and one of the test
+// clients, started by the test, plays an application.
 
 import Foundation
 import Testing

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The `x11` message (PHASE6 P6.0d): an X11 window, as the WindowServer names it to `dbus-bridge`.
+// The `x11` message (docs/desktop/foreign-apps.md §4): an X11 window, as the WindowServer names it to `dbus-bridge`.
 
 import Testing
 @testable @_spi(Otorongo) import OtoIPC

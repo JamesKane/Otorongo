@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `pbs`'s one thread (PHASE4 S4.2): the selection, the applications' sockets
+// `pbs`'s one thread (docs/desktop/services.md §4.2): the selection, the applications' sockets
 // and the transfers, all in one `poll(2)`, with every descriptor
 // non-blocking and the next transfer's deadline as the timeout. Nothing here
 // waits for any peer: one that takes no messages is dropped.

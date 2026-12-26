@@ -4,11 +4,11 @@
 // Adapted from ADE's BridgeRouter (AbyssBSD desktop/de/dbusbridge,
 // e329b0c2^), cut down to one kind of peer: here every connection is an
 // application, the bridge is the only other party, and there is no routing
-// at all (ADR-0005).
+// at all (docs/overview/architecture.md §8.5).
 //
 // What an application sees: it is greeted, it owns every name it asks for
 // (two copies of an application each think they are the only one, the price
-// FOREIGN-APPS §3 states), it can see its own names, the driver's and the
+// docs/desktop/foreign-apps.md §3.8 states), it can see its own names, the driver's and the
 // bridge's, and nothing else. Nothing is started by name. Pure: no sockets,
 // so the tests read every answer.
 

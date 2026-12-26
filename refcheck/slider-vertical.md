@@ -1,6 +1,6 @@
 # refcheck: slider-vertical
 
-- Verdict: **no gallery reference** (REFERENCE-SCREENS §5), unverified
+- Verdict: **no gallery reference** (docs/dev/reference-screens.md §5), unverified
 - Date: 2026-11-28
 - Part: `slider` (verified horizontal: `slider@power-1.md`, keyboard-1)
 - Code: `NSSliderCell.draw` in `Packages/otorongo-appkit/Sources/AppKit/NSSlider.swift`

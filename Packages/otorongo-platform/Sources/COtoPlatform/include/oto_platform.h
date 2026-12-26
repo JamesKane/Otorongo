@@ -17,7 +17,7 @@
  *     another library opened without close-on-exec never leaks into it.
  *
  * Imported from ADE's cplatform/cproc (AbyssBSD e329b0c2^), relicensed
- * BSD-2-Clause by the owner. The changes are recorded in docs/PHASE1.md P1.2.
+ * BSD-2-Clause by the owner. The changes are listed in docs/dev/engineering.md §2.3.
  */
 #ifndef OTO_PLATFORM_H
 #define OTO_PLATFORM_H
@@ -101,7 +101,7 @@ long oto_sendmsg_fds(int sock, const void *buf, size_t len, const int *fds, int 
  *
  * Do not rely on MSG_TRUNC for SOCK_SEQPACKET records: FreeBSD 15.1 does not
  * truncate an oversized record. It returns `len` bytes with no flag and
- * delivers the rest on the next call (measured in P1.2). Receive with a
+ * delivers the rest on the next call (docs/dev/engineering.md §10.3). Receive with a
  * buffer one byte larger than the largest valid record instead; the Swift
  * wrapper does. */
 long oto_recvmsg_fds(int sock, void *buf, size_t len, int *fds, int max_fds,
@@ -258,7 +258,7 @@ int oto_copy_acl(const char *from, const char *to, int is_directory);
 
 /* ----------------------------------------------------------- processes */
 
-/* What Activity Monitor shows of one process (PHASE5 T7). */
+/* What Activity Monitor shows of one process (docs/desktop/applications.md §5). */
 typedef struct {
     int32_t pid, ppid, pgid;
     uint32_t uid, saved_uid;
@@ -287,7 +287,7 @@ int oto_parse_proc(const char *stat, size_t stat_len, const char *status, size_t
 
 /* ----------------------------------------------------------------- PAM */
 
-/* Check a user's password through PAM (PHASE6 S3). The library is opened at run
+/* Check a user's password through PAM (docs/desktop/session.md §4). The library is opened at run
  * time (`library`, or its usual names when NULL), so that nothing here needs
  * PAM's headers or links against it; its few entry points and structures are
  * the same in Linux-PAM and OpenPAM. Returns 0 when `service` accepts the

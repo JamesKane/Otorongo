@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Regressions from the Phase 0/1 review: the shaping cache's key, fallback
+// Shaping (docs/frameworks/text.md §3): the shaping cache's key, fallback
 // by whole characters, and tracking by spacing unit.
 
 import Testing

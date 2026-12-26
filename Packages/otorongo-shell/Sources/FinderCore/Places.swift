@@ -4,7 +4,7 @@
 // of the system's, or the computer, which holds the disks and is no folder
 // (filemanager-1).
 //
-// **Presentation only** (WINDOWSERVER-AND-SHELL §7.3): at the top of the
+// **Presentation only** (docs/desktop/shell.md §5.6): at the top of the
 // startup disk only Applications, Library, System and Users are shown unless
 // all files are; /home is shown as Users where there is no /Users. The paths
 // are never changed.
@@ -35,9 +35,11 @@ package struct Places: Sendable {
     /// uses, which is made on the main thread. Listings ask afresh.
     private let usersShownAs: FilePath?
 
-    /// Where the top-level Applications are (ADR-0008): the first existing folder of the session's
-    /// system entries in `OTO_APPLICATION_DIRS` (those outside `home`), then `/usr/local/Applications`
-    /// and `/Applications` (a link to it, optionally). With none there, `/usr/local/Applications`.
+    /// Where the top-level Applications are (docs/dev/packaging.md §5): the
+    /// first existing folder of the session's system entries in
+    /// `OTO_APPLICATION_DIRS` (those outside `home`), then
+    /// `/usr/local/Applications` and `/Applications` (a link to it,
+    /// optionally). With none there, `/usr/local/Applications`.
     package static func applicationsFolder(home: FilePath, root: FilePath = .root,
                                            environment: [String: String],
                                            exists: (FilePath) -> Bool = { FileItem.at($0) != nil }) -> FilePath {
@@ -97,8 +99,9 @@ package struct Places: Sendable {
         var out = items.filter { item in
             Self.atTheTop.contains { Array($0.utf8) == item.path.name } || item.path == users
         }
-        // Applications live in /usr/local/Applications (ADR-0008): shown at the top as Applications,
-        // as /home is as Users, when no Applications of the disk's own is there.
+        // Applications live in /usr/local/Applications
+        // (docs/dev/packaging.md §5): shown at the top as Applications, as
+        // /home is as Users, when no Applications of the disk's own is there.
         if applications.parent != root, !out.contains(where: { $0.path.name == Array("Applications".utf8) }),
            let item = FileItem.at(applications) {
             out.append(item)

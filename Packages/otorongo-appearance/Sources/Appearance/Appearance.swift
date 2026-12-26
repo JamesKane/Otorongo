@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Appearance: Otorongo's look, as data (APPEARANCE.md). AppKit's cells and
+// Appearance: Otorongo's look, as data (docs/frameworks/appearance.md). AppKit's cells and
 // the WindowServer's foreign-window frames ask it to draw *parts*: a push
 // button's bezel in a state, in a rectangle. Nothing else paints Aqua.
 //
 // The bundled theme is Aqua (Themes/Aqua: Theme.plist, parts/*.dl, icons/*.dl,
 // Fonts/). Its lists are parsed once, on first use. ADE generated Swift from
 // its lists at build time; parsing them once takes a few milliseconds, so
-// Otorongo does not need the generator (PHASE1 P1.11 records this).
+// Otorongo does not need the generator (docs/frameworks/appearance.md §7.3).
 
 import Foundation
 import Synchronization
@@ -173,7 +173,7 @@ public enum Appearance {
 
     private static let marks = Mutex<[String: CGImage]>([:])
 
-    /// Otorongo's own mark (the owner's panther head, 2026-12-17), in the system menu and the login window
+    /// Otorongo's own mark (the owner's panther head), in the system menu and the login window
     /// where Jaguar has Apple's. `points` picks the file made for that size: 32 px for 32 points or fewer.
     /// From the theme's `Marks` directory; nil if the theme has none (the caller draws nothing).
     public static func mark(points: CGFloat) -> CGImage? {

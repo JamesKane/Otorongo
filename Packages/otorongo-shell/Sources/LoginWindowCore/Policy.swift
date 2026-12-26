@@ -62,13 +62,14 @@ public struct ComponentSpec: Equatable, Sendable {
     public let serviceName: String?
 
     /// A service started when it is first looked up, and again when looked
-    /// up after it exits (PHASE4 S4.4). It has a `serviceName`, and isn't a
-    /// shell process.
+    /// up after it exits (docs/desktop/services.md §2.6). It has a
+    /// `serviceName`, and isn't a shell process.
     public let onDemand: Bool
 
-    /// A shell process started only when the control socket asks for it (`lock`, PHASE6 S3), and not started
-    /// again when it exits, whatever its status: the screen lock exits 0 once the right password is typed.
-    /// It is privileged and names no service.
+    /// A shell process started only when the control socket asks for it
+    /// (`lock`, docs/desktop/session.md §7.2), and not started again when it
+    /// exits, whatever its status: the screen lock exits 0 once the right
+    /// password is typed. It is privileged and names no service.
     public let onRequest: Bool
 
     /// Where a service's grant arrives: 3, or 4 for a shell process too,
@@ -94,7 +95,8 @@ public func monotonicSeconds() -> Double {
     return Double(ts.tv_sec) + Double(ts.tv_nsec) / 1_000_000_000
 }
 
-/// What the greeter said, read from the bytes it printed (PHASE6 S3): one line, `session NAME`, `restart` or
+/// What the greeter said, read from the bytes it printed
+/// (docs/desktop/session.md §3): one line, `session NAME`, `restart` or
 /// `shutdown`. Anything else, and an empty output (the greeter crashed), is not an answer.
 @_spi(Otorongo)
 public enum GreeterAnswer: Equatable, Sendable {

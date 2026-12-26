@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The volume menu extra: SystemUIServer starts it (PHASE4 S2.6). Without a
-// mixer to read (and on Linux) there is no item: it ends at once.
+// The volume menu extra: SystemUIServer starts it (docs/desktop/shell.md §3.7).
+// Without a mixer to read (and on Linux) there is no item: it ends at once.
 
 import MenuExtras
 @_spi(Otorongo) import OtoPlatform

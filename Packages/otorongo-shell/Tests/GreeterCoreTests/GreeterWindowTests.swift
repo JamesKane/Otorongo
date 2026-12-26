@@ -24,7 +24,7 @@ private struct Refuse: Authenticator {
     let jim = GreeterUser(name: "jim", fullName: "Jim Midnite", uid: 1001)
 
     /// The panel has no title bar, but it takes the keyboard and the pointer: a borderless window that could not
-    /// become key would drop every click as the one that activates it (found on the X870E, 2026-12-21).
+    /// become key would drop every click as the one that activates it.
     @Test func aClickOnTheNameChoosesThePerson() {
         _ = NSApplication.shared
         let c = GreeterController(model: GreeterModel(users: [jim], computerName: "x"), authenticator: Refuse())

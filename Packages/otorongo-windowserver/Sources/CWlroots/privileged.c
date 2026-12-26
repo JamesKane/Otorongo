@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * The privileged socket, the global filter and otorongo_shell_v1 (PHASE2
- * P2.8, WINDOWSERVER-AND-SHELL §4.2). From ADE's `menus.c` (e329b0c2^,
+ * The privileged socket, the global filter and otorongo_shell_v1
+ * (docs/desktop/windowserver.md §4.2). From ADE's `menus.c` (e329b0c2^,
  * relicensed BSD-2-Clause by the owner), without the menu protocols, the
  * jails or gtk_shell1.
  *

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// PHASE5 T3: the colour and font panels.
+// docs/frameworks/appkit-windows.md §11: the colour and font panels.
 
 import Foundation
 import Testing

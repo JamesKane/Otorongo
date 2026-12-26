@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Internet (PHASE6 S2), composed (`refcheck/sysprefs-internet-composed.md`).
+// Internet (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-internet-composed.md`).
 // Jaguar's pane has iTools, Email, iDisk and Web tabs. The iTools and iDisk
 // services belong to Apple and are not built; the Email address and the Web
 // home page are kept in the defaults for the applications that ask for them.

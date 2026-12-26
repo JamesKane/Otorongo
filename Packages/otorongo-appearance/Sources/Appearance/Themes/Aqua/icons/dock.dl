@@ -3,7 +3,7 @@
 # Derived from the Tango Icon Library 0.8.90 (public domain;
 # https://tango.freedesktop.org/), converted by svg2dl with the Aqua pass
 # (45-degree drop shadow, top-half specular gloss, caustic bottom glow).
-# Otorongo's own artwork, never Apple's (docs/REFERENCE-SCREENS.md §3).
+# Otorongo's own artwork, never Apple's (docs/dev/reference-screens.md §3).
 
 # dock.icon.finder: Tango 0.8.90 scalable/apps/system-file-manager.svg
 list dock.icon.finder

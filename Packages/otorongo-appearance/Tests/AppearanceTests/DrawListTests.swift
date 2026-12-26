@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The draw-list grammar's edges: each test is a bug the review found.
+// The draw-list grammar's edges: a regression test for each.
 
 import Testing
 import Foundation

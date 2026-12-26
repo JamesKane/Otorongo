@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Damage-limited drawing (P2.13): a frame redrawn only inside the scene's
-// damage, over the previous frame, is pixel for pixel the frame drawn whole.
+// Damage-limited drawing (docs/desktop/windowserver.md §3.3): a frame redrawn
+// only inside the scene's damage, over the previous frame, is pixel for pixel
+// the frame drawn whole.
 
 import Testing
 import CWlroots

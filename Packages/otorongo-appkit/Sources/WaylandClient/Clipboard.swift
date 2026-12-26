@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The clipboard, client side: the selection, by MIME type (P3.1, S4.1). From
+// The clipboard, client side: the selection, by MIME type (docs/frameworks/appkit.md §4). From
 // ADE's `surface/Clipboard.swift` (381a0bc4), relicensed BSD-2-Clause by the
 // owner; drag and drop is Drag.swift, and the pasteboard service is `pbs`.
 // What the types mean is the caller's affair.

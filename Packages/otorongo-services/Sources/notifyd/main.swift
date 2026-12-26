@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `notifyd`, the distributed notification server (PHASE4 S4.3, D9).
+// `notifyd`, the distributed notification server (docs/desktop/services.md §4.3).
 // `loginwindow` starts it as an ordinary service
 // (`--service com.otorongo.notifyd=PATH`).
 

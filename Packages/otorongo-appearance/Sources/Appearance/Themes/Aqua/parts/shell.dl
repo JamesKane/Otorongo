@@ -3,7 +3,7 @@
 # Coordinates are the widget's own (0 0 its top-left, y down). See
 # DrawList.swift for the format. Started from ADE's lists (e329b0c2^),
 # relicensed BSD-2-Clause by the owner; every list is re-verified against the
-# Mac OS X 10.2 references (docs/REFERENCE-SCREENS.md).
+# Mac OS X 10.2 references (docs/dev/reference-screens.md).
 
 # wallpaper (PHASE11 P11.5). Like aqua.dl, each list is the Swift it replaced,
 # op for op, held to the golden gate; the text on these surfaces is still drawn
@@ -12,13 +12,13 @@
 #
 # The pinstripe's first hairline is stroked TOGETHER with the bar's outline:
 # the gradient was filled with fill_preserve, so the bar's rectangle was still
-# the path when the pinstripe began (HANDOFF §2.67). So the bar is outlined, 1 px,
+# the path when the pinstripe began (ADE HANDOFF §2.67). So the bar is outlined, 1 px,
 # in the pinstripe's colour, and that is what `and` below reproduces.
 # The menu bar, 22 px: 20 rows of the band pinstripe (#ffffff #fafafa
 # #e9e9e9 #fafafa, white on rows 2, 6, 10, 14, 18; row 1 white too), a
 # #d4d4d4 row and a #757575 row under it (empty, full: x=500, x=900). The
 # screen's top corners are rounded off in black, 6 px: the fit to the pixels of
-# `empty` and `full`, which agree (x0–5, x1018–1023; PHASE4 S2.9).
+# `empty` and `full`, which agree (x0–5, x1018–1023; docs/dev/reference-screens.md §4.2).
 list menubar
   rect 0 0 w 20
   fill chrome.band.base

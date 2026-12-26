@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSRulerView and NSRulerMarker (PHASE5 T4, "ruler-lite"): the horizontal
+// NSRulerView and NSRulerMarker (docs/frameworks/appkit-text.md §8): the horizontal
 // ruler above a text view, as Jaguar's TextEdit has it (reference
-// `texteditor`, measured 2026-12-17):
+// `texteditor`, measured):
 //
 // - a band of the window pinstripe, 26 rows for the ruler proper and the
 //   accessory view's rows above them, a grey line under all of it;

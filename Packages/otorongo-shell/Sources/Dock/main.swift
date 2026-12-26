@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Dock (PHASE4 S3.6). loginwindow starts it as a shell process and a
+// The Dock (docs/desktop/shell.md §4). loginwindow starts it as a shell process and a
 // service (`--shell-service com.otorongo.Dock=PATH`).
 //
 // What is kept in it is `persistent-apps`, a list of bundle identifiers, in

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What `notifyd` decides (PHASE4 S4.3, D9): who hears of a notification, and
+// What `notifyd` decides (docs/desktop/services.md §4.3): who hears of a notification, and
 // whether its poster may post it yet. No sockets, and time is given.
 
 @_spi(Otorongo) import OtoIPC

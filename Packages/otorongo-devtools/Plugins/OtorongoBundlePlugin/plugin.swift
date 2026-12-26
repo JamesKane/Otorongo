@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // `swift package otorongo-bundle --product Foo --identifier org.example.Foo ...`
-// builds the product in release and makes Foo.app from it with the `otorongo-bundle` tool (PHASE7 S2).
+// builds the product in release and makes Foo.app from it with the `otorongo-bundle` tool
+// (docs/desktop/applications.md §9.1).
 // Every flag the tool takes is passed through (`--document-type`, `--icon-file`, `--version`, `--output`...);
 // `--build-dir` and `--executable` are the plugin's own business.
 

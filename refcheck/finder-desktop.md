@@ -6,7 +6,7 @@
   picture and the disk's icon are Otorongo's own and the label is in the
   substitute font, which leaves the tool nothing to judge.
 - Date: 2026-12-01
-- Reference: `empty` (REFERENCE-SCREENS §4.2)
+- Reference: `empty` (docs/dev/reference-screens.md §4.2)
 - Render: `oto-finderscene --desktop out.png`; crops of both at 880,22
   144×100, side by side
 
@@ -27,7 +27,7 @@
 - the menu bar and the Dock are not in this render: they have their own
   records
 
-## Composed, with no reference (REFERENCE-SCREENS §5)
+## Composed, with no reference (docs/dev/reference-screens.md §5)
 
 A second icon and all after it (80 points from one down to the next, then a
 column to the left, 100 over), what a selected icon looks like (a grey ground

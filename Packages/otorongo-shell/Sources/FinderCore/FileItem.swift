@@ -78,7 +78,7 @@ package struct FileItem: Equatable, Sendable {
     /// Names that start with a dot aren't shown unless all files are.
     package var isDotFile: Bool { path.name.first == UInt8(ascii: ".") }
     /// A desktop entry, which the Finder shows only among all files: what it
-    /// stands for is an application (FOREIGN-APPS).
+    /// stands for is an application (docs/desktop/foreign-apps.md §6).
     package var isDesktopEntry: Bool { path.name.reversed().starts(with: ".desktop".utf8.reversed()) }
 
     /// The status of what is at `path`; nil when nothing is.

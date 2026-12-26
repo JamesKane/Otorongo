@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// General (PHASE6 S2), laid out from the reference `appearance-1`: the look of
+// General (docs/desktop/applications.md §7.4), laid out from the reference `appearance-1`: the look of
 // buttons, menus and windows (Blue or Graphite, which running programs follow at once), the
 // highlight colour, where scroll arrows go and what a click in the bar does,
 // how many recent items the Apple menu keeps, and font smoothing.

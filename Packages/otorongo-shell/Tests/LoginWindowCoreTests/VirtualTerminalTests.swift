@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Switching to a VT with no getty on it: the device is opened first, the
-// switch is asked through it, and the VT is waited for (ADE HANDOFF §2.116).
+// switch is asked through it, and the VT is waited for
+// (docs/desktop/session.md §5.2).
 
 import Testing
 #if canImport(Glibc)

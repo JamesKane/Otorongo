@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: BSD-2-Clause
-// Clean-room minimal NSObject root class declaration (spike).
+// Clean-room minimal NSObject root class declaration (experiment).
 #ifndef OTO_SPIKE_NSOBJECT_H
 #define OTO_SPIKE_NSOBJECT_H
 #include <objc/objc.h>

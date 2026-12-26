@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The `otorongo-workspace-v1` client (PHASE4 S5.5): the running
+// The `otorongo-workspace-v1` client (docs/frameworks/appkit-exchange.md §4.1): the running
 // applications, for NSWorkspace. Bound only when asked for, so that an
 // application that never looks is sent nothing.
 

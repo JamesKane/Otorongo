@@ -13,7 +13,7 @@
 // - **Client-side frames.** The window asks `xdg_decoration` for
 //   client-side mode (AppKit draws the Aqua frame) and sets its window
 //   geometry to the whole surface, so the WindowServer draws only the
-//   shadow (FRAMEWORKS §2.7).
+//   shadow (docs/frameworks/appkit-windows.md §1.1).
 // - **Scale:** fractional (`wp_fractional_scale_v1` + `wp_viewporter`)
 //   when offered, else `preferred_buffer_scale` (wl_surface v6), else the
 //   outputs' maximum.

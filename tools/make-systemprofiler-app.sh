@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# Put a built SystemProfiler into its .app, which lsd indexes (ADR-0006: the
+# Put a built SystemProfiler into its .app, which lsd indexes (docs/desktop/services.md §5.1: the
 # executable is in Contents/<platform>). A thin wrapper over `otorongo-bundle` (tools/lib-bundle.sh). It goes in
 # Applications/Utilities, where Jaguar keeps Apple System Profiler:
 #

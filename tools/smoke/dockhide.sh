@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE7 S7, the Dock's auto-hide, in a real headless session.
+# The Dock's auto-hide (docs/desktop/shell.md §4.9), in a real headless session.
 #
 # The Dock starts with what the pane saved (autohide on, tile size 48, at the bottom): its trace says it holds
 # no exclusive zone (`placement bottom zone 0`) and is `hidden`. A virtual pointer is moved to the bottom edge

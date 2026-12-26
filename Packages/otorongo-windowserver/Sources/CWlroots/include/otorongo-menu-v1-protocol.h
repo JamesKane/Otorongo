@@ -28,7 +28,8 @@ struct wl_resource;
  * nobody else. The menu bar then asks the application itself, over
  * MenuWire, what its menus are.
  *
- * It is an optional enhancement (ADR-0004): every client works without it.
+ * It is an optional enhancement (docs/desktop/windowserver.md §4.3): every
+ * client works without it.
  * From ADE's abyss_menu_manager_v1 (MIT), with the menu bar's half moved to
  * otorongo_shell_v1.
  *

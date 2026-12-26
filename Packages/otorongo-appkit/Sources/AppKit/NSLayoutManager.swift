@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSLayoutManager (PHASE5 T1): lays a text storage out in a text container
+// NSLayoutManager (docs/frameworks/appkit-text.md §3): lays a text storage out in a text container
 // and answers where things are.
 //
 // **A glyph index is a UTF-16 character index** here (one glyph per
@@ -8,7 +8,7 @@
 // when ligatures, composed sequences or surrogate pairs make fewer or more
 // glyphs than characters; code that treats the two as different spaces works
 // unchanged, and code that assumes they differ can't be told apart from code
-// that doesn't. Recorded in the T1 notes.
+// that doesn't.
 //
 // Layout is eager and incremental: when the storage is edited, the
 // paragraphs the edit touches (and their neighbours) are laid out again and

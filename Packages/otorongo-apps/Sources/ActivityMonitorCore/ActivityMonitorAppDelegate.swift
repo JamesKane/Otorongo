@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Activity Monitor's one application object: it builds the menu, opens the
-// Process Listing window and quits when it closes (PHASE5 T7).
+// Process Listing window and quits when it closes (docs/desktop/applications.md §5).
 
 import AppKit
 import Foundation

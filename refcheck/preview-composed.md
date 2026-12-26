@@ -2,9 +2,9 @@
 
 # refcheck: Preview's window and menu
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-17
-- Code: `Packages/otorongo-apps/Sources/PreviewCore/` (PHASE5 T7, P5.0c)
+- Code: `Packages/otorongo-apps/Sources/PreviewCore/` (docs/desktop/applications.md §4, docs/frameworks/coregraphics.md §5)
 
 ## Sources looked for
 

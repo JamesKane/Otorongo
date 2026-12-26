@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The compositor: the globals clients bind, the windows they make, and the
-// Jaguar rules for where windows go (PHASE2 P2.5, WINDOWSERVER-AND-SHELL
-// §5). From ADE (e329b0c2^/381a0bc4, undertow Compositor.swift and
+// Jaguar rules for where windows go (docs/desktop/windowserver.md §5).
+// From ADE (e329b0c2^/381a0bc4, undertow Compositor.swift and
 // Decorations.swift), relicensed BSD-2-Clause by the owner. Changed from
 // ADE: no islands, shoals, jails, Ebb or snapping; windows are fed to the
 // stage as nodes, never listed per frame; frames are drawn through
@@ -46,7 +46,7 @@ private final class XdgDecoration {
 }
 
 /// KDE's server-decoration object: GTK 3 and 4 (and so Firefox) ask for a
-/// server-drawn frame only through this (PHASE2 §3, P2.0c).
+/// server-drawn frame only through this (docs/desktop/windowserver.md §5.4).
 @safe // holds compositor-owned pointers only while its destroy listener keeps it registered, and frees its own listeners in deinit; pointer members stay unsafe-typed, so each dereference is marked `unsafe`
 private final class KdeDecoration {
     let decoration: UnsafeMutablePointer<wlr_server_decoration>
@@ -69,7 +69,7 @@ package final class Compositor {
     package private(set) var popups: [PopupSurface] = []
     /// The ordinary socket, and the privileged one: a socket of its own
     /// (mode 0600) whose clients alone are offered the shell's globals
-    /// (P2.8, Shell.swift, privileged.c).
+    /// (docs/desktop/windowserver.md §4.2, Shell.swift, privileged.c).
     package private(set) var socketPath = ""
     package internal(set) var privilegedSocketPath: String?
     /// The seat, once there is one. Its keys are wired to the shell, and the
@@ -84,7 +84,7 @@ package final class Compositor {
         }
     }
 
-    // MARK: The protocols of P2.7 and P2.8
+    // MARK: The standard and the shell-only protocols
 
     package internal(set) var layers: [LayerSurface] = []
     /// Each display's usable area once layer surfaces took their exclusive
@@ -221,8 +221,9 @@ package final class Compositor {
     private var cascade: Int32 = 0
 
     /// Jaguar's menu bar: 22 points across the top of the main display.
-    /// Windows are placed below it even before the menu bar exists (Phase 4),
-    /// and layer-shell's exclusive zones refine the usable area in P2.7.
+    /// Windows are placed below it even when no menu bar runs, and
+    /// layer-shell's exclusive zones refine the usable area
+    /// (docs/desktop/windowserver.md §5.1).
     package static let menuBarHeight: Int32 = 22
     package static let minimumWindowWidth: Int32 = 120
     package static let minimumWindowHeight: Int32 = 40
@@ -236,7 +237,7 @@ package final class Compositor {
     package var usableArea: Rect { usableArea(of: layout.main) }
 
     /// What layer surfaces left of the display; until a layer surface
-    /// reserves space on the main display (the menu bar, Phase 4), its top
+    /// reserves space on the main display (the menu bar), its top
     /// 22 points are kept free for the menu bar anyway.
     package func usableArea(of d: DisplayBox?) -> Rect {
         guard let d else { return Rect(x: 0, y: 0, width: 0, height: 0) }
@@ -266,7 +267,7 @@ package final class Compositor {
 
         // wl_compositor 6 *without* a renderer: a commit only records its
         // buffer, and a frame makes the texture when it draws the surface
-        // (SurfaceRecord; P2.13's GLES C2 finding). And wl_shm, which
+        // (SurfaceRecord; docs/desktop/windowserver.md §3.3). And wl_shm, which
         // wlr_compositor_create does not make and without which no client
         // can attach a buffer.
         guard let comp = unsafe wlr_compositor_create(display, 6, nil) else { throw .noGlobal("wl_compositor") }
@@ -291,9 +292,10 @@ package final class Compositor {
         guard let shell = unsafe wlr_xdg_shell_create(display, 6) else { throw .noGlobal("xdg_wm_base") }
         unsafe xdgShell = unsafe shell
 
-        // Server-side decorations, two ways (P2.0c): xdg-decoration, which
-        // foot, Qt and our own test client use, and KDE's, which is the only
-        // way GTK asks. Both are answered "server-side" when asked.
+        // Server-side decorations, two ways
+        // (docs/desktop/windowserver.md §5.4): xdg-decoration, which foot, Qt
+        // and our own test client use, and KDE's, which is the only way GTK
+        // asks. Both are answered "server-side" when asked.
         guard let xdgDeco = unsafe wlr_xdg_decoration_manager_v1_create(display) else {
             throw .noGlobal("zxdg_decoration_manager_v1")
         }
@@ -369,8 +371,9 @@ package final class Compositor {
         menuFades.reserveCapacity(8)
         stage.beforeLatch = { [unowned self] target in self.effectsTick(target) }
 
-        // The privileged side (P2.8): the filter and otorongo_shell_v1 first,
-        // then the globals only the shell may bind.
+        // The privileged side (docs/desktop/windowserver.md §4.2): the filter
+        // and otorongo_shell_v1 first, then the globals only the shell may
+        // bind.
         try makePrivileged(socket: privilegedSocket)
         makeMenus()
         makeGtkShell()
@@ -391,9 +394,9 @@ package final class Compositor {
             screencopyOffered = true
             unsafe privilegedOnly(sc.pointee.global)
         }
-        // The pasteboard service's way to the selection (`pbs`, PHASE4
-        // S4.2): it reads and sets it with no window and no input, so it is
-        // for the privileged socket alone.
+        // The pasteboard service's way to the selection (`pbs`,
+        // docs/desktop/services.md §4.2): it reads and sets it with no window
+        // and no input, so it is for the privileged socket alone.
         if let control = unsafe wlr_ext_data_control_manager_v1_create(display, 1) {
             unsafe privilegedOnly(control.pointee.global)
         }
@@ -876,9 +879,9 @@ package final class Compositor {
         t.setSize(max(0, box.width), max(0, box.height))
     }
 
-    /// Minimise is hide in Phase 2: the window leaves the screen, is told it
-    /// is suspended, and keeps a slow clock. The shell's window list brings
-    /// it back in Phase 4 (and `activate` does now).
+    /// Minimise: the window leaves the screen, is told it is suspended, and
+    /// keeps a slow clock. Activating the window or its application brings
+    /// it back (docs/desktop/windowserver.md §5.2).
     package func setMinimized(_ t: Toplevel, _ on: Bool) {
         guard t.minimized != on else { return }
         if t.isX11 { ServerLog.say("XWayland: window \(on ? "minimised" : "restored") (\(t.appID ?? "no class"))") }
@@ -1029,7 +1032,8 @@ package final class Compositor {
     func place(_ p: PopupSurface) {
         guard p.mapped, let n = p.node, let o = p.origin else { return }
         stage.move(n, x: o.x, y: o.y)
-        // Jaguar's menu shadow, laid out around the popup's window (P2.10).
+        // Jaguar's menu shadow, laid out around the popup's window
+        // (docs/desktop/windowserver.md §5.4).
         let pieces = art.shadow(.menu, scale: scale)
         let at = ArtTextures.shadowLayout(.menu, window: p.windowRect(origin: o))
         for (i, sn) in p.shadowNodes.enumerated() {

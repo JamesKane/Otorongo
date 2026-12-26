@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// gtk_shell1 (PHASE4 S6.2) with real clients: the capabilities follow the
-// menu bar, a GTK window's D-Bus menus reach dbus-bridge (here a recorder
-// standing in for the sender) and its address reaches the shell, and
-// whatever a client sends costs nobody else anything.
+// gtk_shell1 (docs/desktop/foreign-apps.md §2.3) with real clients: the
+// capabilities follow the menu bar, a GTK window's D-Bus menus reach
+// dbus-bridge (here a recorder standing in for the sender) and its address
+// reaches the shell, and whatever a client sends costs nobody else anything.
 
 import Testing
 import CWlroots

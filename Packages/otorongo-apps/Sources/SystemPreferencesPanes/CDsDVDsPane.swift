@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// CDs & DVDs (PHASE6 S2), composed (`refcheck/sysprefs-cdsdvds-composed.md`).
+// CDs & DVDs (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-cdsdvds-composed.md`).
 // Jaguar asks what to do when a disc is inserted: one pop-up per kind of disc.
 // The choices are kept in the defaults; nothing yet mounts discs and reads them.
 

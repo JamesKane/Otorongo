@@ -3,7 +3,7 @@
 # Coordinates are the widget's own (0 0 its top-left, y down). See
 # DrawList.swift for the format. Started from ADE's lists (e329b0c2^),
 # relicensed BSD-2-Clause by the owner; every list is re-verified against the
-# Mac OS X 10.2 references (docs/REFERENCE-SCREENS.md).
+# Mac OS X 10.2 references (docs/dev/reference-screens.md).
 
 # The Finder window's toolbar band (filemanager-2 y23-78): the toolbar
 # pinstripe (#fafafa #ffffff #fafafa #e9e9e9; white on rows 1 mod 4 from the
@@ -117,7 +117,7 @@ list finder.welledge
 end
 
 # A selected icon's soft blue wash; the rect is the icon.
-# No gallery reference shows a selected icon (REFERENCE-SCREENS §5); unverified.
+# No gallery reference shows a selected icon (docs/dev/reference-screens.md §5); unverified.
 list finder.selection
   rect -3 -3 w+6 h+6 6
   fill menuHighlight/0.22

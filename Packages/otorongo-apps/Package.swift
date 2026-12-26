@@ -2,10 +2,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 import PackageDescription
 
-// The applications: TextEdit now (PHASE5 T4); Terminal, Preview and Activity
-// Monitor follow. An application is a kit client, like any other: it depends
-// on the kits and never on the shell, the services or the WindowServer
-// (ADR-0007). Each has a `...Core` library, with its documents, windows and
+// The applications (docs/desktop/applications.md). An application is a kit
+// client, like any other: it depends on the kits and never on the shell, the
+// services or the WindowServer
+// (docs/overview/architecture.md §6.1). Each has a `...Core` library, with its documents, windows and
 // menus, so that its tests need no process of their own.
 let package = Package(
     name: "otorongo-apps",
@@ -41,7 +41,7 @@ let package = Package(
         .package(path: "../otorongo-coregraphics"),
     ],
     targets: [
-        // Terminal's emulator: bytes in, a grid of cells out; no window, no pty (PHASE5 T5).
+        // Terminal's emulator: bytes in, a grid of cells out; no window, no pty (docs/desktop/applications.md §3).
         .target(name: "TerminalEngine", swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
         .testTarget(name: "TerminalEngineTests", dependencies: ["TerminalEngine"]),
         .target(name: "TerminalCore", dependencies: [
@@ -57,7 +57,7 @@ let package = Package(
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error),
                            .unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),
-        // Terminal's window as a picture, for the reference check (PHASE5 T5).
+        // Terminal's window as a picture, for the reference check (docs/desktop/applications.md §3).
         .executableTarget(name: "oto-terminalscene", dependencies: [
             "TerminalCore", .product(name: "OtoAppKit", package: "otorongo-appkit"),
             .product(name: "CoreGraphics", package: "otorongo-coregraphics"),
@@ -75,7 +75,7 @@ let package = Package(
             .product(name: "OtoPlatform", package: "otorongo-platform"),
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ], swiftSettings: [.unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),
-        // Activity Monitor (PHASE5 T7): Jaguar's Process Listing.
+        // Activity Monitor (docs/desktop/applications.md §5): Jaguar's Process Listing.
         .target(name: "ActivityMonitorCore", dependencies: [
             .product(name: "OtoAppKit", package: "otorongo-appkit"),
             .product(name: "OtoPlatform", package: "otorongo-platform"),
@@ -104,7 +104,8 @@ let package = Package(
             "ActivityMonitorCore", .product(name: "OtoAppKit", package: "otorongo-appkit"),
             .product(name: "OtoPlatform", package: "otorongo-platform"),
         ], swiftSettings: [.unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),
-        // System Profiler (backlog D42): Jaguar's Apple System Profiler, opened by About This Computer's More Info….
+        // System Profiler (docs/desktop/applications.md §6): Jaguar's Apple System Profiler, opened by
+        // About This Computer's More Info….
         .target(name: "SystemProfilerCore", dependencies: [
             .product(name: "OtoAppKit", package: "otorongo-appkit"),
             .product(name: "OtoPlatform", package: "otorongo-platform"),
@@ -135,7 +136,7 @@ let package = Package(
         ], resources: [.copy("Fixtures")],
            swiftSettings: [.unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),
         // A requestor in a real session: chooses a service through the Services
-        // menu (PHASE5 T6). A development tool, not part of the product.
+        // menu (docs/frameworks/appkit-exchange.md §3). A development tool, not part of the product.
         .executableTarget(name: "oto-servicessmoke", dependencies: [
             .product(name: "OtoAppKit", package: "otorongo-appkit"),
             .product(name: "CoreGraphics", package: "otorongo-coregraphics"),
@@ -160,7 +161,7 @@ let package = Package(
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error),
                            .unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),
-        // TextEdit's window as a picture, for the reference check (PHASE5 T4).
+        // TextEdit's window as a picture, for the reference check (docs/desktop/applications.md §2).
         .executableTarget(name: "oto-texteditscene", dependencies: [
             "TextEditCore", .product(name: "OtoAppKit", package: "otorongo-appkit"),
             .product(name: "CoreGraphics", package: "otorongo-coregraphics"),
@@ -174,7 +175,7 @@ let package = Package(
             "TextEditCore", .product(name: "OtoAppKit", package: "otorongo-appkit"),
             .product(name: "OtoTextKit", package: "otorongo-text"),
         ], swiftSettings: [.unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),
-        // Preview (PHASE5 T7): pictures in PNG, JPEG, GIF and TIFF.
+        // Preview (docs/desktop/applications.md §4): pictures in PNG, JPEG, GIF and TIFF.
         .target(name: "PreviewCore", dependencies: [
             .product(name: "OtoAppKit", package: "otorongo-appkit"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
@@ -187,14 +188,14 @@ let package = Package(
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error),
                            .unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),
-        // System Preferences (PHASE6 S1): the pane base, the shell and the program.
+        // System Preferences (docs/desktop/applications.md §7): the pane base, the shell and the program.
         .target(name: "PrefPaneKit", dependencies: [
             .product(name: "OtoAppKit", package: "otorongo-appkit"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
         .target(name: "SystemPreferencesCore", dependencies: [
             "PrefPaneKit", .product(name: "OtoAppKit", package: "otorongo-appkit"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
-        // The panes themselves, one file each (PHASE6 S2).
+        // The panes themselves, one file each (docs/desktop/applications.md §7.4).
         .target(name: "SystemPreferencesPanes", dependencies: [
             "PrefPaneKit", .product(name: "OtoAppKit", package: "otorongo-appkit"),
             .product(name: "OtoPlatform", package: "otorongo-platform"),

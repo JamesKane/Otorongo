@@ -2,7 +2,7 @@
 #
 # Shared by x11/otorongo, devel/otorongo-devel and x11/otorongo-foreign: one source tree, one distfile, one swift-syntax.
 # (SwiftPM path dependencies compile their dependencies from source, so one port per package would rebuild the kits
-# below it; PHASE7 P7.0b as amended.) Each port builds and installs its own part.
+# below it; docs/dev/packaging.md §1.1.) Each port builds and installs its own part.
 
 _OTO_PORTDIR:=	${.PARSEDIR}
 
@@ -28,7 +28,7 @@ LICENSE_COMB=	multi
 # Vera licence) is vendored too; LICENSES.md has the full table.
 LICENSE_FILE_BSD2CLAUSE=	${WRKSRC}/LICENSE
 
-# swift6 is amd64 only on FreeBSD today; aarch64 waits for a swift6 package ([PHASE7 section 4]).
+# swift6 is amd64 only on FreeBSD today; aarch64 waits for a swift6 package (docs/dev/packaging.md §3.4).
 ONLY_FOR_ARCHS=	amd64
 ONLY_FOR_ARCHS_REASON=	lang/swift6 is only built for amd64
 

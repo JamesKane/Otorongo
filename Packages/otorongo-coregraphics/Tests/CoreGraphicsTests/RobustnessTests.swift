@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Regressions from the Phase 0/1 review: inputs cairo would turn into a
-// sticky error, state that leaked out of one operation, and blend modes
+// Robustness (docs/frameworks/coregraphics.md §2.5): inputs cairo would turn
+// into a sticky error, state that leaked out of one operation, and blend modes
 // that reached pixels their shape does not cover.
 
 import Testing

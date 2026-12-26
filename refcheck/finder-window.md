@@ -62,4 +62,4 @@ horizontal channel's far end (`scroller-v`, `scroller-h`).
   Network place yet; the scene shows both, as the reference does)
 - column view's segment is disabled (D13)
 - how a selected icon looks, and a selected row, are in no reference
-  (REFERENCE-SCREENS §5; [finder-composed.md](finder-composed.md))
+  (docs/dev/reference-screens.md §5; [finder-composed.md](finder-composed.md))

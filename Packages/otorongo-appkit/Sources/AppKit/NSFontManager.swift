@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSFontManager (PHASE5 T1): converts fonts by trait, size and family, keeps
+// NSFontManager (docs/frameworks/appkit-text.md §6): converts fonts by trait, size and family, keeps
 // the font the font panel and the Format menu act on, and sends
 // `changeFont:` up the responder chain. The theme ships two families (the
 // interface family under Jaguar's name "Lucida Grande", and the fixed-pitch

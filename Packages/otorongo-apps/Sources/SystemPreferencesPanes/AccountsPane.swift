@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Accounts (PHASE6 S2), composed (`refcheck/sysprefs-accounts-composed.md`):
+// Accounts (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-accounts-composed.md`):
 // the list of users at the left, the chosen one's details at the right. It
 // shows the current user only, and nothing in it changes an account: creating,
 // editing and removing accounts are not built, and the buttons for them are

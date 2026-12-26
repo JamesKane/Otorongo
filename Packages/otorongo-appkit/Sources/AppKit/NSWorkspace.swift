@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSWorkspace (Apple's declarations), the part the Finder needs (PHASE4
-// S5.5): what is running, being told as that changes, and opening
-// applications. The WindowServer says what runs (otorongo-workspace-v1) and
-// `lsd` what each is.
+// NSWorkspace (Apple's declarations), the part the Finder needs
+// (docs/frameworks/appkit-exchange.md §4): what is running, being told as that changes, and
+// opening applications. The WindowServer says what runs (otorongo-workspace-v1) and `lsd` what
+// each is.
 //
-// **Not as on a Mac** (PHASE4 §12, S5.5 and S5.6):
+// **Not as on a Mac** (docs/frameworks/appkit-exchange.md §4):
 // - `open(_:)` takes files alone, no other URLs, and tells a document's type
 //   by its name's extension.
 // - an application already running is told it was opened again and doesn't

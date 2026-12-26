@@ -7,7 +7,7 @@
 // e329b0c2^), relicensed BSD-2-Clause by the owner. Changes: the runtime
 // directory is $OTO_RUNTIME_DIR, else $XDG_RUNTIME_DIR/otorongo; a second
 // transport, SOCK_SEQPACKET, carries one message per record
-// (docs/design/SERVICES-IPC-BUNDLES.md §3) and is the default; sockets are
+// (docs/desktop/services.md §3.2) and is the default; sockets are
 // close-on-exec from birth; a live service's socket is never taken over.
 //
 // Two framings:
@@ -17,7 +17,8 @@
 //    `maxRecord`; bigger payloads travel as a sealed shm descriptor. A record
 //    that does not fit is a protocol error, and the connection is shut down:
 //    FreeBSD 15.1 does not flag the truncation (no MSG_TRUNC) and delivers the
-//    rest as the next record, so reading on would misparse it (found in P1.2).
+//    rest as the next record, so reading on would misparse it
+//    (docs/dev/engineering.md §10.3).
 //  - **.stream**: ADE's framing. A 4-byte big-endian length goes out in its own
 //    sendmsg carrying the descriptors, so the receiver's recvmsg of the length
 //    is the one that collects them, then the body follows with plain writes.
@@ -246,7 +247,8 @@ public enum IPC {
             do { c = try UnixSocket.accept(fd) } catch { throw .system(error) }
             try? UnixSocket.disableSIGPIPE(c.raw)
             // A connection accepted from a non-blocking listener inherits
-            // O_NONBLOCK on the BSDs, not on Linux (ADE HANDOFF §2.33).
+            // O_NONBLOCK on the BSDs, not on Linux (docs/dev/engineering.md
+            // §10.3; ADE HANDOFF §2.33).
             let flags = fcntl(c.raw, F_GETFL, 0)
             if flags >= 0 { _ = fcntl(c.raw, F_SETFL, flags & ~O_NONBLOCK) }
             if requestTimeout > 0 {

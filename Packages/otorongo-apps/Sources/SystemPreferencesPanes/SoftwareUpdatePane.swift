@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Software Update (PHASE6 S2), composed (`refcheck/sysprefs-softwareupdate-composed.md`).
+// Software Update (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-softwareupdate-composed.md`).
 // Jaguar's pane has Update Software and Installed Updates tabs. Here there is
 // no update service and the pane makes no network access: both tabs say that
 // updates are not available, and the controls for checking are dimmed.

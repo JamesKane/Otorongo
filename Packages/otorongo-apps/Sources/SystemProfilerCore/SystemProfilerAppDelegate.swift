@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // System Profiler's one application object: it builds the menus, opens the
-// window and quits when it closes (backlog D42). About This Computer's
+// window and quits when it closes (docs/desktop/applications.md §6). About This Computer's
 // More Info… starts it.
 
 import AppKit

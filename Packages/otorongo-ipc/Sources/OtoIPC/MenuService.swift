@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// MenuService: an application publishing its vocabulary (PHASE3 P3.7).
+// MenuService: an application publishing its vocabulary (docs/desktop/services.md §4.1).
 // Imported from ADE's MenuWire (AbyssBSD desktop/de/menuwire/Service.swift,
 // 381a0bc4), relicensed BSD-2-Clause by the owner. Changes: the name is
 // checked in through `bootstrapd` (or its fallback socket), and a subscriber

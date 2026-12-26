@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A test helper for Spawn.supervised's descriptor passing (PHASE4 S1.1).
+// A test helper for Spawn.supervised's descriptor passing (docs/dev/engineering.md §8).
 // The case that matters is a source sitting where another is about to be
 // placed, and only a process that owns its descriptor numbers can set that
 // up: in a test runner, other tests hold them. This one is single threaded

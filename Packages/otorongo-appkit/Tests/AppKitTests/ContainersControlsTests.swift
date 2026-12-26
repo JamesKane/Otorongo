@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// PHASE5 T2: progress indicator, stepper, colour well, tab view, split view
-// and browser.
+// docs/frameworks/appkit-controls.md §2, §6, §7, §8: progress indicator, stepper, colour well, tab
+// view, split view and browser.
 
 import Testing
 @testable @_spi(Otorongo) import AppKit

@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 S3: the screen lock in a real (headless) session. oto-lock takes the privileged connection, locks and
+# The screen lock (docs/desktop/session.md §7.1) in a real (headless) session. oto-lock takes the privileged connection, locks and
 # covers the output; a wrong password is refused and the session stays locked (the program keeps running); the
 # right one unlocks and the program exits 0. Its fake authenticator stands in for PAM.
 #

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Otorongo half of the two-SDK action probe (PHASE3 P3.0b): the code
+// The Otorongo half of the two-SDK action probe (docs/frameworks/overview.md §4.3): the code
 // of samples/action-probe/Sources/ActionProbe/main.swift, unchanged but for
 // `import OtorongoActions` (AppKit exports `@Responder` natively) and the
 // top-level `exit`, which a test can't make. The owner's Mac run of the

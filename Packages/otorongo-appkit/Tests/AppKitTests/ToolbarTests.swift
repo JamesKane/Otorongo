@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSToolbar and NSToolbarItem (PHASE4 S5.4).
+// NSToolbar and NSToolbarItem (docs/frameworks/appkit-windows.md §6).
 
 import Testing
 @_spi(Otorongo) @testable import AppKit
@@ -341,7 +341,7 @@ private func middle(of item: NSToolbarItem, in w: NSWindow) -> NSPoint {
         #expect(bar.items.first?.action == "printDocument:")
     }
 
-    /// A field being edited ends its editing as the toolbar goes (S1).
+    /// A field being edited ends its editing as the toolbar goes.
     @Test func hidingTheToolbarEndsTheEditingInIt() {
         let actor = Actor()
         actor.defaults = [.search]
@@ -361,7 +361,7 @@ private func middle(of item: NSToolbarItem, in w: NSWindow) -> NSPoint {
     }
 
     /// A view takes the item's target and action, and a size from `minSize`
-    /// where it has none (S3).
+    /// where it has none.
     @Test func aViewItemsViewIsGivenTheItemsActionAndSize() {
         let actor = Actor()
         actor.defaults = [.open]

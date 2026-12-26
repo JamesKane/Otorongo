@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Finder's windows, menus and desktop (PHASE4 S5.6).
+// The Finder's windows, menus and desktop (docs/desktop/shell.md §5).
 
 import Testing
 @_spi(Otorongo) import AppKit

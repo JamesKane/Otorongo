@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTextView (PHASE5 T1): a view that edits styled text. It owns (or is
+// NSTextView (docs/frameworks/appkit-text.md §4): a view that edits styled text. It owns (or is
 // given) the text network Cocoa has: an NSTextStorage, an NSLayoutManager and
 // an NSTextContainer. It does the selection, the keys, the mouse, the
 // clipboard, undo, find and drawing; the layout is the layout manager's.
 //
-// Deviations (docs/PHASE5.md §10): plain text goes on the clipboard (RTF
-// waits for TextEdit); one container; the find panel is Phase 5's panels
+// Deviations (docs/frameworks/appkit-text.md §4.9): plain text goes on the clipboard (RTF
+// waits for TextEdit); one container; there is no find panel
 // (the find actions work on the find pasteboard).
 
 @_spi(Otorongo) internal import Appearance
@@ -627,7 +627,7 @@ open class NSTextView: NSText, NSMenuItemValidation, NSServicesMenuRequestor {
         typingAttributes[.font] = fm.convert((typingAttributes[.font] as? NSFont) ?? base)
     }
 
-    // MARK: The ruler (PHASE5 T4)
+    // MARK: The ruler (docs/frameworks/appkit-text.md §8)
 
     /// Whether the ruler above the text is showing.
     open var isRulerVisible: Bool { enclosingScrollView?.rulersVisible ?? false }
@@ -666,7 +666,7 @@ open class NSTextView: NSText, NSMenuItemValidation, NSServicesMenuRequestor {
         ruler.rightIndentLocation = st.tailIndent > 0 ? st.tailIndent : width + st.tailIndent
     }
 
-    // MARK: Format menu actions (PHASE5 T4)
+    // MARK: Format menu actions (docs/frameworks/appkit-text.md §4.6)
 
     /// Changes the attributes of what is selected, run by run, as one undoable
     /// edit; with no selection, the typing attributes change instead.
@@ -1446,7 +1446,7 @@ open class NSTextView: NSText, NSMenuItemValidation, NSServicesMenuRequestor {
         stopBlinking()
         caretVisible = true
         // Not Timer(timeInterval:repeats:block:), which fires at once on this
-        // Foundation (PHASE3 P3.1): Timer(fire:interval:repeats:block:).
+        // Foundation (docs/frameworks/appkit.md §3.2): Timer(fire:interval:repeats:block:).
         let t = Timer(fire: Date(timeIntervalSinceNow: Self.blinkInterval), interval: Self.blinkInterval, repeats: true) { [weak self] _ in
             MainActor.assumeIsolated { self?.blink() }
         }

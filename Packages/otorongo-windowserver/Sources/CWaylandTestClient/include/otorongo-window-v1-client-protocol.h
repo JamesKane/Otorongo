@@ -23,9 +23,9 @@ extern "C" {
  * at a side of its parent. The WindowServer keeps them so, which a client
  * cannot do on Wayland, since it cannot place or stack its own windows.
  *
- * It is an optional enhancement (ADR-0004): without it the client places
- * the window by hints and the parent stays in front of nothing in
- * particular.
+ * It is an optional enhancement (docs/desktop/windowserver.md §4.3): without
+ * it the client places the window by hints and the parent stays in front
+ * of nothing in particular.
  *
  * @section page_ifaces_otorongo_window_v1 Interfaces
  * - @subpage page_iface_otorongo_window_v1 - the global that attaches windows to windows

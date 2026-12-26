@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the main menu's export promises a menu bar (PHASE4 S1.4): a verb stays
+// What the main menu's export promises a menu bar (docs/frameworks/appkit.md §7.4): a verb stays
 // on its item, validation asks each item once, and the marks travel. Asked of
 // the export directly, with no socket.
 

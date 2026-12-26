@@ -1,12 +1,13 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Applications, and what the shell may do with them (PHASE2 P2.8,
-// otorongo-shell-v1). Jaguar layers, hides and quits whole applications, so
-// the WindowServer groups windows into applications: the windows of one
-// Wayland connection, joined by those of another connection activated with
-// a token the first one asked for, when the token carries the window's app
-// id (a launcher's child, a browser's second process). Numbers are not
-// reused while the WindowServer runs; 0 is no application.
+// Applications, and what the shell may do with them
+// (docs/desktop/windowserver.md §4.4, otorongo-shell-v1). Jaguar layers, hides
+// and quits whole applications, so the WindowServer groups windows into
+// applications: the windows of one Wayland connection, joined by those of
+// another connection activated with a token the first one asked for, when the
+// token carries the window's app id (a launcher's child, a browser's second
+// process). Numbers are not reused while the WindowServer runs; 0 is no
+// application.
 //
 // The privileged socket and the shell protocol's wire side are C
 // (privileged.c); the policy is here.
@@ -132,7 +133,7 @@ extension Compositor {
     /// The application in front: the active window's, or one with no window
     /// on screen. Never the shell's own: its windows (the menu bar's About
     /// panel) have the keyboard in front of whichever application was in
-    /// front (PHASE4 S2.5, proposed).
+    /// front (docs/desktop/windowserver.md §5.2).
     package var frontApplication: UInt32 {
         guard let active = seat?.focused else { return windowlessFront }
         return isShellWindow(active) ? appBehindShell() : active.app
@@ -161,14 +162,14 @@ extension Compositor {
         return toplevels.last(where: { $0.app == app && $0.visible })?.appID ?? appMemory[app]?.appID ?? ""
     }
 
-    /// Whether xdg-activation may bring `t` forward (PHASE4 S3.0,
-    /// **Proposed**): an application can't put itself in front of another
-    /// just by asking. It may when its application is in front, or nothing
-    /// is; when the token was asked for by the application in front or by a
-    /// shell process (which may hand it to another); or when the token names
-    /// an input event the asker was sent, which wlroots has checked. Asked
-    /// before the token's joining of applications, which would make any
-    /// asker's application the target's.
+    /// Whether xdg-activation may bring `t` forward
+    /// (docs/desktop/windowserver.md §5.2): an application can't put itself in
+    /// front of another just by asking. It may when its application is in
+    /// front, or nothing is; when the token was asked for by the application in
+    /// front or by a shell process (which may hand it to another); or when the
+    /// token names an input event the asker was sent, which wlroots has
+    /// checked. Asked before the token's joining of applications, which would
+    /// make any asker's application the target's.
     ///
     /// Open: such an event need not be recent.
     func mayActivate(_ t: Toplevel, with token: UnsafeMutablePointer<wlr_xdg_activation_token_v1>?) -> Bool {
@@ -465,8 +466,7 @@ extension Compositor {
     /// The pushed listing (`watch`): `list`'s without the shell processes,
     /// whose windows (the menu bar's About panel) are no application's, then
     /// the applications with no window that have menus, which are still
-    /// running. (A Finder that is a shell process will have to be let in:
-    /// S5.)
+    /// running.
     private func pushList(_ shell: UnsafeMutablePointer<wl_resource>) {
         unsafe sendApplications(to: shell, shellsOwn: false)
         let shown = Set(applicationNumbers)
@@ -516,7 +516,7 @@ extension Compositor {
         unsafe tw_shell_send_focused_all(p, app, Self.sentAppID(frontAppID), address)
     }
 
-    // MARK: - Menu addresses (otorongo-menu-v1, PHASE3 P3.7)
+    // MARK: - Menu addresses (otorongo-menu-v1, docs/desktop/windowserver.md §4.4)
 
     /// Offer otorongo_menu_manager_v1 to every client. When an address
     /// changes, the shell hears it if it is the front application's.

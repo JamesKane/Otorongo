@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// How an application talks to `pbs` (PHASE4 S4.2), service
+// How an application talks to `pbs` (docs/desktop/services.md §4.2), service
 // `com.otorongo.pbs`. One connection carries what the application asks, and a
 // second, whose far end it sends with its first message, what `pbs` tells it:
 // so neither waits behind the other.

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSText: the base of NSTextView (PHASE5 T1). Cocoa's NSText holds the
+// NSText: the base of NSTextView (docs/frameworks/appkit-text.md §4). Cocoa's NSText holds the
 // settings every text object shares; the text itself, the fonts and the
 // editing live in NSTextView here.
 

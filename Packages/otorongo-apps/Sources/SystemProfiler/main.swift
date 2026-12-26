@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// System Profiler (backlog D42): Jaguar's Apple System Profiler, opened by
+// System Profiler (docs/desktop/applications.md §6): Jaguar's Apple System Profiler, opened by
 // About This Computer's More Info…. Everything it does is in
 // SystemProfilerCore, which its tests run.
 

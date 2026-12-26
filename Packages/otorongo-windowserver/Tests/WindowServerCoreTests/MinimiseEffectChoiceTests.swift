@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The Dock's preference for how a window goes to the Dock reaches the
-// WindowServer over `otorongo_shell_v1.set_minimize_effect` (PHASE6 S2, Dock
-// pane): the environment's setting holds until a shell says otherwise.
+// WindowServer over `otorongo_shell_v1.set_minimize_effect`
+// (docs/desktop/applications.md §7.4, Dock pane): the environment's setting
+// holds until a shell says otherwise.
 
 import Testing
 import CWaylandTestClient

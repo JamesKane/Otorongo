@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * The drawing classes' enumerations (PHASE4 S1.3), in C as CAppKit.h's are
- * (ADR-0003). Included by CAppKit.h, which defines OTO_ENUM.
+ * The drawing classes' enumerations (docs/frameworks/appkit-windows.md §8), in C as CAppKit.h's are
+ * (docs/frameworks/overview.md §6). Included by CAppKit.h, which defines OTO_ENUM.
  *
  * The Swift spellings of the cases are those of Apple's public
  * documentation. The C identifiers below were not looked up, and the

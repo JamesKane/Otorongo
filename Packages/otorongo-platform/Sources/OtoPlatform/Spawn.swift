@@ -3,7 +3,7 @@
 // Spawn: the one way Otorongo starts programs.
 //
 // **After `fork` a child may only make async-signal-safe calls** until it
-// execs (ADE HANDOFF §2.25). So nothing here forks in Swift:
+// execs (docs/dev/engineering.md §8; ADE HANDOFF §2.25). So nothing here forks in Swift:
 //  - `run` (for a program's output) uses `posix_spawn`, whose child is libc's;
 //  - `detached`, `supervised` and `onTerminal` build everything they need
 //    here (the absolute path, argv, envp) and hand it to COtoPlatform, whose
@@ -11,7 +11,7 @@
 //
 // Every child starts with every signal at its default and none blocked, and
 // with no descriptors but 0, 1 and 2: an ignored or blocked signal survives
-// exec (found in P1.2: a child that could not be terminated), and so does a
+// exec (such a child could not be terminated), and so does a
 // descriptor some library opened without close-on-exec.
 //
 // Imported from ADE's de/spawn (e329b0c2^, BACKLOG S.2 and S.3). Changes:

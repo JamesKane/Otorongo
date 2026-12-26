@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Adapted from ADE's de/terminal (e329b0c2^, SALVAGE): the same author's code.
+// Adapted from ADE's de/terminal (e329b0c2^, docs/dev/engineering.md §2.3): the same author's code.
 // Screen — what a terminal shows, and what a program's output does to it
-// (PHASE5 T5).
+// (docs/desktop/applications.md §3.2).
 //
 // The model `VTParser`'s actions drive: a grid of cells, a cursor and its pen,
 // a scroll region, the modes a program sets, and the alternate screen that
 // full-screen programs (`vi`, `less`, `top`) draw on and leave. Pure — no pty,
 // no display — so that "vi draws correctly" is an assertion on `lines`.
 //
-// **The subset is xterm's, as `TERM=xterm` uses it** (PHASE5 P5.0f), read off
+// **The subset is xterm's, as `TERM=xterm` uses it** (docs/desktop/applications.md §3.2), read off
 // its terminfo entry rather than guessed: `smcup` is `CSI ?1049h CSI 22;0;0t`,
 // `rep` is `CSI Ps b`, `csr` sets a scroll region, `sgr0` is `ESC ( B CSI m`,
 // colours are SGR 30–37/40–47 plus 256 and direct colour for programs that

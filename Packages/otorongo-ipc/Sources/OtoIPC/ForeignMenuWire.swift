@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // How the WindowServer tells `dbus-bridge` where a foreign (GTK) window's
-// menus are (PHASE4 S6.2), service `com.otorongo.dbus-bridge`. One-way
+// menus are (docs/desktop/foreign-apps.md §2.2), service `com.otorongo.dbus-bridge`. One-way
 // messages, none answered:
 //
 //   set    {window, pid, app-id, unique-name, app-menu, menubar, window-path,
@@ -13,7 +13,7 @@
 //   clear  {window}    that window is gone, or no longer exports menus
 //   x11    {window, x11-window, pid, app-id}
 //                      this window is the X11 window `x11-window`, of a client
-//                      that says it is process `pid` (XWayland, P6.0d). A Qt
+//                      that says it is process `pid` (XWayland, docs/desktop/foreign-apps.md §4). A Qt
 //                      application with no KDE integration registers its
 //                      menu with `com.canonical.AppMenu.Registrar` by that X
 //                      window id; the bridge pairs the two, **only when the
@@ -22,7 +22,7 @@
 //
 // A `set` may carry `kind`: "gtk" (org.gtk.Menus, the default, and what a
 // `set` with no `kind` is) or "dbusmenu" (a Qt window's
-// com.canonical.dbusmenu, PHASE4 S7.Q), where `menubar` is the object path of
+// com.canonical.dbusmenu, docs/desktop/foreign-apps.md §2.4), where `menubar` is the object path of
 // the menu, `unique-name` the connection it is on, and the other paths are
 // empty.
 //

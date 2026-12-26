@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSDrawer (PHASE5 T3): a panel that slides out from the side of its parent
+// NSDrawer (docs/frameworks/appkit-windows.md §5): a panel that slides out from the side of its parent
 // window. It is the sheet's mechanism at a side: under Wayland the
 // WindowServer keeps it attached (`otorongo-window-v1`, edge left or right);
 // without that AppKit places it by hints. There is no slide animation, and

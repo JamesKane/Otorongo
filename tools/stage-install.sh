@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# Stage an install of Otorongo into DESTDIR, as the ports do (ADR-0008), from builds already made:
+# Stage an install of Otorongo into DESTDIR, as the ports do (docs/dev/packaging.md §5), from builds already made:
 #
 #   tools/stage-install.sh [-c debug|release] [-p PREFIX] DESTDIR
 #
@@ -35,7 +35,7 @@ put() { # put DIR PACKAGE PRODUCT...
 # otorongo-bundle makes the applications below; a debug build of it is brought up to date here.
 . "$HERE/tools/lib-bundle.sh"
 [ "$CONFIG" != debug ] || oto_bundle_tool >/dev/null
-# The kits are dynamic products (ADR-0007): every package's build holds its own copy of the libraries, built from the same
+# The kits are dynamic products (docs/dev/engineering.md §3.2): every package's build holds its own copy of the libraries, built from the same
 # sources with the same flags (the same exported symbols; only paths inside them differ), and the programs of all packages
 # run against this one set, found through the loader's hints (the port registers the directory with ldconfig). The shell's
 # build has all of them.

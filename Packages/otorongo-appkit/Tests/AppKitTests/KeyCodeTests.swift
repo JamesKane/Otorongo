@@ -9,8 +9,8 @@ import Testing
 @Suite struct KeyCodeTests {
     /// The window system leaves control characters out of a key's text, so
     /// Control-D arrives with none; Cocoa's `characters` for it is ^D
-    /// itself (a terminal needs it: found by T5's real-session run, where the
-    /// chord never reached the application at all).
+    /// itself (a terminal needs it: without this the
+    /// chord never reaches the application at all).
     @Test func controlFoldsALetterToItsControlCharacter() {
         #expect(KeyCodes.control("d", held: true) == "\u{04}")
         #expect(KeyCodes.control("C", held: true) == "\u{03}")

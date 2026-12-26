@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// oto-servicessmoke: a requestor in a real session (PHASE5 T6). It opens a
+// oto-servicessmoke: a requestor in a real session (docs/frameworks/appkit-exchange.md §3). It opens a
 // window with a text view, selects its text, fills its Services menu from the
 // session's `lsd`, and chooses "TextEdit/New Window Containing Selection" as
 // a menu bar would: the item's action, sent. Exit 0 when the service said it

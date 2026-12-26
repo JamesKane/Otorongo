@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// AppKit (PHASE3.md): Jaguar's Cocoa, in the modern SDK's Swift spellings.
-// The API shape comes from Apple's public documentation only (PHASE3 §3,
+// AppKit (docs/frameworks/appkit.md): Jaguar's Cocoa, in the modern SDK's Swift spellings.
+// The API shape comes from Apple's public documentation only (docs/dev/engineering.md §2.2,
 // clean room). Classes later than 10.2 are marked where they appear.
 //
-// Every public class carries, for the Objective-C face of Phase 8:
+// Every public class carries, for the Objective-C face (docs/frameworks/overview.md §8):
 //
 //     #if OTO_OBJC
 //     @objc(Name) @objcMembers

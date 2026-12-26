@@ -3,8 +3,9 @@
 // What window art (frames, shadows, pointers) is drawn into: premultiplied
 // BGRA, which is DRM_FORMAT_ARGB8888 in memory, the format both the
 // WindowServer's textures and AppKit's buffers take. Plain CoreGraphics;
-// moved here from the WindowServer (PHASE3 P3.4) so AppKit's client-side
-// frames and the WindowServer's server-side ones are one implementation.
+// here and not in the WindowServer, so AppKit's client-side frames
+// (docs/frameworks/appkit-windows.md §1.1) and the WindowServer's server-side
+// ones are one implementation.
 
 @_spi(Otorongo) import CoreGraphics
 

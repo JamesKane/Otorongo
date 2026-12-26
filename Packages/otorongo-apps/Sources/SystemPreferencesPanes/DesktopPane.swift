@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Desktop (PHASE6 S2). The gallery has no picture of it, so it is composed
-// (REFERENCE-SCREENS §5 step 3) from controls that passed their own checks: a
+// Desktop (docs/desktop/applications.md §7.4). The gallery has no picture of it, so it is composed
+// (docs/dev/reference-screens.md §5 step 3) from controls that passed their own checks: a
 // well showing what is chosen, a list of collections, a button that picks a
 // folder, and a check box with a pop-up for changing the picture on a schedule.
 //

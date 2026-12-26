@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Reading what a window shows, off the main thread (PHASE4 S5.6): a disk that
-// hangs must stop the window showing it and nothing else. What a thread may
-// read is a `ContentSource`, a snapshot with nothing of the main actor's in
-// it; its answer comes back whole, as `Loaded`.
+// Reading what a window shows, off the main thread
+// (docs/desktop/shell.md §5.11): a disk that hangs must stop the window showing
+// it and nothing else. What a thread may read is a `ContentSource`, a snapshot
+// with nothing of the main actor's in it; its answer comes back whole, as
+// `Loaded`.
 
 import Foundation
 

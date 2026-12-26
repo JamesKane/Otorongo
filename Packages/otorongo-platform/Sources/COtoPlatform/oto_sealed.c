@@ -1,7 +1,7 @@
 /*
  * SPDX-License-Identifier: BSD-2-Clause
  *
- * Sealed anonymous memory (PHASE4 S2.1): how a payload too big for an IPC
+ * Sealed anonymous memory (docs/desktop/services.md §3.3): how a payload too big for an IPC
  * record travels between processes that don't trust each other. See
  * oto_platform.h.
  *

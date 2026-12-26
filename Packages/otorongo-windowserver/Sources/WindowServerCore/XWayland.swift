@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// XWayland, opt-in (PHASE6 P6.0d; FOREIGN-APPS §4). New for Otorongo.
+// XWayland, opt-in (docs/desktop/windowserver.md §12;
+// docs/desktop/foreign-apps.md §4). New for Otorongo.
 //
 // Off unless asked: `WindowServer run --xwayland 1`, `OTO_XWAYLAND=1`, or the
 // `xwayland` key of the `org.otorongo.WindowServer` defaults (what System

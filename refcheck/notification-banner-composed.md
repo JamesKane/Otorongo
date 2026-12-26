@@ -2,17 +2,17 @@
 
 # refcheck: the notification banner
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-02
 - Code: `Packages/otorongo-shell/Sources/BannerCore` (`BannerView.swift`,
-  `BannerModel.swift`), run by `NotificationBanner` (PHASE4 S7.N)
+  `BannerModel.swift`), run by `NotificationBanner` (docs/desktop/shell.md §1.1)
 
 ## Sources looked for
 
 None, and honestly: Mac OS X 10.2 had **no notification banners**; they are a
 freedesktop.org idea (`org.freedesktop.Notifications`) that a foreign
-application expects an answer for, and FOREIGN-APPS §3 asks for "a Jaguar-style
-floating panel". No `macosx102` reference in the Gallery set shows anything
+application expects an answer for (docs/desktop/foreign-apps.md §3.5), shown here as a
+Jaguar-style floating panel. No `macosx102` reference in the Gallery set shows anything
 like it (the nearest Jaguar thing, the Dock's name label, is itself composed,
 [dock-label.md](dock-label.md)), so §5's first two steps cannot apply. No 10.2
 capture was tried. The banner is composed from verified parts and one

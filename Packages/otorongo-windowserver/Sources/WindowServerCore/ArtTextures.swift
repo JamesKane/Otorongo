@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The WindowServer's own art as wlroots textures (PHASE2 P2.9–P2.11): the
-// bitmaps under Art/ are drawn through Appearance and CoreGraphics, and
-// uploaded here with `wlr_texture_from_pixels` (DRM_FORMAT_ARGB8888, which
-// is premultiplied BGRA in memory, the layout `ArtBitmap` has).
+// The WindowServer's own art as wlroots textures
+// (docs/desktop/windowserver.md §5.4): the bitmaps under Art/ are drawn through
+// Appearance and CoreGraphics, and uploaded here with `wlr_texture_from_pixels`
+// (DRM_FORMAT_ARGB8888, which is premultiplied BGRA in memory, the layout
+// `ArtBitmap` has).
 //
 // Shadows and grips are shared: one set of textures per (kind, scale). A
 // shadow is nine textures cut from its nine-slice; the scene stretches the

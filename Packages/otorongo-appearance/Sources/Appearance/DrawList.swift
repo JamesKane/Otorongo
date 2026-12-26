@@ -298,7 +298,7 @@ public struct DrawList: Sendable {
     /// A cursor's hotspot (BACKLOG U.7), from `list cursor.text hotspot w/2 h/2`:
     /// the point of the drawing that IS the pointer's position, in the list's
     /// own coordinates. With the drawing, so a theme that draws its arrow
-    /// differently says where its tip is. The cursor code (Phase 2) reads it;
+    /// differently says where its tip is. The cursor code reads it;
     /// its metrics are checked against the theme with the rest.
     var hotspot: (x: Operand, y: Operand)? = nil
 }
@@ -331,9 +331,9 @@ enum DrawListParser {
     /// whole, and dropping a trailing `# comment`.
     static func words(_ line: ArraySlice<UInt8>) -> [String] {
         // Over UTF-8 bytes: every character the syntax cares about is ASCII,
-        // and walking grapheme clusters made a theme of large icons slow to
-        // load (PHASE1 P1.19). Quoted text may hold any UTF-8; it is copied
-        // through as bytes.
+        // and walking grapheme clusters makes a theme of large icons slow to
+        // load. Quoted text may hold any UTF-8; it is copied through as
+        // bytes.
         var out: [String] = []
         var cur: [UInt8] = []
         var depth = 0

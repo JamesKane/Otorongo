@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Services, the provider's half of the wire (PHASE5 T6). An application that
+// Services, the provider's half of the wire (docs/frameworks/appkit-exchange.md §3). An application that
 // provides services already serves `menus.<bundle id>.<pid>` (MenuService),
 // where it takes quit, reopen and open; a service request is one more
 // method there. "service" carries what the sender put on its private

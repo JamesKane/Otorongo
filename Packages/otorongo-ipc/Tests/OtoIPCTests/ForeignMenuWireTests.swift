@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the WindowServer tells `dbus-bridge` (PHASE4 S6.2).
+// What the WindowServer tells `dbus-bridge` (docs/desktop/foreign-apps.md §2.2).
 
 import Testing
 @testable @_spi(Otorongo) import OtoIPC

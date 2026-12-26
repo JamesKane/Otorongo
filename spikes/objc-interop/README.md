@@ -1,8 +1,8 @@
-# Spike (c): ObjC interop
+# Experiment: ObjC interop
 
 There is one Swift source, `Sources/AppKitSlice.swift`. It is built natively
 (no ObjC interop) and for `x86_64`/`arm64-apple-macosx` as real Objective-C
-classes. The findings are in [docs/spikes/C-objc-interop.md](../../docs/spikes/C-objc-interop.md).
+classes. The findings are in [docs/frameworks/overview.md §8](../../docs/frameworks/overview.md).
 
 ```sh
 ./build.sh      # downloads swift.org's 6.3.1 macOS toolchain (1.5 GB, SHA-256 pinned)

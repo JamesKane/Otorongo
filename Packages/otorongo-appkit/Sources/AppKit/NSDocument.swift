@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The document family (PHASE5 T3): NSDocument, NSWindowController and
+// The document family (docs/frameworks/appkit-windows.md §12): NSDocument, NSWindowController and
 // NSDocumentController. A document reads and writes one file, keeps its own
 // undo manager and its change count (the window's close button shows the dot
 // while it is edited), and asks through sheets: where to save, and whether to

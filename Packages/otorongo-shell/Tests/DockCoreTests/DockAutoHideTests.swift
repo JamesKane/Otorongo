@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Dock's auto-hide (PHASE7 S7): the state machine with numbers for a clock, and the Dock with an injected
-// clock. Nothing sleeps.
+// The Dock's auto-hide (docs/desktop/shell.md §4.9): the state machine with numbers for a clock, and the Dock
+// with an injected clock. Nothing sleeps.
 
 import Testing
 import FinderCore

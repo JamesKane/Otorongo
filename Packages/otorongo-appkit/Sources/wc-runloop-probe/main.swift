@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The run-loop proof (PHASE3 P3.1): one Foundation main run loop serving a
+// The run-loop proof (docs/frameworks/appkit.md §4.4): one Foundation main run loop serving a
 // Wayland connection, a socket and timers together, on the main thread.
 //
 //   wc-runloop-probe SOCKET [--no-observer] [--verbose]

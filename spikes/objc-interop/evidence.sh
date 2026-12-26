@@ -1,6 +1,6 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
-# Print the static evidence for spike (c) from a build.sh output directory.
+# Print the static evidence for the ObjC-interop experiment from a build.sh output directory.
 set -eu
 OUT=$1
 for ARCH in x86_64 arm64; do

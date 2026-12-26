@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: BSD-2-Clause
-// Clean-room minimal Swift overlay for the clang ObjectiveC module (spike).
+// Clean-room minimal Swift overlay for the clang ObjectiveC module (experiment).
 // The compiler requires ObjectiveC.Selector (a single SEL-sized pointer) to
 // lower #selector, and ObjCBool for BOOL bridging.
 @_exported import ObjectiveC

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The general pasteboard through `pbs` (PHASE4 S4.2; the messages are
+// The general pasteboard through `pbs` (docs/desktop/services.md §4.2; the messages are
 // OtoIPC's `PasteboardService`). `pbs` keeps the change count, offers what we
 // have to other programs, and asks for it when one reads: so what we promise
 // is made only if somebody wants it, or when we quit.

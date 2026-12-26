@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A program follows the user's Appearance choice (General: Blue or Graphite; PHASE6 P6.0c). At launch
-// it reads `AppleAquaColorVariant`; General then posts `AppleAquaColorVariantChanged` through `notifyd`
-// with the new variant's name as the object, and every program that has launched takes it and redraws
-// its windows. The name travels in the notification, so no program has to re-read the defaults file.
+// A program follows the user's Appearance choice (General: Blue or Graphite;
+// docs/frameworks/appkit.md §3.10). At launch it reads `AppleAquaColorVariant`; General then posts
+// `AppleAquaColorVariantChanged` through `notifyd` with the new variant's name as the object, and every
+// program that has launched takes it and redraws its windows. The name travels in the notification, so
+// no program has to re-read the defaults file.
 
 import Foundation
 @_spi(Otorongo) internal import Appearance

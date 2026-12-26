@@ -51,7 +51,8 @@ package protocol Output {
     /// Wait until an absolute monotonic deadline. A real backend services
     /// its event loop here. **Declared in the protocol body on purpose:** a
     /// requirement that exists only in an extension is statically dispatched,
-    /// so an override would compile and never be called (ADE HANDOFF §2.11).
+    /// so an override would compile and never be called
+    /// (docs/dev/engineering.md §10.1).
     mutating func waitUntil(deadlineNs: UInt64)
 }
 
@@ -68,7 +69,7 @@ package struct FrameStats: Equatable, Sendable {
     package var degraded: Bool
     /// The earliest input event this frame is the first to show, or 0. The
     /// frame clock follows it to the flip that showed it: the measurement C6
-    /// needs in Phase 4 (input → the vblank that showed its effect).
+    /// needs (input → the vblank that showed its effect).
     package var inputAt: UInt64
     /// The input a watched surface's reply in this frame answers
     /// (`ReplyWatch`), or 0.

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `NSPasteboard` (PHASE4 S4.1). Each test uses names of its own: pasteboards
+// `NSPasteboard` (docs/frameworks/appkit-exchange.md §1). Each test uses names of its own: pasteboards
 // of one name are one, and tests run side by side. None is on a main actor,
 // the class being bound to none.
 

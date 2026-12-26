@@ -13,7 +13,7 @@
 //    12 × 12 box whose bottom-right pixel is the body's, and Jaguar's grab
 //    area is 15 × 15.
 //
-// Placement, hit-testing and resizing share this one copy (PHASE2 P2.9).
+// Placement, hit-testing and resizing share this one copy (docs/desktop/windowserver.md §5.4).
 
 @_spi(Otorongo) import CoreGraphics
 

@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 S3: what starts the screen lock, in a real (headless) session with the real menu bar. loginwindow
+# What starts the screen lock (docs/desktop/session.md §7.2), in a real (headless) session with the real menu bar. loginwindow
 # knows the lock program (`--lock`) and starts it with the privileged connection when its control socket is
 # asked to `lock`. Two triggers are driven:
 #   1. the system menu's Lock Screen, chosen with the virtual pointer and keyboard: the screen locks, a wrong

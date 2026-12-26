@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# Backlog D42: System Profiler, as About This Computer's More Info… starts it: by its identifier, through lsd, from
+# System Profiler (docs/desktop/applications.md §6), as About This Computer's More Info… starts it: by its identifier, through lsd, from
 # its bundle in Applications/Utilities. It must start, gather the facts (both tabs filled; OTO_PROFILER_TRACE), and,
 # left alone, use next to no CPU. (The button's own path, that it asks for the identifier, is MenuBarCoreTests'.)
 #

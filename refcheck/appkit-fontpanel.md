@@ -20,7 +20,7 @@ sizes list's right edge: `NSScrollView`'s bezel is closed, the reference's list 
 right (`listview.frame.openright`, passes in `font-1`). Recorded deviation: no open-right
 scroll-view border yet.
 
-Not in the reference: the colour panel, sheets and drawers (REFERENCE-SCREENS §5); they stay
+Not in the reference: the colour panel, sheets and drawers (docs/dev/reference-screens.md §5); they stay
 unverified.
 
 ## font-2 (the sample pane open)

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the portals do to the desktop (PHASE4 S7): open a link or a document
+// What the portals do to the desktop (docs/desktop/foreign-apps.md §3.6): open a link or a document
 // in the application that opens it, show folders and items in the Finder.
 // `PortalBackend` is the seam; `LaunchServicesBackend` is the real one, which
 // asks `lsd` (and the running Finder) without ever waiting for either.

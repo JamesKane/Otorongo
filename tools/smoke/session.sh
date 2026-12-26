@@ -4,16 +4,16 @@
 # A real session, headless: loginwindow starts the real bootstrapd and
 # WindowServer, then CurrencyConverter as a login item. Type into it, then
 # look its menus up through bootstrapd with otomenu, quit it over MenuWire,
-# and log out (PHASE3 §12, exit criterion 7). It also starts one process that
-# is both a shell client and a service (PHASE4 S1 exit). Takes a few seconds,
+# and log out (docs/overview/roadmap.md §1.1). It also starts one process that
+# is both a shell client and a service. Takes a few seconds,
 # so it is a smoke run, not a test. The menu bar, SystemUIServer, runs in it
-# too (PHASE4 S2.5): its menus hide the application, and its Log Out panel
-# ends the session. It starts its menu extras, and the clock shows (S2.6).
-# lsd is declared in a property list and starts when first looked up (S4.4).
-# The Finder (S5.6) draws the desktop: a folder is opened from it, one inside
+# too (docs/desktop/shell.md §3): its menus hide the application, and its Log Out panel
+# ends the session. It starts its menu extras, and the clock shows.
+# lsd is declared in a property list and starts when first looked up.
+# The Finder draws the desktop: a folder is opened from it, one inside
 # that, and gone back from.
-# The Dock (S3.6) runs in it, magnifying: a click starts an application through lsd, and
-# a GTK one where there is one; `open` starts that one with a file (S3.3), and text is copied and pasted between the two, both ways (S4.0).
+# The Dock runs in it, magnifying: a click starts an application through lsd, and
+# a GTK one where there is one; `open` starts that one with a file, and text is copied and pasted between the two, both ways.
 #
 #   tools/smoke/session.sh [tree]      (default: this checkout; build first)
 set -u
@@ -199,7 +199,7 @@ if [ -n "$GTK" ]; then
         sleep 1
     fi
 fi
-# S6.2: a GTK application's menus, read by dbus-bridge from the application
+# A GTK application's menus (docs/desktop/foreign-apps.md §3.4), read by dbus-bridge from the application
 # (org.gtk.Menus / org.gtk.Actions on the session "bus" that is the bridge) and
 # served as MenuWire: `gtkmenu` is a stock GtkApplication with a GMenuModel
 # menubar, which geany (a GtkMenuBar) is not. Choosing File > Open runs the
@@ -250,7 +250,7 @@ else
     kill $gtk_pid 2>/dev/null
 fi
 echo "gtk menus: $gtk_menus"
-# S7.N: a notification, as any application sends it to the session "bus"
+# A notification (docs/desktop/foreign-apps.md §3.5), as any application sends it to the session "bus"
 # (dbus-bridge answers org.freedesktop.Notifications), shown by the banner
 # (NotificationBanner, a layer surface under the bar). The banner's trace says
 # what it showed: one that expires by itself (the bridge's clock, over
@@ -303,10 +303,10 @@ else
     echo "banner lines:"; grep '^banner: ' "$R/lw.log" | tail -12
 fi
 echo "notifications: $notifications"
-# The portals (PHASE4 S7): the session's bridge answers org.freedesktop.portal.Desktop
+# The portals (docs/desktop/foreign-apps.md §3.6): the session's bridge answers org.freedesktop.portal.Desktop
 # (Settings, OpenURI) and org.freedesktop.FileManager1. A real GDBus client reads
 # Aqua's colour scheme and the interfaces' versions and introspects the object.
-# FileChooser is there too (PHASE5 T3).
+# FileChooser is there too.
 # Nothing is opened: OpenURI would start an application.
 portals=failed
 if ! command -v gdbus >/dev/null 2>&1; then
@@ -331,7 +331,7 @@ else
     fi
 fi
 echo "portals: $portals"
-# S7.Q: a Qt application's menus. Stock `kcalc` (KDE's calculator) with KDE's
+# A Qt application's menus (docs/desktop/foreign-apps.md §2.4 and §3.3). Stock `kcalc` (KDE's calculator) with KDE's
 # platform integration: the bridge owns com.canonical.AppMenu.Registrar so
 # Qt exports its menu bar as com.canonical.dbusmenu, the WindowServer's
 # org_kde_kwin_appmenu_manager (offered while the bar runs) says where, and the

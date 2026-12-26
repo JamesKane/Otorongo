@@ -1,6 +1,6 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
-# Reproduce Phase 0 spike (c): build the AppKit slice natively (Linux/FreeBSD)
+# Reproduce the ObjC-interop experiment: build the AppKit slice natively (Linux/FreeBSD)
 # and for Apple triples with ObjC interop, using only open-source parts:
 #   - the host Swift compiler (swiftly 6.3.1 on Linux);
 #   - the swift.org macOS toolchain package (Apache-2.0), used ONLY as data:

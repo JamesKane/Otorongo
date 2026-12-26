@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# Stage the SDK (the devel/otorongo-devel port, PHASE7 P7.0b) into DESTDIR from builds already made:
+# Stage the SDK (the devel/otorongo-devel port, docs/dev/packaging.md §1.4) into DESTDIR from builds already made:
 #
 #   tools/stage-sdk.sh [-c debug|release] [-p PREFIX] DESTDIR
 #

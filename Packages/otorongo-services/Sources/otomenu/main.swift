@@ -1,9 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// otomenu: ask an application what it can do, and have it do it (PHASE3
-// P3.7). Imported from ADE's abyssmenu (AbyssBSD desktop/de/abyssmenu/
-// main.swift, 381a0bc4), relicensed BSD-2-Clause by the owner; it finds
-// applications through bootstrapd (or its fallback).
+// otomenu: ask an application what it can do, and have it do it (docs/desktop/services.md §8).
+// Imported from ADE's abyssmenu (AbyssBSD desktop/de/abyssmenu/main.swift, 381a0bc4), relicensed
+// BSD-2-Clause by the owner; it finds applications through bootstrapd (or its fallback).
 //
 //     otomenu list                                # applications publishing menus
 //     otomenu describe converter                  # the vocabulary: verbs, keys, arguments

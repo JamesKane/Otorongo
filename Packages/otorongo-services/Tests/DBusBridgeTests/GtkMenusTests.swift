@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// GTK menus through the bridge (PHASE4 S6.2): the translation alone, then a
+// GTK menus through the bridge (docs/desktop/foreign-apps.md §3.4): the translation alone, then a
 // fake GTK application exporting org.gtk.Menus and org.gtk.Actions over real
 // D-Bus bytes, read into a MenuService's model and driven back.
 

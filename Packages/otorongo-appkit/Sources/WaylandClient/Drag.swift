@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Drag and drop on the data device (PHASE4 S5.5), by `wayland.xml`'s rules:
+// Drag and drop on the data device (docs/frameworks/appkit-exchange.md §2), by `wayland.xml`'s rules:
 //
 // - A drag starts from the surface and the serial of a press this client was
 //   given. The XML promises nothing for one that doesn't; our WindowServer

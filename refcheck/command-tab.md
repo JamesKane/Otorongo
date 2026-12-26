@@ -1,7 +1,7 @@
 # refcheck: ⌘-Tab
 
-- Verdict: **composed, not verified** (REFERENCE-SCREENS §5, step 3)
-- Date: 2026-11-30 (PHASE4 S3.7)
+- Verdict: **composed, not verified** (docs/dev/reference-screens.md §5, step 3)
+- Date: 2026-11-30 (docs/desktop/shell.md §4.8)
 - Render: none kept. In the jail's session smoke run the Dock switches back to
   the converter with it
 

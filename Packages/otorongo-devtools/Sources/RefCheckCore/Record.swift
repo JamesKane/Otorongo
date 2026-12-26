@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// refcheck/<name>.md: the record REFERENCE-SCREENS §2 step 5 asks for.
+// refcheck/<name>.md: the record docs/dev/reference-screens.md §2 step 5 asks for.
 
 import Foundation
 

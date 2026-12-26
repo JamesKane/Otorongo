@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// text-input v3, client side (PHASE5 T1): how an input method (a compose
+// text-input v3, client side (docs/frameworks/appkit-text.md §10): how an input method (a compose
 // key, a Chinese or Japanese engine, an on-screen keyboard) talks to a text
 // field. The compositor relays it to the input method (the WindowServer's
-// text-input ↔ input-method-v2 relay, PHASE2).
+// text-input ↔ input-method-v2 relay, docs/desktop/windowserver.md §7.5).
 //
 // The protocol is double-buffered on both sides. The client says what it is
 // editing (`enable`, the text around the caret, where the caret is, what the

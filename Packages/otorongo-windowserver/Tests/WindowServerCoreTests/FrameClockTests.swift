@@ -4,7 +4,7 @@
 // machine. From ADE's UndertowTests (e329b0c2^/381a0bc4), relicensed
 // BSD-2-Clause by the owner. Cadence ("did we hold 240 Hz for 600 frames")
 // is not tested here; it depends on scheduling and belongs to the bench
-// lane (P2.13).
+// lane (docs/desktop/windowserver.md §3.4).
 
 import Testing
 import CWlroots

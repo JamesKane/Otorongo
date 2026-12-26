@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `auth-helper`'s decision (docs/AUTH-HELPER.md): one request record in, one reply record out, and what to log. The
+// `auth-helper`'s decision (docs/desktop/session.md §4): one request record in, one reply record out, and what to log. The
 // root daemon runs this in a child process per connection; here it is only bytes, a checker and a user directory, so
 // that tests need no PAM, no root and no accounts.
 //

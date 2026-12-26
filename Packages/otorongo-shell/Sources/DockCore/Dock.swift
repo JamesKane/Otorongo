@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Dock (PHASE4 S3.6): follows what runs, and on a click starts an
-// application or brings it forward. What asks another process does it away
+// The Dock (docs/desktop/shell.md §4): follows what runs, and on a click starts
+// an application or brings it forward. What asks another process does it away
 // from the main thread: a slow `lsd` or application never stops the Dock.
 
 @_spi(Otorongo) import AppKit

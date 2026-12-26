@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `open`: start an application from a shell, through `lsd` (PHASE4 S3.3).
+// `open`: start an application from a shell, through `lsd` (docs/desktop/services.md §4.4).
 //
 //     open Some.app [file…]
 //     open -a NAME [file…]

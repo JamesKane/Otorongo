@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Startup Disk (PHASE6 S2), composed (`refcheck/sysprefs-startupdisk-composed.md`):
+// Startup Disk (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-startupdisk-composed.md`):
 // the system folders found, one chosen, as Jaguar lists them. The choice is
 // remembered in the defaults. **Restarting from another system is not built**:
 // the pane says so, and its Restart button is dimmed.

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The colour panel (PHASE5 T3): one panel per app, a swatch with three
+// The colour panel (docs/frameworks/appkit-windows.md §11): one panel per app, a swatch with three
 // sliders and number fields for red, green and blue (0 to 255), and a field
 // for the colour in hexadecimal. There is no gallery reference for Jaguar's
 // panel, and its colour wheel, crayons and spectrum pages are not built; the

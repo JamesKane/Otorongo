@@ -1,7 +1,7 @@
 # refcheck: the Dock's click-and-hold menu
 
-- Verdict: **rows verified** against the 2002 HIG (2026-12-20); **look composed, not verified** (REFERENCE-SCREENS §5, step 3)
-- Date: 2026-11-30 (PHASE4 S3.6)
+- Verdict: **rows verified** against the 2002 HIG (2026-12-20); **look composed, not verified** (docs/dev/reference-screens.md §5, step 3)
+- Date: 2026-11-30 (docs/desktop/shell.md §4.4)
 - Render: none kept. It runs in the session smoke run, which chooses Quit in it
 
 ## Sources
@@ -41,7 +41,7 @@ your application's tile".
 - The Trash's tile has no menu; minimised windows' tiles have none.
 - The half second a button is held for it; the dimming of a pressed tile's icon.
 
-## An application's own items (`applicationDockMenu`, PHASE6 S5, 2026-12-17)
+## An application's own items (`applicationDockMenu`, docs/desktop/shell.md §4.4, 2026-12-17)
 
 Where they sit is now verified by the HIG's Figure 3-2 (above).
 

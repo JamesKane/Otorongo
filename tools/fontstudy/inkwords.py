@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE1 P1.10 font study: find dark text in a region of a reference image
+# Font study (docs/frameworks/text.md §10.2): find dark text in a region of a reference image
 # and report each word's ink box and each glyph blob's rows.
 #   inkwords.py IMG X0 Y0 X1 Y1 [THRESH=170] [WORDGAP=4]
 # Ink = luminance below THRESH (dark text on a light ground).

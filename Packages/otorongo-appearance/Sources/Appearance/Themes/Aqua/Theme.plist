@@ -52,7 +52,7 @@
 		<key>fieldBackground</key>
 		<string>#ffffff</string>
 		<!-- Used by parts with no gallery reference (refcheck/parts-*.md): values
-		     from ADE, not yet verified; REFERENCE-SCREENS §5 applies. -->
+		     from ADE, not yet verified; docs/dev/reference-screens.md §5 applies. -->
 		<key>dockLabelBackground</key>
 		<string>0.12 0.12 0.14 0.9</string>
 		<key>fieldCaret</key>

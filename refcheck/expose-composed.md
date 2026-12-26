@@ -2,13 +2,13 @@
 
 # refcheck: Exposé and the window effects
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3). Mac OS X 10.2 has no Exposé
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3). Mac OS X 10.2 has no Exposé
   (it arrived in 10.3), and the gallery set has no capture of a minimise, a sheet's
   slide or a menu fading, so none can be compared. Nothing here is accepted against a
   reference.
 - Date: 2026-12-17
 - Code: `Packages/otorongo-windowserver/Sources/WindowServerCore/Effects.swift`,
-  `EffectsMath.swift`; docs/EFFECTS.md
+  `EffectsMath.swift`; docs/desktop/windowserver.md §6.2
 
 ## Sources looked for
 

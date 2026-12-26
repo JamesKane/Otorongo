@@ -66,7 +66,7 @@ Each lies inside a region the recipe accepts, citing the record whose deviations
 
 ## Deviations (deliberate)
 
-- masked: window shadow (the WindowServer draws it, Phase 2; WINDOWSERVER-AND-SHELL §5)
+- masked: window shadow (the WindowServer draws it; docs/desktop/windowserver.md §5.4)
 - masked: text runs (Noto Sans substitutes for Lucida Grande; baselines placed from the reference and checked on the overlay)
 - pull-down arrow (row 203): hinted bitmap vs vector triangle, 1 px (popup-small-pulldown@font-1.md)
 - vertical scroller thumb caps (regions 291,81; 291,103; 118,86; 118,100): glassy cap highlight approximated (scroller-v.md)

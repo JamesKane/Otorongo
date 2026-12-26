@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Terminal's main menu as Jaguar's has it: Terminal, Shell, Edit, Scrollback,
-// Window and Help (PHASE5 T5). Copy, Paste, Select All and Clear Scrollback
+// Window and Help (docs/desktop/applications.md §3.5). Copy, Paste, Select All and Clear Scrollback
 // go up the responder chain to the terminal view in front.
 
 @_spi(Otorongo) import AppKit

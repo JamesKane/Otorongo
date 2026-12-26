@@ -8,7 +8,7 @@
 # Protocols/upstream/ holds XML copied from wayland-protocols (the version in
 # tools/ci/packages.lock), Protocols/wlr/ from wlr-protocols, and Protocols/
 # itself Otorongo's own (MIT; gtk-shell1.xml is BSD-2-Clause, our own
-# description of GTK's interface, ADR-0002). All of it is permissively licensed
+# description of GTK's interface, docs/dev/engineering.md §2.2). All of it is permissively licensed
 # (LICENSES.md). The output is committed, so builds need no wayland-scanner.
 #
 # - Protocols/wlr and Otorongo's own (Protocols/*.xml): a server header in
@@ -63,7 +63,7 @@ for xml in "$ROOT"/Protocols/clients/*.xml; do
     echo "gen-protocols: $name (client)"
 done
 
-# The pasteboard service's Wayland client (pbs, PHASE4 S4.2).
+# The pasteboard service's Wayland client (pbs, docs/desktop/services.md §4.2).
 SOUT=$ROOT/Packages/otorongo-services/Sources/CPasteboardWayland
 mkdir -p "$SOUT/include"
 xml=$ROOT/Protocols/upstream/ext-data-control-v1.xml
@@ -71,7 +71,7 @@ wayland-scanner client-header "$xml" "$SOUT/include/ext-data-control-v1-client-p
 wayland-scanner private-code "$xml" "$SOUT/ext-data-control-v1-protocol.c"
 echo "gen-protocols: ext-data-control-v1 (pbs client)"
 
-# AppKit's Wayland client (WaylandClient, PHASE3 P3.1): client code for the
+# AppKit's Wayland client (WaylandClient, docs/frameworks/appkit.md §4): client code for the
 # upstream protocols it speaks, from Protocols/upstream, plus
 # Protocols/appkit (copied from wayland-protocols 1.50; MIT), which only
 # AppKit's client uses.

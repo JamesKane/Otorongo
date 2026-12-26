@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The grid a terminal draws: one character to a cell, the cursor a block, the
-// scrollback above the screen in the scroll view's document (PHASE5 T5).
+// scrollback above the screen in the scroll view's document (docs/desktop/applications.md §3).
 //
 // Geometry is Jaguar's, measured from the `commandprompt` reference: cells
 // 6 by 14 points for a 10-point Monaco, the first row 3 points under the top

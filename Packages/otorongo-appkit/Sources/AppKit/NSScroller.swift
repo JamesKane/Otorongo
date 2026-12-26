@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSScroller (PHASE4 S5.2): Jaguar's scroll bar, 15 points across, with both
+// NSScroller (docs/frameworks/appkit-controls.md §3): Jaguar's scroll bar, 15 points across, with both
 // arrows together at the far end. It is drawn from Appearance's
 // `scrolltrack`, `scrollthumb` and `scrollarrow` parts, laid out as the
 // refcheck recipes lay them (scroller-h on openfile; scroller-v on

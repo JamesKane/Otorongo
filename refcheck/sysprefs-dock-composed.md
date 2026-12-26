@@ -2,10 +2,10 @@
 
 # refcheck: the Dock preferences pane
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-17
 - Code: `Packages/otorongo-apps/Sources/SystemPreferencesPanes/DockPane.swift`,
-  `Tests/SystemPreferencesPanesTests/DockPaneTests.swift` (PHASE6 S2)
+  `Tests/SystemPreferencesPanesTests/DockPaneTests.swift` (docs/desktop/applications.md §7.4)
 
 ## Sources looked for
 
@@ -31,7 +31,7 @@ In the Dock's own domain, `org.otorongo.dock`, under Jaguar's `com.apple.dock` n
 remembered (unverified): `tilesize` (16 to 128), `magnification`, `largesize`,
 `orientation` (`left`, `bottom`, `right`), `mineffect` (`genie`, `scale`), `launchanim`,
 `autohide`. The Dock program (`Sources/Dock/main.swift`) reads `magnification` and
-`largesize` at start; the rest waits for the effects work (PHASE6 S4).
+`largesize` at start; what the Dock does with the rest is docs/desktop/shell.md §4.10.
 
 ## Deviations
 

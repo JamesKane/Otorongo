@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Finder as an application (PHASE4 S5.6): its windows, its menus and the
-// desktop. As on a Mac it doesn't quit, and it is the application in front
-// when no other is.
+// The Finder as an application (docs/desktop/shell.md §5.1): its windows, its
+// menus and the desktop. As on a Mac it doesn't quit, and it is the application
+// in front when no other is.
 
 import Foundation
 @_spi(Otorongo) import AppKit

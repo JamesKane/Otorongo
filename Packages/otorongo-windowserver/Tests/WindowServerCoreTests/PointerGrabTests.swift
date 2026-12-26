@@ -3,7 +3,7 @@
 // While a button is held, the pointer stays with the surface that was
 // pressed, and its client hears the release wherever the pointer is then.
 // wlroots forgets a held button when the pointer's focus changes, so this is
-// the WindowServer's to keep (PHASE4 §11).
+// the WindowServer's to keep (docs/desktop/windowserver.md §7.3).
 
 import Testing
 import CWaylandTestClient

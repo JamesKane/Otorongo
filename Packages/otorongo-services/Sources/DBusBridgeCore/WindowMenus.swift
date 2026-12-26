@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // One GTK window's menus, kept as the application last said them and served
-// as a `MenuProvider` (PHASE4 S6.2).
+// as a `MenuProvider` (docs/desktop/foreign-apps.md §3.4).
 //
 // ADE asked the application on every request and waited for it. Here
 // nothing waits: `MenuService` answers on the bridge's one loop, so a slow

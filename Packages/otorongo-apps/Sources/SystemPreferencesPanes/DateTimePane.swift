@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Date & Time (PHASE6 S2), laid out from the references `timedate-1` to
+// Date & Time (docs/desktop/applications.md §7.4), laid out from the references `timedate-1` to
 // `timedate-4`: the date and the time with an analogue clock, the time zone by
 // a pop-up of cities over a map, the network time server, and the menu bar
 // clock.

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Graphite variant (PHASE6 P6.0c). These tests never change `Appearance.variant`, which is
+// The Graphite variant (docs/frameworks/appearance.md §10). These tests never change `Appearance.variant`, which is
 // process-wide and would reach the golden tests running beside them: they draw in the `graphite`
 // state, which is what the variant adds to a part.
 

@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# A session from a staged install (ADR-0008, Phase 7 S1): tools/stage-install.sh puts the builds into a DESTDIR as the ports
+# A session from a staged install (docs/dev/packaging.md §5): tools/stage-install.sh puts the builds into a DESTDIR as the ports
 # will, and `otorongo-session` (the installed launcher) starts loginwindow with the components from libexec. The session
 # must come up: the menu bar, the Dock with the Finder first, the Finder's desktop; lsd must find the installed
 # applications in PREFIX/Applications.

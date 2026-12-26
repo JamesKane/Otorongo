@@ -1,4 +1,4 @@
-# Parts: controls (PHASE1 P1.14/P1.18/P1.19, group G2)
+# Parts: controls (group G2)
 
 - Date: 2026-11-28
 - Lists: `Themes/Aqua/parts/controls.dl`. Tokens: `Themes/Aqua/tokens/controls.plist`
@@ -26,8 +26,8 @@ sits, not by its glyphs.
 
 **Statuses:**
 - **pass**: passes the bar in refcheck/TOLERANCES.md.
-- **deviations**: the check fails on lines that are listed in the record (PHASE1 §10, two passes per part at most).
-- **no reference**: the state is not in the gallery set (REFERENCE-SCREENS §5). It is drawn from the measured states and not verified.
+- **deviations**: the check fails on lines that are listed in the record (docs/dev/reference-screens.md §6, two passes per part at most).
+- **no reference**: the state is not in the gallery set (docs/dev/reference-screens.md §5). It is drawn from the measured states and not verified.
 
 | Part | State / size | Reference, crop (x,y,w,h) | Status | Record |
 |---|---|---|---|---|

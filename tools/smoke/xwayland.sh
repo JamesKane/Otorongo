@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 P6.0d: opt-in XWayland in a real (headless) WindowServer with a real X client.
+# Opt-in XWayland (docs/desktop/foreign-apps.md §4) in a real (headless) WindowServer with a real X client.
 #   on:  an X client (xmessage) opens a window with the Aqua frame; clicking its minimise light puts it away;
 #   off: no Xwayland process, no X socket, no DISPLAY file, nothing in the log.
 # Needs Xwayland and xmessage; says "skipped" without them. Not a unit test (it starts an X server).

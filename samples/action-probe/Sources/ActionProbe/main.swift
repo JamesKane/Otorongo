@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The two-SDK action shim on a plain NSObject controller (PHASE3 P3.0b):
+// The two-SDK action shim on a plain NSObject controller (docs/frameworks/overview.md §4.3):
 // `@IBAction` declares, `Selector("…")` names, `@Responder` marks the class.
 // Only Jaguar-era API: NSButton(frame:), title, target, action,
 // performClick(_:), NSApplication.sendAction(_:to:from:), respondsToSelector:.

@@ -52,8 +52,7 @@ package final class NavigationButton: NSControl {
     }
 }
 
-/// The three views' pictures for the switch: a grid, lines, columns. (The
-/// column view's segment is enabled now: PHASE5 T2 ends D13.)
+/// The three views' pictures for the switch: a grid, lines, columns.
 @MainActor
 package enum ViewGlyphs {
     package static var images: [NSImage] { [grid, lines, columns] }

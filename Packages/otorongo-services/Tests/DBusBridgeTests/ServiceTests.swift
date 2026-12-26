@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The seam for names the bridge answers itself (PHASE4 S7): what an
+// The seam for names the bridge answers itself (docs/desktop/foreign-apps.md §3.2): what an
 // application sees, and what a service may not do.
 
 import Testing

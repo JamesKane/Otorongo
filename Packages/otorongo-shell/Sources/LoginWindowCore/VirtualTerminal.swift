@@ -5,10 +5,11 @@
 // front (seatd binds a client to the VT that is active when it opens the
 // seat).
 //
-// **`vt(4)` switches only to a window somebody has open** (ADE HANDOFF
-// §2.116; `vt_proc_window_switch` refuses a window that is neither the
-// console nor opened, and AbyssBSD's `sys/vt` does the same). VT 9 and up
-// have no getty, so `VT_ACTIVATE` through `/dev/console` fails with `EINVAL`.
+// **`vt(4)` switches only to a window somebody has open**
+// (docs/desktop/session.md §5.2; `vt_proc_window_switch` refuses a window
+// that is neither the console nor opened, and AbyssBSD's `sys/vt` does the
+// same). VT 9 and up have no getty, so `VT_ACTIVATE` through `/dev/console`
+// fails with `EINVAL`.
 // The target's own device is opened first (`ttyv8` for VT 9; the names are
 // numbered from 0 in hexadecimal) and the switch is asked through it, then
 // `VT_GETACTIVE` is read until the VT is the active one: `VT_ACTIVATE` only

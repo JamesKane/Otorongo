@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The screen lock's behaviour (PHASE6 S3). Someone types their password and
+// The screen lock's behaviour (docs/desktop/session.md §7.1). Someone types their password and
 // presses Return; the answer comes back later (PAM refuses slowly on purpose).
 // The model keeps what was typed as characters, shows only how many, and
 // forgets it on a refusal and on an answer. It does not know how a password

@@ -2,7 +2,7 @@
 
 # refcheck: Graphite, composed from Blue
 
-- Verdict: **composed, unverified** (REFERENCE-SCREENS §5, step 3). No Graphite reference exists:
+- Verdict: **composed, unverified** (docs/dev/reference-screens.md §5, step 3). No Graphite reference exists:
   `~/.cache/otorongo/reference/macosx102/` has 98 captures, none of them Graphite
   (`appearance-1` and `-2` show the General pane's pop-up, not the look). Tiger captures are not Jaguar references.
 - Date: 2026-12-17

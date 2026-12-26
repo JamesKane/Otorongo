@@ -1,7 +1,7 @@
 # refcheck: the magnified Dock
 
-- Verdict: **composed, not verified** (REFERENCE-SCREENS §5, step 3)
-- Date: 2026-11-30 (PHASE4 S3.6, after the stage's merge)
+- Verdict: **composed, not verified** (docs/dev/reference-screens.md §5, step 3)
+- Date: 2026-11-30 (docs/desktop/shell.md §4.9)
 - Render: none kept
 
 ## Sources

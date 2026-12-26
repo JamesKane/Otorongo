@@ -2,7 +2,7 @@
 //
 // The panes System Preferences lists and how it groups them: the Show All view
 // of Jaguar's `menu-1`, in four groups. Classic is not here (Classic is a
-// non-goal: VISION §6).
+// non-goal: docs/overview/vision.md §6).
 
 @_spi(Otorongo) import AppKit
 import Foundation
@@ -66,7 +66,7 @@ public final class PaneRegistry {
         if let i = panes.firstIndex(where: { $0.id == d.id }) { panes[i] = d } else { panes.append(d) }
     }
 
-    /// Jaguar's list, every pane a placeholder until it is built (PHASE6 §2 S2).
+    /// Jaguar's list, every pane a placeholder until it is built (docs/desktop/applications.md §7.4).
     public static func standard() -> PaneRegistry {
         func p(_ id: String, _ title: String, _ group: PaneGroup, _ icon: String?) -> PaneDescriptor {
             PaneDescriptor(id: id, title: title, group: group, iconName: icon) { PlaceholderPane(title: title) }

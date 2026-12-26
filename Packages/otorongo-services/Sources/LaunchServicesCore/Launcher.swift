@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Starting an application (D7): detached, in a session of its own, with none
+// Starting an application (docs/desktop/services.md §4.4.3): detached, in a session of its own, with none
 // of the launcher's descriptors and none of what names them.
 //
 // What keeps privilege in: `Spawn` closes every descriptor above 2 in the

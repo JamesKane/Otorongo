@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// UndoManager (PHASE5 T1; spike P5.0a). The toolchain's Foundation has none,
+// UndoManager (docs/frameworks/text.md §6). The toolchain's Foundation has none,
 // so this one is Otorongo's. Spelling and behaviour follow Apple's public
 // documentation of NSUndoManager; nothing of Apple's or GNUstep's source was
-// read (ADR-0002).
+// read (docs/dev/engineering.md §2.2).
 //
 // What it keeps: a stack of undo groups and a stack of redo groups. An action
 // is a closure that puts one change back and, while it runs, registers its own

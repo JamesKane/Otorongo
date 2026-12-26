@@ -21,4 +21,4 @@ Masked (not accepted), each a known difference:
 - Cap corners of the window and button anti-aliasing.
 
 The sheet and the colour panel have no gallery reference; they are composed from verified
-parts (`pinstripe`, buttons, fields) and stay unverified (REFERENCE-SCREENS §5).
+parts (`pinstripe`, buttons, fields) and stay unverified (docs/dev/reference-screens.md §5).

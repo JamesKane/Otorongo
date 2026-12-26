@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Rendering parts and scenes for comparison (PHASE1 P1.16 `part`, P1.17
-// scene recipes). RefCheckCore knows nothing of Appearance or OtoText: it
+// Rendering parts and scenes for comparison (`otorongo-refcheck part` and
+// scene recipes, docs/dev/build-and-test.md §6). RefCheckCore knows nothing of Appearance or OtoText: it
 // draws through these two protocols, and the otorongo-refcheck executable
 // supplies the conformances.
 //
@@ -84,11 +84,11 @@ package enum Render {
     }
 }
 
-// MARK: - Scene recipes (P1.17)
+// MARK: - Scene recipes (docs/dev/reference-screens.md §2)
 
 /// A screen put together from parts and text, to compare with a whole
-/// reference before AppKit exists. Phase 3's AppKit must reproduce the same
-/// screens, and these recipes become its fixtures.
+/// reference without AppKit. AppKit must reproduce the same screens, and
+/// these recipes are its fixtures.
 ///
 /// Property list (XML or binary):
 ///
@@ -104,12 +104,12 @@ package enum Render {
 ///     masks       Array    optional [x, y, w, h] rectangles (text with a substitute font)
 ///     accepted    Array    optional { rect: [x, y, w, h], record: String, because: String }
 ///     live        Dict     optional: the screen is made by the real WindowServer
-///                          (PHASE2 P2.12), not drawn from `items`:
+///                          (docs/desktop/windowserver.md §9), not drawn from `items`:
 ///       windows   Array    { frame: [x, y, w, h], color: "#rrggbb", title: String }, back to front;
 ///                          the frame includes the title bar
 ///       active    Int      the active window's index (default: the last)
 ///       app       Dict     optional { product: String, scene: String }: the
-///                          windows are a real AppKit app's (PHASE3 P3.10),
+///                          windows are a real AppKit app's (docs/dev/build-and-test.md §6),
 ///                          `otorongo-integration`'s or `otorongo-shell`'s executable `product`
 ///                          run with `--scene`; each window is found by title
 ///                          and its colour is ignored

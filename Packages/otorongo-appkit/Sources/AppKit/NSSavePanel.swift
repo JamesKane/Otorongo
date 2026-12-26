@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSSavePanel and NSOpenPanel (PHASE5 T3), from Apple's public pages. The
+// NSSavePanel and NSOpenPanel (docs/frameworks/appkit-windows.md §10), from Apple's public pages. The
 // open panel is Jaguar's first (`openfile`, verified): a "From:" pop-up
 // naming the folder, a column browser whose first column is that folder's
 // parent, a "Go to:" field that takes a path, Add to Favorites, Cancel and
-// Open. The save panel is composed (no reference: REFERENCE-SCREENS §5): a
+// Open. The save panel is composed (no reference: docs/dev/reference-screens.md §5): a
 // name field and a "Where:" pop-up, with the browser behind a disclosure
 // triangle, Cancel and Save. Both run modally (`runModal()`) or as a sheet
 // (`beginSheetModal`).

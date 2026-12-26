@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Menu extras (PHASE4 P4.0d, S2.6): a helper sends the menu bar what its
+// Menu extras (docs/desktop/shell.md §3.7): a helper sends the menu bar what its
 // item shows and its menu, and the bar draws them. The helper holds a
 // connection to the bar's service for as long as the item should stay; when
 // it ends, the item goes.

@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Adapted from ADE's de/terminal (e329b0c2^, SALVAGE): the same author's code.
-// Selection — the screen's text across its scrollback, for Copy (PHASE5 T5): every line addressed as one sequence, oldest scrollback first, so a
+// Adapted from ADE's de/terminal (e329b0c2^, docs/dev/engineering.md §2.3): the same author's code.
+// Selection — the screen's text across its scrollback, for Copy (docs/desktop/applications.md §3.4):
+// every line addressed as one sequence, oldest scrollback first, so a
 // selection can start in history and end on the screen.
 
 /// A place in the text: `line` counts from the oldest line of scrollback

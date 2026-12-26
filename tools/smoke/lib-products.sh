@@ -12,7 +12,7 @@
 # PREFIX/libexec/otorongo. The helpers the smokes drive the session with and that no package ships (oto-vkeyboard,
 # oto-vpointer, oto-shellprobe, otomenu, oto-servicessmoke, oto-filechooser, the samples) are looked for last, in
 # OTO_SMOKE_TOOLS (default PREFIX/libexec/otorongo-smoke), where tools/smoke/install-helpers.sh puts them. Nothing is read
-# from a .build directory then, which is what "the installed system" means (D4).
+# from a .build directory then, which is what "the installed system" means (docs/dev/build-and-test.md §5.3).
 #
 # OTO_WS_BUILD, OTO_SHELL_BUILD, OTO_SVC_BUILD and OTO_APPS_BUILD, where set, still name a built package's directory.
 

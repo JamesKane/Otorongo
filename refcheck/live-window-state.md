@@ -3,7 +3,7 @@
 - Verdict: **deliberate deviation** (the reference's window state, not its drawing)
 - Date: 2026-11-28
 - Scenes: `texteditor-live`, `aboutgui-live` (`refcheck/scenes/*-live.plist`,
-  PHASE2 P2.12)
+  docs/desktop/windowserver.md §9)
 - Parts: `gadget.close`, `gadget.minimize`, `gadget.zoom`, `window.grip`,
   as the WindowServer draws them on a foreign window's frame
 
@@ -19,8 +19,8 @@ the WindowServer never draws:
   unsaved text, and Jaguar marks a modified document with a dark dot in the
   close button. No Wayland protocol tells the WindowServer that a foreign
   window's document is modified, so its close light never carries the dot.
-  (When AppKit draws its own frames, Phase 3, `NSWindow`'s
-  `documentEdited` draws it.)
+  (AppKit draws its own frames; what `NSWindow`'s `isDocumentEdited` does
+  there is docs/frameworks/appkit-windows.md §1.6.)
 - **`aboutgui`: minimise and zoom disabled, no grow box.** About This Mac
   is a panel that cannot be minimised, zoomed or resized; Jaguar draws its
   minimise and zoom lights grey and leaves out the grow box. A foreign

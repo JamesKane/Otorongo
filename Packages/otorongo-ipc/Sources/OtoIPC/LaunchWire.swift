@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Talking to `lsd`, the session's one launcher (PHASE4 S3.3, D7). A client
+// Talking to `lsd`, the session's one launcher (docs/desktop/services.md §4.4). A client
 // is anything that opens an application: `open`, the Dock, the Finder,
 // `NSWorkspace`.
 //

@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The icon view: a grid of pictures with their names under them, a view of
-// the Finder's own (P4.0b). The grid is filemanager-2's: columns 160 points
-// apart, rows 85.
+// the Finder's own (docs/desktop/shell.md §5.4). The grid is filemanager-2's:
+// columns 160 points apart, rows 85.
 //
 // **Unverified** (no reference shows them): how a selected icon looks (a
 // grey ground behind the picture, the name white on blue), dragging out a

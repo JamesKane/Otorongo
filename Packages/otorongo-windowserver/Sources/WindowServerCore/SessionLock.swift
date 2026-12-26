@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// ext-session-lock-v1 (PHASE2 P2.7): the security boundary of the session.
-// From the moment a lock client locks until it unlocks, nothing of the
-// desktop is shown and nothing of it is reachable: each display shows the
-// lock client's surface for it, or the lock colour, and the pointer and the
+// ext-session-lock-v1 (docs/desktop/windowserver.md §8): the security boundary
+// of the session. From the moment a lock client locks until it unlocks, nothing
+// of the desktop is shown and nothing of it is reachable: each display shows
+// the lock client's surface for it, or the lock colour, and the pointer and the
 // keys go to lock surfaces alone. Offered only on the privileged socket.
 //
 // From ADE (e329b0c2^/381a0bc4, undertow SessionLock.swift), relicensed

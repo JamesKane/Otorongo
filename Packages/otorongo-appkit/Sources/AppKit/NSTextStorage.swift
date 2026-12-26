@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTextStorage (PHASE5 T1): the attributed string the text system edits,
+// NSTextStorage (docs/frameworks/appkit-text.md §2): the attributed string the text system edits,
 // and the one that tells its layout managers what changed.
 //
 // It keeps the characters and runs in the stock `NSMutableAttributedString`
 // (the superclass), which is why every reader works unchanged. What a
 // subclass of the stock class must not rely on is that its derived mutators
 // (`append`, `insert`, `deleteCharacters`, `addAttribute`, ...) call the
-// primitives: on this Foundation they don't (spike P5.0a). So every mutator is
+// primitives: on this Foundation they don't (docs/frameworks/text.md §7). So every mutator is
 // overridden here, does its change through `super`, and reports it once.
 //
 // Editing is bracketed: a change is "edited" (what kind, which range, how
@@ -64,7 +64,7 @@ open class NSTextStorage: NSMutableAttributedString {
     public override init(string str: String) { super.init(string: str) }
     /// Not the stock `init(string:attributes:)`: with an `NSDate`-based value
     /// it stores something that a later `addAttribute` over part of the text
-    /// does not replace (spike P5.0a, "what the limit is"). `setAttributes`
+    /// does not replace (docs/frameworks/text.md §7). `setAttributes`
     /// stores it properly.
     public override init(string str: String, attributes attrs: [NSAttributedString.Key: Any]?) {
         super.init(string: str)
@@ -225,7 +225,7 @@ open class NSTextStorage: NSMutableAttributedString {
     // returns the object itself. These rebuild the dictionaries from the
     // per-key reader, so `storage.attributes(at: 0)[.font] as? NSFont` works
     // as on a Mac. A stock `NSAttributedString` can't be fixed this way: see
-    // the spike report (P5.0a, "what the limit is").
+    // docs/frameworks/text.md §7.
     open override func attributes(at location: Int, effectiveRange range: NSRangePointer?) -> [NSAttributedString.Key: Any] {
         var eff = NSRange()
         let raw = unsafe super.attributes(at: location, effectiveRange: &eff)

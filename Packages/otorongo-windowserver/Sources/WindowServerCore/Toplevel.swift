@@ -2,7 +2,8 @@
 //
 // One xdg toplevel: a window. From ADE (e329b0c2^/381a0bc4, undertow
 // Compositor.swift's `Toplevel`), relicensed BSD-2-Clause by the owner,
-// without islands, shoals, jails or the foreign-toplevel handle (P2.8).
+// without islands, shoals, jails or the foreign-toplevel handle
+// (docs/desktop/windowserver.md §4.2).
 //
 // Its position is the layout position of its **window geometry** (the
 // part of the surface that is the window, without client-drawn shadows).

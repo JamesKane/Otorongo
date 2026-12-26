@@ -1,6 +1,6 @@
 // swift-tools-version:6.0
 // SPDX-License-Identifier: BSD-2-Clause
-// PHASE1 P1.10: a throwaway measuring tool for the system-font choice.
+// A measuring tool for the system-font choice (docs/frameworks/text.md §10.3).
 import PackageDescription
 
 let package = Package(

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Finder's model (PHASE4 S5.6), over folders the tests make.
+// The Finder's model (docs/desktop/shell.md §5), over folders the tests make.
 
 import Foundation
 import Testing
@@ -197,7 +197,8 @@ final class Folder {
         #expect(!again.contains { $0.path == disk.path.appending("home") })
     }
 
-    /// ADR-0008: the Applications of the top of the disk are /usr/local/Applications, with no link at /.
+    /// docs/dev/packaging.md §5: the Applications of the top of the disk are
+    /// /usr/local/Applications, with no link at /.
     @Test func theTopOfTheDiskShowsUsrLocalApplicationsAsApplications() throws {
         let disk = Folder()
         for name in ["Library", "System", "etc", "usr/local/Applications"] { disk.directory(name) }

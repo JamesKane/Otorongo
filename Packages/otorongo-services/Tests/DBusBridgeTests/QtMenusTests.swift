@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Qt menus through the bridge (PHASE4 S7.Q): the translation alone, with
+// Qt menus through the bridge (docs/desktop/foreign-apps.md §3.3): the translation alone, with
 // hostile input; then a fake Qt application exporting com.canonical.dbusmenu
 // over real D-Bus bytes, read into a MenuProvider and driven back; and the
 // Registrar that tells Qt a global menu exists.

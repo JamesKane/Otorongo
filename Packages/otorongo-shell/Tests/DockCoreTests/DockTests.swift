@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the Dock shows and does (PHASE4 S3.6), with stand-ins for `lsd` and
-// the WindowServer.
+// What the Dock shows and does (docs/desktop/shell.md §4), with stand-ins for
+// `lsd` and the WindowServer.
 
 import Testing
 import FinderCore

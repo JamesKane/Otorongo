@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSSearchField (PHASE4 S5.6), from Apple's public documentation: a text
+// NSSearchField (docs/frameworks/appkit-controls.md §2), from Apple's public documentation: a text
 // field with round ends (`searchfield`, measured on filemanager-2) that
 // sends its action as what is typed changes. Jaguar's has no magnifier.
 //

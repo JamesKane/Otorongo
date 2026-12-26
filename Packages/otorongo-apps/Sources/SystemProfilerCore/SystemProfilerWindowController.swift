@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// System Profiler's window (backlog D42): two tabs, "System Profile" and
+// System Profiler's window (docs/desktop/applications.md §6.1): two tabs, "System Profile" and
 // "Devices and Volumes", each an outline of facts with their values beside
 // them, as Jaguar's Apple System Profiler shows them. There is no reference
 // screenshot of it (refcheck/systemprofiler-composed.md): it is composed from

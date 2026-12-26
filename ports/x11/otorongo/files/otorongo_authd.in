@@ -8,7 +8,7 @@
 # auth-helper: the root process that answers the login window's and the lock screen's PAM conversation (they run as the
 # session user, who cannot read the password database). It listens on a Unix socket that every local user may open, runs
 # each conversation in a child process with a time limit, answers only the PAM service "otorongo", delays every refusal
-# and logs it to syslog. See docs/AUTH-HELPER.md.
+# and logs it to syslog. See docs/desktop/session.md §4.
 #
 # otorongo_authd_enable (bool): Set to YES to run it.
 #                                         Default: NO

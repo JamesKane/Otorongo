@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSCell, NSActionCell and NSControl (PHASE3 P3.5). A control is a view that
+// NSCell, NSActionCell and NSControl (docs/frameworks/appkit-controls.md §1). A control is a view that
 // owns a cell; the cell holds the value and state and draws, the control
 // takes the events and sends the action. As in Cocoa, the control's value
 // accessors forward to its cell, and controls are flipped.
 //
-// Actions follow Cocoa (checked on a Mac, PHASE3 P3.0b): a control with an
+// Actions follow Cocoa (checked on a Mac, docs/frameworks/overview.md §4.3): a control with an
 // explicit target sends unchecked (a target without the action traps, as
 // Cocoa raises); a control with no target sends up the responder chain.
 

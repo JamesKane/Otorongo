@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// An AppKit window under the real WindowServer (PHASE3 P3.4): AppKit draws
+// An AppKit window under the real WindowServer (docs/frameworks/appkit-windows.md §1.1): AppKit draws
 // the Aqua frame client-side, the WindowServer the shadow; the title bar
 // moves the window, the grow box resizes it, the close light closes it, and
 // typed keys reach the first responder.
@@ -82,7 +82,7 @@ extension Sessions {
         let c = lightCentres[1]
         try s.pointer(["m \(c.x) \(c.y)", "p", "r"])
         #expect(s.line("miniaturized") != nil, "app said: \(s.appLines)")
-        // Minimise hides the window (the Dock comes in Phase 4): the desktop
+        // Minimise hides the window (no Dock runs here): the desktop
         // shows where its content was, a frame later. (A capture ends the
         // session, so there is one look.)
         usleep(50_000)
@@ -204,7 +204,7 @@ extension Sessions {
     }
 
     /// An open menu lies over Jaguar's menu shadow, drawn by the
-    /// WindowServer (PHASE2 P2.10): just below its last row the window's
+    /// WindowServer (docs/desktop/windowserver.md §5.4): just below its last row the window's
     /// white is darkened, well below it is not.
     @Test func anOpenMenuHasTheMenuShadow() throws {
         guard let s = try session() else { return }

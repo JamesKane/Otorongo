@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The menu at the left end of the bar (PHASE4 S2.5), where Jaguar's Apple
-// menu is. Its mark is a placeholder until the owner supplies one (P4.0e).
+// The menu at the left end of the bar (docs/desktop/shell.md §3.2), where Jaguar's Apple
+// menu is. Its mark is Otorongo's, from the theme (docs/desktop/shell.md §3.1).
 // About This Computer, System Preferences, Restart, Shut Down, Lock Screen and Log Out work; the rest are shown
-// disabled (D13). That these are Jaguar's items in Jaguar's order is from memory and
-// ADE's, unverified: no gallery shot shows the menu (its §5 record is S2.9).
+// disabled. That these are Jaguar's items in Jaguar's order is from memory and
+// ADE's, unverified: no gallery shot shows the menu.
 
 @_spi(Otorongo) import AppKit
 
@@ -16,7 +16,7 @@ package enum SystemCommand: String, Sendable {
 package enum SystemMenu {
     /// The application the menu's System Preferences… starts, through lsd as the Dock starts one.
     package nonisolated static let preferencesIdentifier = "com.otorongo.systempreferences"
-    /// System Profiler, which About This Computer's More Info… starts (backlog D42).
+    /// System Profiler, which About This Computer's More Info… starts.
     package nonisolated static let profilerIdentifier = "com.otorongo.systemprofiler"
 
     package static func command(of item: NSMenuItem) -> SystemCommand? {

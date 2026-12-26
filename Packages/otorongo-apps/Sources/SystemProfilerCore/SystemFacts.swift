@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What System Profiler shows (backlog D42), and the parsers that make it from
+// What System Profiler shows (docs/desktop/applications.md §6.1), and the parsers that make it from
 // the system's answers. Jaguar's Apple System Profiler is the model: an
 // outline per tab, "System Profile" (the hardware, the software, the network)
 // and "Devices and Volumes" (the device tree, PCI, disks, mounted volumes).

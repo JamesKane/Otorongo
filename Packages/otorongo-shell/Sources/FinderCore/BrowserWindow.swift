@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A Finder browser window (PHASE4 S5.6, D14): the toolbar, the status bar,
-// and the folder in icon or list view. It goes into folders in place; Back
+// A Finder browser window (docs/desktop/shell.md §5.3): the toolbar, the status
+// bar, and the folder in icon or list view. It goes into folders in place; Back
 // and Forward retrace.
 //
 // The toolbar's item widths are filemanager-2's, measured from its labels'

@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Sheets and drawers (otorongo-window-v1, PHASE5 T3): the WindowServer keeps
-// a window hanging from another where the application said.
+// Sheets and drawers (otorongo-window-v1, docs/desktop/windowserver.md §4.4):
+// the WindowServer keeps a window hanging from another where the application
+// said.
 
 import Testing
 import Foundation

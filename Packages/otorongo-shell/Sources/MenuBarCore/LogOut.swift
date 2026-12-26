@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Asking loginwindow to end the session, over its control socket (PHASE2
-// P2.14), without waiting for it.
+// Asking loginwindow to end the session, over its control socket
+// (docs/desktop/session.md §2.5), without waiting for it.
 
 import Dispatch
 @_spi(Otorongo) import OtoIPC
@@ -32,8 +32,8 @@ package enum LoginWindow {
         call("shutdown", at: path, done: done)
     }
 
-    /// Ask to lock the screen (PHASE6 S3). loginwindow starts the lock with the privileged connection, and says
-    /// ok at once, also when the screen is locked already.
+    /// Ask to lock the screen (docs/desktop/session.md §7.2). loginwindow starts the lock with the privileged
+    /// connection, and says ok at once, also when the screen is locked already.
     package static func lock(at path: String = controlPath, done: @escaping @Sendable (String?) -> Void) {
         call("lock", at: path, done: done)
     }

@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Xcursor files, written and read as bytes (S6, the foreign-app theme).
+// Xcursor files, written and read as bytes, for the foreign-app theme
+// (docs/desktop/foreign-apps.md §5).
 //
 // The format, as the freedesktop cursor documentation gives it: a 16-byte
 // header (magic "Xcur", header size, version, number of TOC entries), then

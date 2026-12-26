@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What Terminal's inspector shows, as values (PHASE5 carry-over, PHASE6 S5).
+// What Terminal's inspector shows, as values (docs/desktop/applications.md §3.5).
 // Jaguar's Terminal Inspector (Show Info, ⌘I) had a pop-up choosing among
 // Shell, Processes, Emulation, Buffer, Display, Color and Window. Each pane
 // here lists what the engine really knows or can set; what it cannot do is

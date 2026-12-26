@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-barshot: the menu bar as SystemUIServer draws it, with the menus of a
-// 10.2 reference screenshot, written as a PNG for otorongo-refcheck (PHASE4
-// S2.9). A development tool, not part of the product.
+// 10.2 reference screenshot, written as a PNG for otorongo-refcheck
+// (docs/dev/reference-screens.md). A development tool, not part of the product.
 //
 //   oto-barshot empty OUT.png    the Finder's bar, the volume and the clock
 //   oto-barshot full OUT.png     Address Book's bar, its application menu
 //                                open with Preferences… under the pointer
 //   oto-barshot system OUT.png   the system menu open over `empty`'s bar (no
-//                                reference: REFERENCE-SCREENS §5)
+//                                reference: docs/dev/reference-screens.md §5)
 //   oto-barshot about OUT.png    About This Computer, its window alone
 //                                (compare by eye with `aboutgui`)
 //

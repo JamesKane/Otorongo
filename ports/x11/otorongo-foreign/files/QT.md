@@ -2,8 +2,8 @@
 # Qt applications on Otorongo
 
 Nothing is shipped for Qt: a QStyle plugin is future work, and a Qt widget does not get the gel buttons. Stock Qt
-follows as far as it can, by environment. None of this has been run on an Otorongo session yet (see FOREIGN-THEME.md,
-"Qt"):
+follows as far as it can, by environment. None of this has been run on an Otorongo session yet (see foreign-apps.md beside
+this file, §5.6 "Qt"):
 
 - `QT_STYLE_OVERRIDE=Fusion` (or `-style Fusion`) gives a neutral widget style that honours the palette.
 - `QT_QPA_PLATFORMTHEME=gtk3` follows the GTK settings: fonts, icon theme and cursor theme from

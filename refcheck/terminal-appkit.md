@@ -65,4 +65,4 @@ Each lies inside a region the recipe accepts, citing the record whose deviations
 
 ## Deviations (deliberate)
 
-- the text: the reference's Monaco is a 1-bit bitmap font, ours the theme's anti-aliased stand-in (docs/decisions/system-font.md): the five text rows and the left of the prompt row are masked, the cursor block (0x55, 6x14) is compared; the split-pane control above the scroller is not built: masked, 14x14; the title: masked as everywhere; the lights: accepted as aboutgui-appkit accepts them; the window is 503x365 with a 24x80 grid at 6x14, text origin (19,26), as measured
+- the text: the reference's Monaco is a 1-bit bitmap font, ours the theme's anti-aliased stand-in (docs/frameworks/text.md §10): the five text rows and the left of the prompt row are masked, the cursor block (0x55, 6x14) is compared; the split-pane control above the scroller is not built: masked, 14x14; the title: masked as everywhere; the lights: accepted as aboutgui-appkit accepts them; the window is 503x365 with a 24x80 grid at 6x14, text origin (19,26), as measured

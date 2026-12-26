@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Terminal (PHASE5 T5): a shell in a window. Everything it does is in
+// Terminal (docs/desktop/applications.md §3): a shell in a window. Everything it does is in
 // TerminalCore, which its tests run.
 
 import AppKit

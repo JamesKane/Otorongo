@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSToolbar and NSToolbarItem (PHASE4 S5.4), in Apple's shape; what is drawn
+// NSToolbar and NSToolbarItem (docs/frameworks/appkit-windows.md §6), in Apple's shape; what is drawn
 // is Jaguar's (NSToolbarView.swift). A toolbar asks its delegate for its
 // items once it is on a window or its items are read, and not before, so an
 // application may give the window its toolbar before or after the delegate.

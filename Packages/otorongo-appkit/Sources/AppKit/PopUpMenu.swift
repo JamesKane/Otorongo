@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What a pop-up button does with its menu (PHASE3 P3.6): the items, which
-// one is selected, the pull-down variant, and tracking the menu when the
-// button is pressed. `NSPopUpButton` and `NSPopUpButtonCell` (Jaguar:
-// NSButton and NSButtonCell subclasses, P3.5) keep one of these and forward
-// their menu methods to it, so the cell classes stay thin and this part is
-// tested without them.
+// What a pop-up button does with its menu (docs/frameworks/appkit.md §7.6):
+// the items, which one is selected, the pull-down variant, and tracking the
+// menu when the button is pressed. `NSPopUpButton` and `NSPopUpButtonCell`
+// (Jaguar: NSButton and NSButtonCell subclasses,
+// docs/frameworks/appkit-controls.md §2) keep one of these and forward their
+// menu methods to it, so the cell classes stay thin and this part is tested
+// without them.
 //
 // Jaguar's rules, from Apple's documentation: a pop-up list shows the
 // selected item's title and opens with that item over the button, checked;

@@ -26,7 +26,7 @@ struct wl_resource;
  * D-Bus (the com.canonical.dbusmenu interface). This file is Otorongo's
  * own, written from the facts of that interface (names, order, versions
  * and argument types, read from the wl_interface tables compiled into the
- * installed Qt libraries) as ADR-0002's amendment of 2026-11-30 allows;
+ * installed Qt libraries) as docs/dev/engineering.md §2.2 allows;
  * none of KDE's description or comments is in it, and that description
  * isn't vendored. The interface names below are the wire; the file's own
  * name is ours.

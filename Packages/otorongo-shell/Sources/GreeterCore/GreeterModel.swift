@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The login window's behaviour (PHASE6 S3), from the references `login-1` to
+// The login window's behaviour (docs/desktop/session.md §3), from the references `login-1` to
 // `login-3`: a list of people to choose from (or one, shown alone), then that
 // person's name and a password field, then "Logging In...". A wrong password
 // shakes the panel and clears the field; the Restart and Shut Down buttons

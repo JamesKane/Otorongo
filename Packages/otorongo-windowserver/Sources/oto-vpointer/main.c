@@ -1,8 +1,8 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * A WindowServer test client (PHASE2 P2.13). From ADE's desktop/abyss/tests/vpointer.c
- * (AbyssBSD; relicensed BSD-2-Clause by the owner, 2026-11-27). Not part of
- * the product.
+ * A WindowServer test client (docs/desktop/windowserver.md §13.4). From ADE's
+ * desktop/abyss/tests/vpointer.c (AbyssBSD; relicensed BSD-2-Clause by the
+ * owner, 2026-11-27). Not part of the product.
  */
 // vpointer — a wlr-virtual-pointer test client for driving synthetic input.
 //

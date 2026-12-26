@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Line break opportunities, after Unicode's UAX #14 (PHASE5 T1, P5.0g).
+// Line break opportunities, after Unicode's UAX #14 (docs/frameworks/text.md §5.1).
 //
 // A pragmatic subset, not the whole algorithm: it assigns each scalar to a
 // class from its general category and a few explicit ranges, then applies the

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The clock and volume helpers (PHASE4 S2.6), the volume with a stand-in
-// for the mixer, and the loop that serves one to the bar.
+// The clock and volume helpers (docs/desktop/shell.md §3.7), the volume with a
+// stand-in for the mixer, and the loop that serves one to the bar.
 
 import Testing
 import Dispatch

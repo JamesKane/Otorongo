@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The notification service and its banner, as the bridge holds them
-// (PHASE4 S7.N). The banner (a shell process) connects to the bridge's own
+// (docs/desktop/foreign-apps.md §3.5). The banner (a shell process) connects to the bridge's own
 // service name and says hello (NotificationWire); the bridge then tells it
 // of every notification and what ends it. **The bridge never waits for it:**
 // the connection is non-blocking, and a banner that doesn't take a message

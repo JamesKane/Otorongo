@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A volume that hangs must not stop the Finder (PHASE4 S5.6): the volumes are
-// asked about off the main thread, and only there.
+// A volume that hangs must not stop the Finder (docs/desktop/shell.md §5.11):
+// the volumes are asked about off the main thread, and only there.
 
 import Foundation
 import Testing

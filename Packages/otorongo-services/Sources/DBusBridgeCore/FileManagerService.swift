@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `org.freedesktop.FileManager1` (PHASE4 S7): "show this in the file
+// `org.freedesktop.FileManager1` (docs/desktop/foreign-apps.md §3.7): "show this in the file
 // manager", which an application asks for as "Show in Folder". The file
 // manager here is the Finder.
 //

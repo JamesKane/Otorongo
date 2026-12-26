@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The banner's window and what it does with what the bridge says (PHASE4
-// S7.N): a layer surface at the top right, under the menu bar, that never
-// takes the keyboard and takes the pointer on the cards only. The bridge
-// owns every notification's life (its clock, its signals); this shows what it
-// is told, and says what the person did. It stays hidden while there is
-// nothing to show.
+// The banner's window and what it does with what the bridge says
+// (docs/desktop/shell.md §1.1): a layer surface at the top right, under the
+// menu bar, that never takes the keyboard and takes the pointer on the cards
+// only. The bridge owns every notification's life (its clock, its signals);
+// this shows what it is told, and says what the person did. It stays hidden
+// while there is nothing to show.
 
 @_spi(Otorongo) import AppKit
 import WaylandClient

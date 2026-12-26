@@ -1,8 +1,8 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# The benches' 2-sigma gate (PHASE4 §11, S2.8; the owner, 2026-11-30: "gate
-# tests like this on being 2 standard deviations off typical prior runs").
+# The benches' 2-sigma gate (docs/desktop/windowserver.md §3.4): a figure is
+# gated on being 2 standard deviations off this host's typical prior runs.
 # Sourced by the bench scripts. The absolute limits stay beside it.
 #
 # Each host keeps its own history, bench/<host>-history.txt (not committed,

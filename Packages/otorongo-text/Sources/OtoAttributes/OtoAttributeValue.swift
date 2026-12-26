@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The base class of AppKit's attribute values: NSFont, NSColor,
-// NSParagraphStyle, NSShadow, NSTextAttachment and the like (spike P5.0a,
-// ADR-0003's amendment of 2026-12-02).
+// NSParagraphStyle, NSShadow, NSTextAttachment and the like
+// (docs/frameworks/text.md §7).
 //
 // Why a base class at all. The toolchain's `NSAttributedString` keeps its
 // runs in a CoreFoundation array and compares neighbouring runs' attribute
@@ -10,14 +10,13 @@
 // for halts the process there (an illegal instruction) when two *different*
 // instances meet, equal or not, on both Linux 6.3 and FreeBSD 6.4. A Swift
 // class whose base is `NSDate` has a CoreFoundation type, and the stock
-// array then honours its `isEqual` and `hash` (spike probes `datebase` and
-// `datebasen`). So these values derive from an `NSDate` that is never used
-// as a date.
+// array then honours its `isEqual` and `hash`. So these values derive from
+// an `NSDate` that is never used as a date.
 //
 // What shows: `NSFont is NSDate` is true, and a font answers `timeIntervalSince…`.
 // Nothing here is API. An application's own value class has no such base and
-// still crashes the run array when two instances meet; the spike report
-// records that limit.
+// still crashes the run array when two instances meet;
+// docs/frameworks/text.md §7 records that limit.
 //
 // A subclass must restate the two `required` initialisers NSDate has (Swift
 // requires it of any subclass with a designated initialiser of its own):

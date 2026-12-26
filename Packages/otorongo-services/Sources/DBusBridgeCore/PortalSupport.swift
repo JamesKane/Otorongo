@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the portals share (PHASE4 S7): the limits on what an application may
+// What the portals share (docs/desktop/foreign-apps.md §3.6): the limits on what an application may
 // send, reading arguments as bytes, URIs, and the answers every object
 // gives alike. Pure: nothing here touches a socket.
 

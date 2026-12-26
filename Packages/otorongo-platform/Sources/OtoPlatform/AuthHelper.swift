@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The privileged authentication helper's protocol and its client (docs/AUTH-HELPER.md).
+// The privileged authentication helper's protocol and its client (docs/desktop/session.md §4).
 //
 // The login window and the lock screen run as the session user, and on FreeBSD that user cannot read master.passwd,
 // so PAM's `pam_unix` refuses everybody there. `otorongo-auth-helper` (a root daemon started by rc) answers the PAM

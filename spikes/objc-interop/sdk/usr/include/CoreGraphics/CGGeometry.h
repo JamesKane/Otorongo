@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: BSD-2-Clause
-// Clean-room minimal Quartz geometry types (spike). Layout per the public ABI.
+// Clean-room minimal Quartz geometry types (experiment). Layout per the public ABI.
 #ifndef OTO_SPIKE_CGGEOMETRY_H
 #define OTO_SPIKE_CGGEOMETRY_H
 typedef double CGFloat;

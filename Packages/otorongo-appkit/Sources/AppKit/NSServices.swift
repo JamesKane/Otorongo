@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Services (PHASE5 T6): the Services menu, the requestor side and the
+// Services (docs/frameworks/appkit-exchange.md §3): the Services menu, the requestor side and the
 // provider side.
 //
 // **Registry.** What applications provide is what their `Info.plist` says
@@ -24,7 +24,7 @@
 // **Providing.** `NSApp.servicesProvider` is an object that conforms to
 // `NSServicesProviding`: Cocoa finds a method by the service's `NSMessage`
 // through the Objective-C runtime, which Swift on FreeBSD and Linux has not,
-// so the object is asked for the message instead (ADR-0003).
+// so the object is asked for the message instead (docs/frameworks/overview.md §6).
 
 @_spi(Otorongo) internal import OtoIPC
 @_spi(Otorongo) internal import OtoPlatform

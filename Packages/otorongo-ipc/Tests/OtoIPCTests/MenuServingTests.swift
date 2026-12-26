@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// MenuWire under strain (PHASE4 S1.4): menus bigger than a record, checked
+// MenuWire under strain (docs/desktop/services.md §4.1.4): menus bigger than a record, checked
 // and mixed items, peers that stall or lie, and the client call that does not
 // block its caller. Everything runs over socket pairs, so nothing here needs
 // a service name.
@@ -111,7 +111,7 @@ private func exchange(_ service: MenuService, _ method: String) throws -> Msg {
 
     /// A reply of the right bytes and length is still refused unless nothing
     /// can change it or keep its reader waiting: no fallback to a file
-    /// (PHASE4 S2.1).
+    /// (docs/desktop/services.md §3.3).
     @Test func onlySealedMemoryIsReadAsAPayload() throws {
         let body = try Msg().pack()
         func refused(_ fd: Int32) throws {

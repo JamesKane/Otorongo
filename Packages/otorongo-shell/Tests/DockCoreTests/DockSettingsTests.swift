@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What Dock preferences chose, and how the Dock follows it (PHASE6 S2, checklist row 5): the settings
+// What Dock preferences chose, and how the Dock follows it (docs/desktop/shell.md §4.10): the settings
 // read from the defaults and from the line the pane posts, the Dock at the left and right of the display,
 // sizes, magnification and the choice of minimise effect.
 

@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * AppKit's enumerations and option sets, in C (ADR-0003, Phase 0
- * amendment): `@objcMembers` silently drops members whose types are Swift
+ * AppKit's enumerations and option sets, in C (docs/frameworks/overview.md §6):
+ * `@objcMembers` silently drops members whose types are Swift
  * option sets, so every enum or option set that crosses AppKit's API is
  * declared here, in the form Swift's importer turns into an enum or an
  * `OptionSet`. The values are those Apple documents for each constant;
@@ -268,7 +268,7 @@ OTO_ENUM(long, NSWindowOrderingMode) {
     NSWindowOut = 0,
 };
 
-/* ---- Controls (P3.5) ---- */
+/* ---- Controls (docs/frameworks/appkit-controls.md §1) ---- */
 
 /* NSButton.ButtonType */
 OTO_ENUM(unsigned long, NSButtonType) {
@@ -407,10 +407,10 @@ static const NSTextMovement NSTextMovementTab = 0x11;
 static const NSTextMovement NSTextMovementBacktab = 0x12;
 static const NSTextMovement NSTextMovementCancel = 0x17;
 
-/* ---- Drawing (PHASE4 S1.3) ---- */
+/* ---- Drawing (docs/frameworks/appkit-windows.md §8) ---- */
 #include "CAppKitDrawing.h"
 
-/* ---- Text (PHASE5 T1) ---- */
+/* ---- Text (docs/frameworks/appkit-text.md) ---- */
 #include "CAppKitText.h"
 
 #endif /* OTO_CAPPKIT_H */

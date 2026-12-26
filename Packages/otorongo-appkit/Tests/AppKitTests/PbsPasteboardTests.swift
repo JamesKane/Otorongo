@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `NSPasteboard` through `pbs` (PHASE4 S4.2), against a stand-in that speaks
+// `NSPasteboard` through `pbs` (docs/desktop/services.md §4.2), against a stand-in that speaks
 // the messages: what the app sends, and what it does with what it is told.
 
 import Foundation

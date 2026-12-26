@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // An application's menus, as MenuWire describes them, mirrored into NSMenus
-// for MenuTracker to show (PHASE4 S2.3): the inverse of AppKit's
+// for MenuTracker to show (docs/desktop/shell.md §3.4): the inverse of AppKit's
 // MenuExport. Items have no action; each carries its verb, which the bar
 // sends back to the application. The mirrors don't auto-enable: enablement
 // and marks are what the application last said.

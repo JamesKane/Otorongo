@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// oto-greeter (PHASE6 S3): the login window. `loginwindow` runs it before a
-// session exists and reads one line from its standard output:
+// oto-greeter (docs/desktop/session.md §3): the login window. `loginwindow` runs it
+// before a session exists and reads one line from its standard output:
 //
 //   session NAME      the person who logged in (PAM accepted the password)
 //   restart | shutdown

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Which title's menu is open, and how the pointer and keys move between
-// titles (PHASE4 S2.3), with menus drawn offscreen.
+// titles (docs/desktop/shell.md §3.5), with menus drawn offscreen.
 
 import Testing
 import Foundation

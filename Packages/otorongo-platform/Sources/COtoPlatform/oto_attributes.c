@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * Carrying a file's attributes and access list to a copy of it (PHASE4 S5.6,
+ * Carrying a file's attributes and access list to a copy of it (docs/desktop/shell.md §5.7,
  * for a move between volumes). See oto_platform.h.
  */
 #define _GNU_SOURCE

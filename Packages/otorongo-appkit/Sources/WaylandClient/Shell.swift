@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The `otorongo-shell-v1` client (PHASE4 S2.3): which application is in
+// The `otorongo-shell-v1` client (docs/desktop/shell.md §2.2): which application is in
 // front, what applications and windows there are, and the requests the menu
 // bar and the Dock make of them. Only a shell process's privileged
 // connection is offered it (`Display.bindShell`). New for Otorongo.

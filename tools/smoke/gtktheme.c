@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * Otorongo smoke (PHASE6 checklist row 13): a stock GTK 3 window with a button and a label, to see which theme it
+ * Otorongo smoke (docs/overview/roadmap.md §1.1, row 13): a stock GTK 3 window with a button and a label, to see which theme it
  * wears. Prints `theme=NAME icons=NAME cursor=NAME`, then `ready`, and quits by itself after the seconds in
  * argv[1] (default 6). Exit 77 when there is no GTK 3 runtime or no display.
  */

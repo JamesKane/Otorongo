@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The portals (PHASE4 S7): Settings, OpenURI, FileManager1, the Request
+// The portals (docs/desktop/foreign-apps.md §3.6, §3.7): Settings, OpenURI, FileManager1, the Request
 // objects, and what a hostile application can do to them. The backend is a
 // fake that records what it was asked and answers when the test says.
 

@@ -2,11 +2,11 @@
 
 # refcheck: what Process Listing has beyond its three references
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); the three views themselves
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); the three views themselves
   are PASS in [activitymonitor-tasks-1.md](activitymonitor-tasks-1.md),
   [-2](activitymonitor-tasks-2.md), [-3](activitymonitor-tasks-3.md)
 - Date: 2026-12-17
-- Code: `Packages/otorongo-apps/Sources/ActivityMonitorCore/` (PHASE5 T7, P5.0d, P5.0i)
+- Code: `Packages/otorongo-apps/Sources/ActivityMonitorCore/` (docs/desktop/applications.md §5)
 
 ## Sources looked for
 

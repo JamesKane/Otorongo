@@ -1,7 +1,7 @@
 # refcheck
 
 Every screen Otorongo draws is compared with its Mac OS X 10.2 reference
-before it is done ([docs/REFERENCE-SCREENS.md](../docs/REFERENCE-SCREENS.md)).
+before it is done ([docs/dev/reference-screens.md](../docs/dev/reference-screens.md)).
 This directory holds that process's records and inputs. The reference images
 themselves live outside the repo, in `~/.cache/otorongo/reference/macosx102/`
 (`tools/fetch-references.sh`).
@@ -11,7 +11,7 @@ themselves live outside the repo, in `~/.cache/otorongo/reference/macosx102/`
 | `references.tsv` | The fetched references: ID, URL, SHA-256, size, date |
 | `SURVEY-NOTES.md` | Measurements and crop rectangles read from the references |
 | `TOLERANCES.md` | The bars a render is judged against |
-| `scenes/<ref-id>.plist` | Scene recipes: whole screens put together from parts (PHASE1 P1.17) |
+| `scenes/<ref-id>.plist` | Scene recipes: whole screens put together from parts (docs/dev/reference-screens.md §2) |
 | `<name>.md` | One record per verified part or screen (`otorongo-refcheck record`) |
 | `out/` | Renders, difference images and reports (git-ignored) |
 

@@ -1,11 +1,11 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * gtk_shell1 (PHASE4 S6.2): GTK's way to learn whether the desktop shows its
- * menus, and to say where a window's menus are on D-Bus. Our own protocol
- * file (Protocols/gtk-shell1.xml, ADR-0002's amendment of 2026-11-30). The
- * wire side only; the policy is Swift's, through the hooks (GtkShell.swift).
- * C for the same reason as the rest of this target: libwayland's
- * implementation tables and destroy listeners.
+ * gtk_shell1 (docs/desktop/foreign-apps.md §2.3): GTK's way to learn whether
+ * the desktop shows its menus, and to say where a window's menus are on D-Bus.
+ * Our own protocol file (Protocols/gtk-shell1.xml,
+ * docs/dev/engineering.md §2.2). The wire side only; the policy is Swift's,
+ * through the hooks (GtkShell.swift). C for the same reason as the rest of this
+ * target: libwayland's implementation tables and destroy listeners.
  *
  * One record per gtk_surface1. It forgets its wl_surface when either goes
  * (the surface, or the object by `release`, destroy or the client leaving),

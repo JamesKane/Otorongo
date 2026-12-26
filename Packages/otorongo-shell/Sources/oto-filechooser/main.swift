@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// oto-filechooser (PHASE5 T3): the Open or Save panel that the FileChooser
-// portal shows for a foreign application. dbus-bridge runs it with the
-// request on the command line and reads its standard output (see
+// oto-filechooser (docs/desktop/shell.md §1.2): the Open or Save panel that the
+// FileChooser portal shows for a foreign application. dbus-bridge runs it with
+// the request on the command line and reads its standard output (see
 // FileChooserCore). It is an application like any other: its panel is a
 // window of its own, with the Aqua frame.
 

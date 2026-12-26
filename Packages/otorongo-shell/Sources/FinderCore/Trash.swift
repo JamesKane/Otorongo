@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Trash (PHASE4 D12, **Proposed**). The person's Trash **is** the
+// The Trash (docs/desktop/shell.md §5.8). The person's Trash **is** the
 // freedesktop home trash, `$XDG_DATA_HOME/Trash`, as the specification
 // lays it out (`files/` and, for each, `info/<name>.trashinfo`), so what a
 // GTK application throws away is in the Finder's Trash, and the other way

@@ -2,10 +2,10 @@
 
 # refcheck: the foreign-app theme (GTK, icons, cursors)
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels of the *GTK rendering* were judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels of the *GTK rendering* were judged
 - Date: 2026-12-17
 - Code: `tools/foreign/` (CSS, manifest, scripts), `Packages/otorongo-devtools/Sources/otorongo-foreign`,
-  `Packages/otorongo-appearance/Sources/ForeignTheme` (PHASE6 S6)
+  `Packages/otorongo-appearance/Sources/ForeignTheme` (docs/desktop/foreign-apps.md §5)
 
 ## Sources looked for
 

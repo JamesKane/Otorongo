@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A Qt application under XWayland (PHASE6 P6.0d): no KDE integration, so no
+// A Qt application under XWayland (docs/desktop/foreign-apps.md §4): no KDE integration, so no
 // surface is ever named. It registers its dbusmenu with
 // `com.canonical.AppMenu.Registrar` by its X11 window id, and the WindowServer
 // says (`x11`) which of its windows has which X11 id and whose it claims to

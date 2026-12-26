@@ -1,10 +1,10 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * org_kde_kwin_appmenu_manager (PHASE4 S7.Q): how a Qt application with
- * KDE's platform integration says where a window's menu bar is on D-Bus.
- * Our own protocol file (Protocols/org-kde-appmenu.xml, ADR-0002's amendment
- * of 2026-11-30). The wire side only; the policy is Swift's, through the
- * hooks (KdeAppMenu.swift).
+ * org_kde_kwin_appmenu_manager (docs/desktop/foreign-apps.md §2.4): how a Qt
+ * application with KDE's platform integration says where a window's menu bar is
+ * on D-Bus. Our own protocol file (Protocols/org-kde-appmenu.xml,
+ * docs/dev/engineering.md §2.2). The wire side only; the policy is Swift's,
+ * through the hooks (KdeAppMenu.swift).
  *
  * Unlike gtk_shell1 this interface has no capabilities event, so the only
  * way to say "no global menu here" is to have no global: it is created

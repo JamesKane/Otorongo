@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What views are asked to draw, and scrolling (PHASE4 S5.1, S5.2).
+// What views are asked to draw, and scrolling (docs/frameworks/appkit-windows.md §7.2,
+// docs/frameworks/appkit-controls.md §3).
 
 import Testing
 @_spi(Otorongo) @testable import AppKit

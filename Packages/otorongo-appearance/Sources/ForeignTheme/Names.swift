@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // What the foreign theme calls things: the cursor names X and GTK ask for,
-// the asset manifest, and the icon names (S6).
+// the asset manifest, and the icon names (docs/desktop/foreign-apps.md §5).
 
 /// The cursors the theme draws (`cursor.<css-name>` in icons/cursors.dl), and
 /// the other names toolkits ask for the same shape under. The first column is

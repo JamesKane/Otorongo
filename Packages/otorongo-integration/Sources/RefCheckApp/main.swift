@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// RefCheckApp: real AppKit windows for the live reference checks of PHASE3
-// P3.10. `otorongo-refcheck` runs it through `oto-livescene --app`, which
+// RefCheckApp: real AppKit windows for the live reference checks
+// (docs/dev/build-and-test.md §6). `otorongo-refcheck` runs it through `oto-livescene --app`, which
 // places each window at its reference's frame (remembered places) and
 // captures the screen. `--scene <reference id>` picks the screen:
 //
@@ -11,22 +11,22 @@
 //   appearance-1  radio buttons, a separator NSBox and an NSPopUpButton
 //   openfile      Cancel and a disabled Open push button, a focused text field
 //                 (its halo is the Open panel's own, `focusring.outside`,
-//                 NSOpenPanel's in Phase 5: not judged here)
+//                 NSOpenPanel's: not judged here)
 //   keyboard-1    a focused text field with its text selected, on a tab pane
 //   font-1        a text field
 //   display-1     checkboxes on a tab pane
 //   power-1       a ticked slider, a checkbox and a push button on a tab pane
 //   toolbar       menu-1's toolbar: System Preferences, its items stand-ins
-//                 (icons and labels aren't judged: PHASE4 S5.4)
+//                 (icons and labels aren't judged: docs/frameworks/appkit-windows.md §6)
 //   scroll-v      an NSScrollView whose vertical bar is filemanager-2's
 //   scroll-h      one whose horizontal bar is openfile's
-//                 (only the bar is judged: PHASE4 S5.2)
+//                 (only the bar is judged: docs/frameworks/appkit-controls.md §3)
 //
 // Rectangles are the references' own (canvas pixels, top-left origin), as in
-// the Phase 1 scene recipes, so a control lands exactly on its reference
-// crop. Where a reference's window has a background AppKit does not make yet
-// (a tab pane: NSTabView is Phase 5; the Open panel's dialog pinstripe), a
-// stand-in view draws that Appearance part, as the Phase 1 recipe did.
+// the scene recipes, so a control lands exactly on its reference crop.
+// Where a reference's window has a background this program does not build
+// from AppKit (a tab pane; the Open panel's dialog pinstripe), a stand-in
+// view draws that Appearance part, as the scene recipe does.
 
 import Foundation
 @_spi(Otorongo) import AppKit

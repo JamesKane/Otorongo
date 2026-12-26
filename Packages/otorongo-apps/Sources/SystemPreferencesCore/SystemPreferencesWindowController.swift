@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The System Preferences window (PHASE6 S1): a toolbar with Show All and the
+// The System Preferences window (docs/desktop/applications.md §7.1): a toolbar with Show All and the
 // panes the user keeps there, over either the Show All view or one pane. The
 // window is 595 wide; a pane's own height decides the window's.
 

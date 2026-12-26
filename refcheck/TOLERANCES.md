@@ -1,7 +1,7 @@
 # refcheck tolerances
 
 These are the bars `otorongo-refcheck` judges a render against
-([REFERENCE-SCREENS §2](../docs/REFERENCE-SCREENS.md) step 4). They are
+([docs/dev/reference-screens.md §2](../docs/dev/reference-screens.md), step 4). They are
 defaults in `RefCheckCore.Tolerances`; change them here and there
 together, and say why.
 

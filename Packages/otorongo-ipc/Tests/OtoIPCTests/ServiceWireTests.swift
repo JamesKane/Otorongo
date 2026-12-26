@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Services on the wire (PHASE5 T6): the request and reply a provider is
+// Services on the wire (docs/frameworks/appkit-exchange.md §3): the request and reply a provider is
 // asked over, the list `lsd` gives, and a request served over a socket pair.
 
 import Testing

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The bar as drawn, and the pointer on it (PHASE4 S2.5).
+// The bar as drawn, and the pointer on it (docs/desktop/shell.md §3.1).
 
 @_spi(Otorongo) import AppKit
 @_spi(Otorongo) import Appearance

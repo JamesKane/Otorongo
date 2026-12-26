@@ -2,9 +2,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 import PackageDescription
 
-// The session's services (ARCHITECTURE §6.1). Phase 3 brings the first:
-// `bootstrapd`, the name service, and `otomenu`, which reads any
-// application's menus over MenuWire.
+// The session's services (docs/overview/architecture.md §6.1,
+// docs/desktop/services.md §4), with `bootstrapd`, the name service, and
+// `otomenu`, which reads any application's menus over MenuWire.
 let package = Package(
     name: "otorongo-services",
     products: [
@@ -29,7 +29,7 @@ let package = Package(
         .package(path: "../otorongo-ipc"),
     ],
     targets: [
-        // `settings-helper`'s plans, policy and handler (PHASE6 S1): bytes in, a decision out.
+        // `settings-helper`'s plans, policy and handler (docs/desktop/session.md §9): bytes in, a decision out.
         .target(name: "SettingsHelperCore", dependencies: [.product(name: "OtoIPC", package: "otorongo-ipc")],
                 swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
         .testTarget(name: "SettingsHelperTests", dependencies: ["SettingsHelperCore", .product(name: "OtoIPC", package: "otorongo-ipc")]),
@@ -38,7 +38,7 @@ let package = Package(
             .product(name: "OtoPlatform", package: "otorongo-platform"),
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
-        // `auth-helper`'s decisions (docs/AUTH-HELPER.md): bytes in, a decision out; the daemon is the executable.
+        // `auth-helper`'s decisions (docs/desktop/session.md §4): bytes in, a decision out; the daemon is the executable.
         .target(name: "AuthHelperCore", dependencies: [.product(name: "OtoPlatform", package: "otorongo-platform")],
                 swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
         .testTarget(name: "AuthHelperTests", dependencies: ["AuthHelperCore", .product(name: "OtoPlatform", package: "otorongo-platform")]),
@@ -47,12 +47,12 @@ let package = Package(
             .product(name: "OtoPlatform", package: "otorongo-platform"),
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
-        // The D-Bus wire format and nothing else (PHASE4 S6.1), for the
-        // `dbus-bridge` to come: a codec, never a bus (ADR-0005).
+        // The D-Bus wire format and nothing else (docs/desktop/foreign-apps.md §3.1), for the
+        // `dbus-bridge`: a codec, never a bus (docs/overview/architecture.md §8.5).
         .target(name: "DBusWire",
                 swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
         .testTarget(name: "DBusWireTests", dependencies: ["DBusWire"]),
-        // `dbus-bridge` (PHASE4 S6.2): an application's session "bus", which
+        // `dbus-bridge` (docs/desktop/foreign-apps.md §3): an application's session "bus", which
         // answers only for what Otorongo implements, and serves GTK windows'
         // menus as MenuWire.
         .target(name: "DBusBridgeCore", dependencies: [
@@ -70,7 +70,7 @@ let package = Package(
             .product(name: "OtoPlatform", package: "otorongo-platform"),
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ]),
-        // What can be launched and how (PHASE4 S3): `lsd` is built on it.
+        // What can be launched and how (docs/desktop/services.md §4.4): `lsd` is built on it.
         .target(name: "LaunchServicesCore", dependencies: [
             .product(name: "OtoPlatform", package: "otorongo-platform"),
             .product(name: "OtoIPC", package: "otorongo-ipc"),
@@ -88,7 +88,7 @@ let package = Package(
             .product(name: "OtoPlatform", package: "otorongo-platform"),
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ]),
-        // The pasteboard service's rules and its transfers (PHASE4 S4.2).
+        // The pasteboard service's rules and its transfers (docs/desktop/services.md §4.2).
         .systemLibrary(name: "CPbsWaylandSys", pkgConfig: "wayland-client"),
         .target(name: "CPasteboardWayland", dependencies: ["CPbsWaylandSys"]),
         .executableTarget(name: "pbs", dependencies: [
@@ -104,7 +104,7 @@ let package = Package(
             "PasteboardCore",
             .product(name: "OtoPlatform", package: "otorongo-platform"),
         ]),
-        // Distributed notifications (PHASE4 S4.3).
+        // Distributed notifications (docs/desktop/services.md §4.3).
         .target(name: "NotifyCore", dependencies: [
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),

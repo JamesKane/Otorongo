@@ -11,7 +11,7 @@ import Foundation
 
 struct Sample { let text: String; let size: CGFloat; let bold: Bool; let ink: Int; let ref: String }
 
-// Ink widths (px) read from the references (docs/decisions/system-font.md §2).
+// Ink widths (px) read from the references (docs/frameworks/text.md §10.2).
 let sans: [Sample] = [
     .init(text: "File", size: 14, bold: false, ink: 21, ref: "empty menu bar"),
     .init(text: "Edit", size: 14, bold: false, ink: 24, ref: "empty"),

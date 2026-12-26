@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// CGContext: Quartz 2D over a private cairo backend (PHASE1 P1.4/P1.5).
+// CGContext: Quartz 2D over a private cairo backend (docs/frameworks/coregraphics.md §1.6, §2).
 //
 // Spaces:
 //  - user space: what the caller draws in; the CTM maps it to base space;

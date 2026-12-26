@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Process Listing window (PHASE5 T7), laid out from the references
+// The Process Listing window (docs/desktop/applications.md §5), laid out from the references
 // `tasks-1` to `-3`: a Find field and a Show pop-up above a list of processes
 // (Name, User, Status, % CPU, % Memory), a count and the sampling interval
 // below it, and "More Info" opening two tabs about the selected process. The

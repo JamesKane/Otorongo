@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// International (PHASE6 S2), laid out from the references `international-1` to
+// International (docs/desktop/applications.md §7.4), laid out from the references `international-1` to
 // `international-5`: the ordered list of languages (and the script's
 // behaviours), the date, time and number formats of a region, and the Input
 // Menu's keyboard layouts. All of it is the user's, kept in the defaults under

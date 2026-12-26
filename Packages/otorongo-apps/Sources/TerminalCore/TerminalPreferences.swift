@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Terminal's preferences as a value (PHASE5 carry-over, PHASE6 S5): what a
+// Terminal's preferences as a value (docs/desktop/applications.md §3.6): what a
 // new window and a new shell are like. Pure: read from and written to a
 // `UserDefaults` (the way the System Preferences panes keep theirs, but
 // without PrefPaneKit, so that TerminalCore stays a kit client and no more),

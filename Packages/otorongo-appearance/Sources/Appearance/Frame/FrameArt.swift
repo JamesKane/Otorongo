@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Aqua window frames, the WindowServer's for foreign windows (PHASE2 P2.9)
-// and AppKit's own (PHASE3 P3.4), drawn through
-// the Appearance parts Phase 1 verified against the 10.2 references, in the
+// Aqua window frames, the WindowServer's for foreign windows (docs/desktop/windowserver.md §5.4)
+// and AppKit's own (docs/frameworks/appkit-windows.md §1.1), drawn through
+// the Appearance parts verified against the 10.2 references, in the
 // order the scene recipes compose a window (refcheck/scenes/aboutgui.plist):
 // `window.titlebar`, then `gadget.close`/`.minimize`/`.zoom` in their
 // 15 × 15 boxes, then `window.title` centred. An inactive window's title bar

@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 checklist row 9, in a real (headless) session: a folder made by another program (a plain mkdir, here in the
+# The acceptance checklist (docs/overview/roadmap.md §1.1), row 9, in a real (headless) session: a folder made by another program (a plain mkdir, here in the
 # shell) appears in an open Finder window without a poll. The Finder polls every 10 s as a fallback
 # (FinderApp.watchInterval); the folder watcher must answer in well under that, so the run counts only a
 # `finder: changed` and a re-read listing within 4 s of the mkdir. With OTO_FINDER_TRACE=1 the Finder says so:

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSBezierPath (PHASE4 S1.3), from Apple's public documentation. Every
+// NSBezierPath (docs/frameworks/appkit-windows.md §8), from Apple's public documentation. Every
 // member below has a documentation page today, except `init()`, which the
 // class page does not list: it is NSObject's initialiser, Swift's spelling
 // of the documented `+bezierPath`. The pages consulted give an

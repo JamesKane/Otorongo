@@ -67,4 +67,4 @@ Each lies inside a region the recipe accepts, citing the record whose deviations
 
 ## Deviations (deliberate)
 
-- the strip right of the alignment buttons (the point field, line spacing, the lock and tab-type buttons) is not built (ruler-lite, PHASE5 T4): masked; the typed text and the caret: the reference's face is Helvetica, ours the theme's interface face (docs/decisions/system-font.md): masked, as in every text scene; the ruler's numerals are bitmaps in the reference and text in ours: masked, 7 boxes; the title: masked as everywhere; the lights: accepted as texteditor-live accepts them
+- the strip right of the alignment buttons (the point field, line spacing, the lock and tab-type buttons) is not built (ruler-lite, docs/desktop/applications.md §2.2): masked; the typed text and the caret: the reference's face is Helvetica, ours the theme's interface face (docs/frameworks/text.md §10): masked, as in every text scene; the ruler's numerals are bitmaps in the reference and text in ours: masked, 7 boxes; the title: masked as everywhere; the lights: accepted as texteditor-live accepts them

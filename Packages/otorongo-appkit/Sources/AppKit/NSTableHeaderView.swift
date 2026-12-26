@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTableHeaderView (PHASE4 S5.3): the row of column titles over a table. In
+// NSTableHeaderView (docs/frameworks/appkit-controls.md §4.3): the row of column titles over a table. In
 // a scroll view it stands above the clip view and follows it sideways
 // (NSScrollView). It draws `listheader` for each column, its divider, and
 // in the sorted column the sort triangle (filemanager-3). A press shows

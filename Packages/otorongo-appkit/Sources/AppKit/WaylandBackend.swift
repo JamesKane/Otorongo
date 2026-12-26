@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Wayland window backend (PHASE3 P3.4): each NSWindow is an
-// xdg_toplevel from WaylandClient (P3.1). AppKit draws the whole window,
+// The Wayland window backend (docs/frameworks/appkit.md §5): each NSWindow is an
+// xdg_toplevel from WaylandClient (docs/frameworks/appkit.md §4). AppKit draws the whole window,
 // Aqua frame included, into a bitmap at the window's scale; the backend
 // copies it into the Wayland buffer when WaylandClient asks for a frame.
 // Input arrives as WaylandClient callbacks in logical surface coordinates
@@ -226,7 +226,7 @@ public final class WaylandBackendProvider: WindowBackendProvider {
 
     /// A Wayland client learns no screen geometry it could place windows
     /// with, only the bounds a configure suggests. Until a window has been
-    /// configured with bounds, the screen is 1024 × 768 (PHASE3 P3.4).
+    /// configured with bounds, the screen is 1024 × 768 (docs/frameworks/appkit.md §5).
     public var screens: [NSScreen] { [fallbackScreen] }
 
     func learnBounds(width: Int32, height: Int32, scale: CGFloat) {
@@ -437,8 +437,8 @@ public final class WaylandWindowBackend: WindowBackend {
     public func beginMove() { surface?.beginMove() }
     public func beginResize() { surface?.beginResize(.bottomRight) }
 
-    /// A Wayland client cannot place itself (PHASE3 P3.4): kept for a
-    /// protocol that can take it (`otorongo-window-v1`, Phase 5).
+    /// A Wayland client cannot place itself (docs/frameworks/appkit-windows.md §1.3): kept for a
+    /// protocol that can take it (`otorongo-window-v1`).
     public private(set) var placementHint: NSPoint?
     public func setPlacementHint(_ origin: NSPoint) { placementHint = origin }
 
@@ -579,7 +579,7 @@ public final class WaylandWindowBackend: WindowBackend {
         else { return }
         // The window system drops control characters from a key's text, so Control-D arrives
         // with none; Cocoa's `characters` for it is the control character itself (a terminal
-        // needs it, found by T5's real-session run).
+        // needs it).
         guard let chars = KeyCodes.characters(keysym: k.keysym, text: k.text) ?? KeyCodes.control(plain, held: flags.contains(.control))
         else { return }
         send(NSEvent.keyEvent(with: k.pressed ? .keyDown : .keyUp, location: location(pointer), modifierFlags: flags,

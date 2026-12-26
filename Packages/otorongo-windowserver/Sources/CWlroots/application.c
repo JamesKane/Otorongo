@@ -1,9 +1,9 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * otorongo_application_v1 (PHASE4 S2.7): an application hides and shows
- * itself, and hears when it is hidden or shown. The wire side only; the
- * policy is Swift's, through the hooks (Shell.swift). C for the same reason
- * as the rest of this target: libwayland's implementation tables.
+ * otorongo_application_v1 (docs/desktop/windowserver.md §4.4): an application
+ * hides and shows itself, and hears when it is hidden or shown. The wire side
+ * only; the policy is Swift's, through the hooks (Shell.swift). C for the same
+ * reason as the rest of this target: libwayland's implementation tables.
  */
 #include "cwlroots.h"
 #include "otorongo-application-v1-protocol.h"

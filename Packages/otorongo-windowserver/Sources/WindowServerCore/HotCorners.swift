@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Hot corners (PHASE7 S7). Screen Effects' Hot Corners tab stores, for each corner of the screen, whether the
-// screen effect starts when the pointer is there (1), is kept from starting there (2) or nothing (0). The pointer
-// is tracked here, so the compositor acts on it: when the pointer has rested in a corner for the dwell time, the
-// corner's action runs once; it runs again only after the pointer has left the corner and come back.
+// Hot corners (docs/desktop/windowserver.md §6.2). Screen Effects' Hot Corners tab stores, for each corner of the
+// screen, whether the screen effect starts when the pointer is there (1), is kept from starting there (2) or
+// nothing (0). The pointer is tracked here, so the compositor acts on it: when the pointer has rested in a corner
+// for the dwell time, the corner's action runs once; it runs again only after the pointer has left the corner and
+// come back.
 //
 // - The effects themselves are not built, so "start the screen effect" is what the idle time starts: the screen
 //   lock, and only when the pane asks for a password (an unguarded lock has nothing to guard). loginwindow starts

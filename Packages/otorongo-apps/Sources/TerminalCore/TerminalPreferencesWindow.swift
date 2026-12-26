@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // "Terminal Preferences" (⌘,): what a new window starts and how it ends
-// (PHASE5 carry-over, PHASE6 S5). Composed from verified controls
+// (docs/desktop/applications.md §3.6). Composed from verified controls
 // (`refcheck/terminal-preferences-composed.md`). Every change is written to
 // the defaults at once, as the System Preferences panes do.
 

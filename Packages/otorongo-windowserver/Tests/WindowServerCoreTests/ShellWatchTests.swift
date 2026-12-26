@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The listing pushed to a shell that watches (PHASE4 S3.4, D6).
+// The listing pushed to a shell that watches
+// (docs/desktop/windowserver.md §4.4).
 
 import Testing
 import CWaylandTestClient

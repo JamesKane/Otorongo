@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// org.freedesktop.Notifications, answered by the bridge (PHASE4 S7.N): what
+// org.freedesktop.Notifications, answered by the bridge (docs/desktop/foreign-apps.md §3.5): what
 // an application sees, what the banner is told, and what a hostile
 // application can't do.
 

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Drag and drop carried by Wayland (PHASE4 S5.5): `WaylandClient`'s data
+// Drag and drop carried by Wayland (docs/frameworks/appkit-exchange.md §2): `WaylandClient`'s data
 // device and AppKit's dragging (NSDragging.swift), joined. The types and
 // their MIME names are `OtoIPC`'s `PasteboardWire`, as the selection's are.
 

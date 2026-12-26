@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# refpx: measure pixels in the reference screenshots (docs/PHASE1.md P1.18).
+# refpx: measure pixels in the reference screenshots (docs/dev/reference-screens.md §3).
 # A dependency-free PNG decoder (8-bit grey, RGB, RGBA, palette; all five
 # filters; no interlace) plus a few measuring commands. Reads images as data
 # only. Run with `python3 -I` on downloaded files.

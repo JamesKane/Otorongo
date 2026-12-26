@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Which application is in front (PHASE4 S2.4). Jaguar keeps an application
-// in front when its last window goes; here only one with menus stays.
+// Which application is in front (docs/desktop/windowserver.md §5.2). Jaguar
+// keeps an application in front when its last window goes; here only one with
+// menus stays.
 
 import Testing
 import CWaylandTestClient
@@ -88,7 +89,7 @@ extension Wlroots {
     }
 
     /// A click on the Dock tile of an application with no window brings it
-    /// to the front (PHASE4 S3.6).
+    /// to the front (docs/desktop/shell.md §4.3).
     @Test func anApplicationWithNoWindowCanBeActivatedByTheShell() throws {
         let d = try Desk(menus: true)
         tc_window_destroy(d.frontWindow)
@@ -106,7 +107,7 @@ extension Wlroots {
 
     /// An application that never maps a window (the Finder with its desktop
     /// alone, or one without documents) registers its menus, is listed, and
-    /// can be put in front (PHASE4 S3.0).
+    /// can be put in front (docs/desktop/windowserver.md §4.4).
     @Test func anApplicationWithNoWindowIsAnApplication() throws {
         let d = try Desk(menus: false)
         tc_shell_watch(d.shell)
@@ -210,7 +211,8 @@ extension Wlroots {
     }
 
     // The shell's own windows (a menu bar's About panel) have the keyboard
-    // but are never the application in front (PHASE4 S2.5, proposed).
+    // but are never the application in front
+    // (docs/desktop/windowserver.md §5.2).
 
     @Test func aShellWindowTakesTheKeysAndNotTheFront() throws {
         let d = try Desk(menus: true)

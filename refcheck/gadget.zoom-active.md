@@ -49,4 +49,4 @@
 
 ## Deviations (deliberate)
 
-- procedural gel drop (rim, body gradient, edge darkening, top gloss, shadow): geometry matches the references (13 px wide x 14 px tall drop: rim x23-35, y4-17 in every window reference; centres 22 px apart; window x 8 / y 3; shadow rows y18-21 within 1-7 levels); rim within 4 dE, body within about 3-9 dE (the reference's horizontal falloff is steeper). Pixel-exact would mean tracing Apple's artwork, which REFERENCE-SCREENS §3 forbids
+- procedural gel drop (rim, body gradient, edge darkening, top gloss, shadow): geometry matches the references (13 px wide x 14 px tall drop: rim x23-35, y4-17 in every window reference; centres 22 px apart; window x 8 / y 3; shadow rows y18-21 within 1-7 levels); rim within 4 dE, body within about 3-9 dE (the reference's horizontal falloff is steeper). Pixel-exact would mean tracing Apple's artwork, which docs/dev/reference-screens.md §3 forbids

@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `DISPLAY` for a session (PHASE6 P6.0d, opt-in XWayland): none unless the
-// WindowServer published one, and what it published is read as data.
+// `DISPLAY` for a session (docs/desktop/foreign-apps.md §4, opt-in XWayland):
+// none unless the WindowServer published one, and what it published is read as
+// data.
 
 import Foundation
 import Testing

@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// One application's menus, as the bar holds them (PHASE4 S2.3): mirrored
-// from MenuWire, brought up to date when the application says they changed,
-// validated as one opens, and each choice sent back as its verb. One of these
-// serves one menu address; when another application comes to the front the
-// bar makes another, and this one's late replies are dropped.
+// One application's menus, as the bar holds them (docs/desktop/shell.md §3.4):
+// mirrored from MenuWire, brought up to date when the application says they
+// changed, validated as one opens, and each choice sent back as its verb. One
+// of these serves one menu address; when another application comes to the front
+// the bar makes another, and this one's late replies are dropped.
 
 @_spi(Otorongo) import AppKit
 @_spi(Otorongo) import OtoIPC

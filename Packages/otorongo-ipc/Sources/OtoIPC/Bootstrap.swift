@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The client side of `bootstrapd`, the session's name service (PHASE3 P3.7,
-// SERVICES-IPC-BUNDLES §2). New for Otorongo: ADE had no broker on purpose,
+// The client side of `bootstrapd`, the session's name service
+// (docs/desktop/services.md §2). New for Otorongo: ADE had no broker on purpose,
 // and `bootstrapd` keeps that spirit. It only introduces: it never relays a
 // message, and it keeps no state but the table of names.
 //
@@ -13,7 +13,7 @@
 //   credentials it read from the client's *own* connection (the only place
 //   they are true: a descriptor passed on carries its maker's credentials),
 //   and handed the other end back.
-// - **On demand** (PHASE4 S4.4): a service `loginwindow` has started but
+// - **On demand** (docs/desktop/services.md §2.6): a service `loginwindow` has started but
 //   that hasn't checked in, or one it starts when first asked for, can be
 //   looked up already. The client has its end at once; what it sends waits
 //   there. If the service never comes, the connection ends.
@@ -26,7 +26,8 @@
 // - **Without `bootstrapd`** (nested runs, tests, another compositor): a
 //   service listens on `<runtime dir>/<name>.sock` and clients connect there;
 //   credentials come from the socket itself. Which path is taken is decided
-//   by whether `bootstrapd` answers a connection (ADE HANDOFF §2.42).
+//   by whether `bootstrapd` answers a connection (docs/dev/engineering.md §10.3;
+//   ADE HANDOFF §2.42).
 //
 // Names are bytes from [A-Za-z0-9._-], at most `maxNameLength`, checked as
 // bytes (CLAUDE.md), so a name is also a safe file name for the fallback.

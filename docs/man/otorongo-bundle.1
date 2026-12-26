@@ -22,6 +22,7 @@
 .Op Fl \-output Ar dir
 .Op Fl \-link\-resources\-into Ar dir
 .Op Fl \-platform Ar name
+.Op Fl \-architecture Ar amd64 | aarch64
 .Op Fl \-print\-executable
 .Nm
 .Fl \-executable Ar path
@@ -65,7 +66,7 @@ on Linux, not Apple's
 .Pa MacOS :
 the toolchain's Foundation finds the bundle's
 .Pa Info.plist
-and resources only from there (ADR-0006).
+and resources only from there.
 .Nm lsd
 also accepts
 .Pa Contents/MacOS ,
@@ -252,6 +253,13 @@ The directory under
 .Pa Contents
 that holds the executable.
 Default: the host's.
+.It Fl \-architecture Ar amd64 | aarch64
+The instruction set of the executable, written as
+.Li OTOArchitectures
+in
+.Pa Info.plist .
+Default: the host's.
+Give it for a program that was built for another machine.
 .It Fl \-print\-executable
 Print the path of the bundle's executable instead of the bundle's.
 .It Fl h , Fl \-help
@@ -302,9 +310,9 @@ $(otorongo-bundle --build-dir .build/release --product Tally \e
 .Xr otorongo-session 8
 .Pp
 .Pa docs/COMING-FROM-COCOA.md ,
-.Pa docs/adr/0006-app-bundles-and-plists.md
+.Pa docs/desktop/services.md
 .Sh STANDARDS
-The bundle layout follows Apple's, with the executable's directory renamed for the platform (ADR-0006).
+The bundle layout follows Apple's, with the executable's directory renamed for the platform.
 .Sh BUGS
 The flags may grow: this page describes the command-line interface as of December 2026, and
 .Fl h

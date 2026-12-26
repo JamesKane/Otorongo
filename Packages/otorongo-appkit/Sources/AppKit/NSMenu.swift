@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSMenu and NSMenuItem (PHASE3 P3.6): the menu tree, its validation through
+// NSMenu and NSMenuItem (docs/frameworks/appkit.md §7): the menu tree, its validation through
 // the responder chain, and key equivalents. Jaguar's classes in the modern
 // SDK's spellings, from Apple's public documentation; later additions are
 // marked with the macOS version that brought them.
 //
-// Nothing here draws a menu bar: that is SystemUIServer's (Phase 4). The
+// Nothing here draws a menu bar: that is SystemUIServer's. The
 // main menu is published over MenuWire (MenuExport.swift), and pop-up and
 // context menus are tracked by MenuTracking.swift.
 

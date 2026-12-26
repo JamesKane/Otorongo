@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * Otorongo smoke (PHASE5 T3): a stock GTK 3 application asks for a file with a
+ * Otorongo smoke (docs/desktop/foreign-apps.md §3.6): a stock GTK 3 application asks for a file with a
  * GtkFileChooserNative. With GTK_USE_PORTAL=1 GTK sends that to
  * org.freedesktop.portal.Desktop on the session "bus", which dbus-bridge
  * answers with Otorongo's own panel. Prints `chose=<path>` or `cancelled`.

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // What a text field tells an input method, and what an input method tells
-// it (PHASE5 T1): the seam between NSTextView and a backend that speaks
+// it (docs/frameworks/appkit-text.md §10): the seam between NSTextView and a backend that speaks
 // text-input v3 (WaylandClient/TextInput.swift). The offscreen backend
 // records the first and lets a test send the second.
 

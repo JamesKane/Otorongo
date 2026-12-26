@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The draw-list runner, over CoreGraphics (PHASE1 P1.11). It replaces ADE's
+// The draw-list runner, over CoreGraphics (docs/frameworks/appearance.md §9). It replaces ADE's
 // cairo runner and keeps its semantics:
 //
 //  - A list draws in the widget's own space: 0 0 is its top-left, y grows

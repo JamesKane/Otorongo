@@ -2,7 +2,8 @@
 //
 // The volume: the speaker of `empty` with a wave for each third of the
 // range. Jaguar's menu is a slider, which an item's menu can't hold yet
-// (P4.0d sends a menu): this one offers steps, a recorded deviation.
+// (an extra sends a menu: docs/desktop/shell.md §3.7): this one offers steps, a
+// recorded deviation.
 
 @_spi(Otorongo) import Appearance
 @_spi(Otorongo) import CoreGraphics

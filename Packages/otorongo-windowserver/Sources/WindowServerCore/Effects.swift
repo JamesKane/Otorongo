@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Window effects (PHASE6 S4): the scale or genie into the Dock, the sheet's
-// slide and Exposé. docs/EFFECTS.md has the budgets and what to bench.
+// Window effects (docs/desktop/windowserver.md §6): the scale or genie into the
+// Dock, the sheet's slide and Exposé. §6.4 and §6.5 there have the budgets and
+// what to bench.
 //
 // How it runs:
 //

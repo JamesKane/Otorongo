@@ -2,7 +2,7 @@
 //
 // A GPU reset kills the renderer's context: it takes every call and draws
 // nothing, so a compositor that carries on shows its last frame for ever.
-// Found on the X870E's Radeon (D5): the session lived, the screen did not.
+// The session lives and the screen does not (docs/desktop/windowserver.md §11).
 // The headless renderer has no GPU, so the test says what wlroots says; the
 // replacement, and what must be drawn again, are the same.
 //

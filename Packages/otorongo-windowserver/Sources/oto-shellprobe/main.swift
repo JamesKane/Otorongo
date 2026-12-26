@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-shellprobe: one process that is both a shell client and a service, as
-// SystemUIServer will be, for the session smoke run (PHASE4 S1 exit). Under
-// `loginwindow --shell-service com.otorongo.shellprobe=PATH` it binds
-// otorongo_shell_v1 on the connection loginwindow hands it
-// (`WAYLAND_SOCKET`), claims the system name through its grant
-// (`OTO_BOOTSTRAP_FD`), prints one line saying so, and stays until the
+// SystemUIServer is, for the session smoke run
+// (docs/desktop/windowserver.md §13.4). Under `loginwindow --shell-service
+// com.otorongo.shellprobe=PATH` it binds otorongo_shell_v1 on the connection
+// loginwindow hands it (`WAYLAND_SOCKET`), claims the system name through its
+// grant (`OTO_BOOTSTRAP_FD`), prints one line saying so, and stays until the
 // WindowServer goes. Not part of the product.
 
 import Foundation

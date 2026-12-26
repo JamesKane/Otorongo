@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
-// Otorongo ObjC-interop spike: a three-class AppKit slice in the ADR-0003
-// API shape. ONE source file, built two ways:
+// Otorongo ObjC-interop experiment: a three-class AppKit slice in the API
+// shape of docs/frameworks/overview.md §6. ONE source file, built two ways:
 //   native (FreeBSD/Linux, no ObjC interop)       : swiftc ... (+ native/NativeRuntime.swift)
 //   Apple triple with -enable-objc-interop -DOTO_OBJC
 // The only conditional compilation is marked "#if OTO_OBJC".
@@ -14,7 +14,7 @@ import Foundation          // native: CGRect/CGFloat come from swift-corelibs Fo
 public typealias NSRect = CGRect
 #endif
 
-// Engine: below the API line, no class-model assumptions (ADR-0003 §4).
+// Engine: below the API line, no class-model assumptions (docs/frameworks/overview.md §6, rule 4).
 final class WindowEngine {
   var title: [UInt8] = []
   var frame = NSRect(origin: .init(x: 0, y: 0), size: .init(width: 0, height: 0))
@@ -75,7 +75,7 @@ open class NSButton: NSView {
   }
 #if !OTO_OBJC
   // Native only: the selector table the ObjC runtime provides on Apple
-  // triples. Spike (b) decides whether a macro generates this.
+  // triples. In AppKit a macro generates it (docs/frameworks/overview.md §2.8).
   open override class func _registerActions(_ t: inout ActionTable) {
     super._registerActions(&t)
     t["performClick:"] = { ($0 as! NSButton).performClick($1) }

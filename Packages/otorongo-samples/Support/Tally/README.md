@@ -45,7 +45,7 @@ open build/Tally.app
 ```
 
 A Mac build prints "use '#selector' instead" warnings: the sources spell actions `Selector("name:")`, which is how they
-build on Otorongo (ADR-0003). See `samples/TWO-SDK.md` for the shim.
+build on Otorongo (docs/frameworks/overview.md §6). See `samples/TWO-SDK.md` for the shim.
 
 ## Tests
 

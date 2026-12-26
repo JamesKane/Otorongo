@@ -28,7 +28,7 @@
 #include <wlr/backend/drm.h>
 #include <wlr/backend/wayland.h>
 #include <wlr/backend/x11.h>
-/* Phase 4: the backend that drives a real display, and the session that owns the
+/* The backend that drives a real display, and the session that owns the
  * VT and the device descriptors it needs. `wlr_backend_autocreate` returns the
  * session as an out-parameter, so the type has to be visible even though we
  * never call anything on it — we only have to keep it alive. */
@@ -100,8 +100,7 @@
  *
  * `notify` is a Swift @convention(c) function; `ctx` is typically an
  * Unmanaged<T>.toOpaque(). The struct is heap-allocated because libwayland
- * keeps the pointer for the signal's life — HANDOFF §2.2, which this project
- * has now walked into twice (§2.35), so it is stated again here.
+ * keeps the pointer for the signal's life (docs/dev/engineering.md §10.4).
  */
 typedef void (*tw_notify_fn)(void *ctx, void *data);
 
@@ -156,10 +155,11 @@ int tw_client_pid_of(struct wl_resource *resource);
 int tw_request_realtime(int priority);
 
 /*
- * The privileged socket and otorongo_shell_v1 (PHASE2 P2.8, privileged.c).
- * Clients that connect through the privileged socket (mode 0600, handed by
- * loginwindow to the shell) are the only ones offered the globals added
- * with tw_privileged_add_global, and otorongo_shell_v1.
+ * The privileged socket and otorongo_shell_v1
+ * (docs/desktop/windowserver.md §4.2, privileged.c). Clients that connect
+ * through the privileged socket (mode 0600, handed by loginwindow to the shell)
+ * are the only ones offered the globals added with tw_privileged_add_global,
+ * and otorongo_shell_v1.
  */
 struct tw_privileged;
 
@@ -229,10 +229,10 @@ int tw_shell_count(struct tw_privileged *p);
 bool tw_shell_has_menu_bar(struct tw_privileged *p);
 
 /*
- * otorongo_menu_manager_v1 (PHASE3 P3.7, menu.c): which MenuWire service a
- * surface's menus live at. Offered to every client. `changed` is called
- * whenever a surface's address is set, withdrawn, or forgotten because the
- * surface went.
+ * otorongo_menu_manager_v1 (docs/desktop/windowserver.md §4.4, menu.c): which
+ * MenuWire service a surface's menus live at. Offered to every client.
+ * `changed` is called whenever a surface's address is set, withdrawn, or
+ * forgotten because the surface went.
  */
 struct tw_menus;
 typedef void (*tw_menu_changed_fn)(void *ctx, struct wlr_surface *surface);
@@ -244,9 +244,9 @@ const char *tw_menu_address(struct tw_menus *m, struct wlr_surface *surface);
 int tw_menu_record_count(struct tw_menus *m);
 
 /*
- * otorongo_application_v1 (PHASE4 S2.7, application.c): an application hides
- * and shows itself. Offered to every client. `is_hidden` answers a bind;
- * the other hooks carry the requests, and answer through
+ * otorongo_application_v1 (docs/desktop/windowserver.md §4.4, application.c):
+ * an application hides and shows itself. Offered to every client. `is_hidden`
+ * answers a bind; the other hooks carry the requests, and answer through
  * tw_applications_send_hidden, which tells every object `client` holds.
  */
 struct tw_applications;
@@ -272,11 +272,11 @@ void tw_applications_send_active(struct tw_applications *a, struct wl_client *cl
 void tw_applications_send_hidden(struct tw_applications *a, struct wl_client *client, bool hidden);
 
 /*
- * otorongo_window_v1 (PHASE5 T3, window.c): sheets and drawers. `attach` says
- * `surface` hangs from `parent` at `edge` (1 top, 2 left, 3 right), `offset`
- * points below the parent's geometry top, as `attachment` for as long as that
- * object lives; false when either is not an xdg_toplevel of `client`. `detach`
- * is called once when the object goes.
+ * otorongo_window_v1 (docs/desktop/windowserver.md §4.4, window.c): sheets and
+ * drawers. `attach` says `surface` hangs from `parent` at `edge` (1 top, 2
+ * left, 3 right), `offset` points below the parent's geometry top, as
+ * `attachment` for as long as that object lives; false when either is not an
+ * xdg_toplevel of `client`. `detach` is called once when the object goes.
  */
 struct tw_windows;
 struct tw_window_hooks {
@@ -290,8 +290,8 @@ struct tw_windows *tw_windows_create(struct wl_display *display, const struct tw
 void tw_windows_destroy(struct tw_windows *w);
 
 /*
- * otorongo_workspace_v1 (PHASE4 S5.5, workspace.c): the running
- * applications, offered to every client. `bound` sends a new object the
+ * otorongo_workspace_v1 (docs/desktop/windowserver.md §4.4, workspace.c): the
+ * running applications, offered to every client. `bound` sends a new object the
  * listing as it is.
  */
 struct tw_workspace;
@@ -305,8 +305,8 @@ void tw_workspace_send_application(struct wl_resource *resource, uint32_t app, i
 void tw_workspace_send_done(struct wl_resource *resource);
 
 /*
- * gtk_shell1 (PHASE4 S6.2, gtk_shell.c): GTK's menus. Offered to every
- * client. `capabilities` answers a bind; `properties` carries
+ * gtk_shell1 (docs/desktop/foreign-apps.md §2.3, gtk_shell.c): GTK's menus.
+ * Offered to every client. `capabilities` answers a bind; `properties` carries
  * set_dbus_properties (its strings in GTK's order, each possibly NULL);
  * `gone` is called once when a surface's gtk_surface1 stops speaking for
  * it (the object or the surface went). No hook is called from
@@ -337,12 +337,12 @@ void tw_gtk_shell_send_capabilities(struct tw_gtk_shell *g, uint32_t capabilitie
 int tw_gtk_surface_count(struct tw_gtk_shell *g);
 
 /*
- * org_kde_kwin_appmenu_manager (PHASE4 S7.Q, kde_appmenu.c): Qt's menus.
- * The global exists only while `tw_kde_appmenu_set_offered(m, true)` holds
- * (a menu bar runs). `address` carries set_address; `gone` is called once
- * when an object stops speaking for its surface (the object or the surface
- * went, or a newer object replaced it). No hook is called from
- * tw_kde_appmenu_destroy.
+ * org_kde_kwin_appmenu_manager (docs/desktop/foreign-apps.md §2.4,
+ * kde_appmenu.c): Qt's menus. The global exists only while
+ * `tw_kde_appmenu_set_offered(m, true)` holds (a menu bar runs). `address`
+ * carries set_address; `gone` is called once when an object stops speaking for
+ * its surface (the object or the surface went, or a newer object replaced it).
+ * No hook is called from tw_kde_appmenu_destroy.
  */
 struct tw_kde_appmenu;
 struct tw_kde_appmenu_hooks {

@@ -36,7 +36,7 @@ for set in finder prefs dock; do
         echo "# Derived from the Tango Icon Library 0.8.90 (public domain;"
         echo "# https://tango.freedesktop.org/), converted by svg2dl with the Aqua pass"
         echo "# (45-degree drop shadow, top-half specular gloss, caustic bottom glow)."
-        echo "# Otorongo's own artwork, never Apple's (docs/REFERENCE-SCREENS.md §3)."
+        echo "# Otorongo's own artwork, never Apple's (docs/dev/reference-screens.md §3)."
         grep -v '^#' "$HERE/mapping.tsv" | while IFS="$(printf '\t')" read -r name file src; do
             [ "$file" = "$set" ] || continue
             echo

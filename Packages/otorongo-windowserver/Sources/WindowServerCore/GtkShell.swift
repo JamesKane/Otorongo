@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// GTK's menus in Otorongo's menu bar (PHASE4 S6.2, FOREIGN-APPS §2). A GTK
+// GTK's menus in Otorongo's menu bar (docs/desktop/foreign-apps.md §2.3). A GTK
 // window says through gtk_shell1 where it exports its menus on D-Bus; the
 // WindowServer tells dbus-bridge (ForeignMenuWire), which serves them as a
 // MenuWire service, and gives the window that service's name as its menu

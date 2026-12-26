@@ -1,10 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The in-window menu strip (PHASE4 S6.3, ADR-0004). `otorongo-menu-v1` is a
-// probed enhancement: under a compositor that doesn't offer it (anything but
+// The in-window menu strip (docs/frameworks/appkit.md §7.5,
+// docs/desktop/windowserver.md §4.3). `otorongo-menu-v1` is a probed
+// enhancement: under a compositor that doesn't offer it (anything but
 // Otorongo's WindowServer: sway, labwc, Hyprland) no bar shows the
-// application's menus, so each document window shows them across its top,
-// under the title bar.
+// application's menus, so each document window shows them across its top, under
+// the title bar.
 //
 // Which windows: titled ones that can be main, not panels (an alert, an
 // About panel, an inspector) and not the shell's layer surfaces. This AppKit
@@ -23,7 +24,7 @@
 // strip (Jaguar has none): refcheck/menu-strip-composed.md.
 //
 // The behaviour is the bar's (MenuBarCore's MenuBarTracker, which AppKit
-// can't import: ADR-0007): a press on a title opens its menu and a press on
+// can't import: docs/overview/architecture.md §6.1): a press on a title opens its menu and a press on
 // it again closes it; while one is open, the pointer reaching another title
 // opens that one, button held or not; ← and → go to the neighbours, round
 // the ends; Escape and a click away close it. The menus are tracked by

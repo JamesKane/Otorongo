@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// A freedesktop Desktop Entry, as ports install them (PHASE4 S3.2): the
+// A freedesktop Desktop Entry, as ports install them (docs/desktop/foreign-apps.md §6): the
 // `[Desktop Entry]` group, and its `Exec` as an argument vector.
 //
 // Written from the Desktop Entry Specification 1.5: its pages on file naming,

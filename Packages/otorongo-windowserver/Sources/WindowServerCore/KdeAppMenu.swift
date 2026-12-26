@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Qt's menus in Otorongo's menu bar (PHASE4 S7.Q, FOREIGN-APPS §3.3). A Qt
-// application with KDE's platform integration says through
+// Qt's menus in Otorongo's menu bar (docs/desktop/foreign-apps.md §2.4, §3.3).
+// A Qt application with KDE's platform integration says through
 // org_kde_kwin_appmenu where a window's dbusmenu is on D-Bus; the
 // WindowServer tells dbus-bridge (ForeignMenuWire `set`, kind "dbusmenu"),
 // which serves it as a MenuWire service, and gives the window that service's

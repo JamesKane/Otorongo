@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The bar itself (PHASE4 S2.5): what it shows for the application in front
-// and what choosing does, drawn offscreen.
+// The bar itself (docs/desktop/shell.md §3.1): what it shows for the
+// application in front and what choosing does, drawn offscreen.
 
 import Testing
 import Foundation

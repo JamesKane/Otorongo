@@ -164,7 +164,7 @@ private func product(_ name: String) -> String {
 
 @Suite struct LaunchDaemonTests {
     /// `open` asks `lsd`, which starts the application, and **none of what
-    /// `lsd` holds reaches it** (D7): here `lsd` has an inherited descriptor
+    /// `lsd` holds reaches it** (docs/desktop/services.md §4.4.3): here `lsd` has an inherited descriptor
     /// 3, as `loginwindow` passes them, and the variables that name one. No
     /// bootstrapd: the name is a socket in the runtime directory.
     @Test func openStartsAnApplicationThatInheritsNoPrivilege() throws {

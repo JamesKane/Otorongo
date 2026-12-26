@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The banners as drawn, and a click on them (PHASE4 S7.N). Composed from
-// the theme's verified parts: the sheet's pinstripe and edge for the card
-// (clipped to rounded corners), Aqua's push button for an action, the
+// The banners as drawn, and a click on them (docs/desktop/shell.md §1.1).
+// Composed from the theme's verified parts: the sheet's pinstripe and edge for
+// the card (clipped to rounded corners), Aqua's push button for an action, the
 // interface font; see refcheck/notification-banner-composed.md.
 
 @_spi(Otorongo) import AppKit

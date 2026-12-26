@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Sharing (PHASE6 S2), composed (`refcheck/sysprefs-sharing-composed.md`): the
+// Sharing (docs/desktop/applications.md §7.4), composed (`refcheck/sysprefs-sharing-composed.md`): the
 // computer's name and the list of services, of which Remote Login is the one
 // there is. Both are system-wide, so they go to `settings-helper` as typed
 // plans through an injected sender, and only while the padlock is open. The

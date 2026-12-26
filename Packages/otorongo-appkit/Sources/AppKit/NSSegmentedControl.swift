@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSSegmentedControl (PHASE4 S5.6), from Apple's public documentation,
+// NSSegmentedControl (docs/frameworks/appkit-controls.md §2), from Apple's public documentation,
 // drawn as Jaguar's Finder drew its view switch (`segmented.*`, measured on
 // filemanager-2): segments with a point's divider between them.
 //

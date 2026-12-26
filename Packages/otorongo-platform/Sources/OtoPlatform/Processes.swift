@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The processes there are (PHASE5 T7, Activity Monitor): one read of the
+// The processes there are (docs/desktop/applications.md §5, Activity Monitor): one read of the
 // system's table, as plain values. The C beneath reads /proc on Linux and
 // kern.proc.proc on FreeBSD (oto_process.c).
 

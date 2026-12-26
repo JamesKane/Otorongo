@@ -1,13 +1,14 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The menu bar (PHASE4 S2.5): what it shows for the application in front,
-// where each title is, and what choosing does. Drawing is MenuBarView's.
+// The menu bar (docs/desktop/shell.md §3.1): what it shows for the application
+// in front, where each title is, and what choosing does. Drawing is
+// MenuBarView's.
 //
 // Left to right: the system menu, then the front application's menus, the
 // first under the application's name in bold. An application with no menus
 // has its name alone, and with no application in front the name is "Finder",
-// whose menus arrive with it (S5). At the right end, the menu extras
-// (ExtraHost).
+// whose menus arrive with the Finder itself. At the right end, the menu
+// extras (ExtraHost).
 
 @_spi(Otorongo) import AppKit
 @_spi(Otorongo) import Appearance

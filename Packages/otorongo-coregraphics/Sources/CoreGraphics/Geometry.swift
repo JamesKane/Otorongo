@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // Geometry. CGFloat, CGPoint, CGSize and CGRect (with their helpers) come
-// from Foundation on non-Apple platforms (spike A), and are re-exported here
+// from Foundation on non-Apple platforms (docs/dev/engineering.md §3.3), and are re-exported here
 // so `import CoreGraphics` is enough, as on a Mac. Foundation lacks
 // CGAffineTransform and CGVector, which are defined here.
 

@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * The mounted volumes (PHASE4 S5.6, for the Finder's Trash). See
+ * The mounted volumes (docs/desktop/shell.md §5.8, for the Finder's Trash). See
  * oto_platform.h.
  */
 #define _GNU_SOURCE

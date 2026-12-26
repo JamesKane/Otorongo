@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the Finder does to files (PHASE4 S5.6), each test in a folder of its
-// own. Nothing outside it is touched.
+// What the Finder does to files (docs/desktop/shell.md §5.7), each test in a
+// folder of its own. Nothing outside it is touched.
 
 import Foundation
 import Testing

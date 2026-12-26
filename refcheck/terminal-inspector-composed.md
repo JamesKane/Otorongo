@@ -2,10 +2,10 @@
 
 # refcheck: Terminal's inspector (Show Info)
 
-- Verdict: **composed** (REFERENCE-SCREENS §5, step 3); no pixels judged
+- Verdict: **composed** (docs/dev/reference-screens.md §5, step 3); no pixels judged
 - Date: 2026-12-17
 - Code: `Packages/otorongo-apps/Sources/TerminalCore/TerminalInspector.swift`,
-  `TerminalInspectorModel.swift`, `TerminalWindowExtras.swift` (PHASE5 carry-over, PHASE6 S5)
+  `TerminalInspectorModel.swift`, `TerminalWindowExtras.swift` (docs/desktop/applications.md §3.5)
 
 ## Sources looked for
 
@@ -20,7 +20,7 @@ checked by `terminal@commandprompt`). No picture of the inspector exists. §5's 
 | The panel | a titled utility `NSPanel`, "Terminal Inspector", 360×300, floating, closable | Jaguar's inspector was a panel with a pop-up choosing the pane; sizes are ours |
 | The pane chooser | a pop-up: Shell, Processes, Emulation, Buffer, Display, Color, Window | Jaguar's pane list (from memory of the application; not checked against a picture) |
 | Rows | right-aligned 11 pt label, left-aligned value | System font small, as other inspector-like panels here |
-| Fields, buttons | `NSTextField`, push `NSButton`, `NSPopUpButton` | PASS parts ([controls.md](controls.md)) |
+| Fields, buttons | `NSTextField`, push `NSButton`, `NSPopUpButton` | PASS parts ([parts-controls.md](parts-controls.md)) |
 | What is not built | the label and value in the disabled text colour | the disabled control colour of the parts |
 
 ## What each pane does

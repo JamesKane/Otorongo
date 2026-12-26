@@ -2,9 +2,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 import PackageDescription
 
-// The WindowServer: Otorongo's Wayland compositor (PHASE2.md). It depends on
-// the kits below it (platform, ipc, CoreGraphics, Appearance) and never on
-// AppKit (ARCHITECTURE §6).
+// The WindowServer: Otorongo's Wayland compositor
+// (docs/desktop/windowserver.md). It depends on the kits below it (platform,
+// ipc, CoreGraphics, Appearance) and never on AppKit
+// (docs/overview/architecture.md §6.1).
 let package = Package(
     name: "otorongo-windowserver",
     products: [
@@ -20,8 +21,9 @@ let package = Package(
     ],
     targets: [
         // System libraries through pkg-config: only a systemLibrary can carry
-        // `pkgConfig:`, and dependents inherit its flags (ADE HANDOFF §2.29).
-        // wlroots is pinned to 0.20 on both hosts.
+        // `pkgConfig:`, and dependents inherit its flags
+        // (docs/dev/engineering.md §3.1). wlroots is pinned to 0.20 on both
+        // hosts.
         .systemLibrary(name: "CWlrootsSys", pkgConfig: "wlroots-0.20"),
         .systemLibrary(name: "CWaylandServer", pkgConfig: "wayland-server"),
         .systemLibrary(name: "CXkb", pkgConfig: "xkbcommon"),
@@ -30,7 +32,8 @@ let package = Package(
         // libxcb: the X window's own _NET_WM_PID, where the X server gives wlroots none (CWlroots/xwayland.c).
         .target(name: "CWlroots", dependencies: ["CWlrootsSys", "CWaylandServer"], linkerSettings: [.linkedLibrary("xcb")]),
         // Counts allocations by interposing the allocator. Works only in an
-        // executable, never in an .xctest bundle (ADE HANDOFF §2.37).
+        // executable, never in an .xctest bundle
+        // (docs/dev/engineering.md §10.1).
         .target(name: "CAllocProbe"),
         .target(name: "WindowServerCore", dependencies: [
             "CWlroots", "CXkb", "CPixman",
@@ -41,36 +44,40 @@ let package = Package(
             .product(name: "Appearance", package: "otorongo-appearance"),
         ], swiftSettings: [.strictMemorySafety()]),
         .executableTarget(name: "WindowServer", dependencies: ["WindowServerCore", "CAllocProbe"], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
-        // A Wayland client the tests drive as an application would (P2.5).
+        // A Wayland client the tests drive as an application would
+        // (docs/desktop/windowserver.md §13.4).
         .systemLibrary(name: "CWaylandClient", pkgConfig: "wayland-client"),
         .target(name: "CWaylandTestClient", dependencies: ["CWaylandClient"]),
         .testTarget(name: "WindowServerCoreTests", dependencies: ["WindowServerCore", "CWlroots", "CWaylandTestClient"],
                     swiftSettings: [.unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),
 
-        // Test clients (P2.13): real Wayland clients in C, from ADE's test
-        // harness, for the benches and the protocol tests. Not part of the
-        // product. Their protocol code is generated from Protocols/clients by
-        // tools/gen-protocols.sh.
+        // Test clients (docs/desktop/windowserver.md §13.4): real Wayland
+        // clients in C, from ADE's test harness, for the benches and the
+        // protocol tests. Not part of the product. Their protocol code is
+        // generated from Protocols/clients by tools/gen-protocols.sh.
         .target(name: "COtoTestProtocols", dependencies: ["CWaylandClient"]),
         .executableTarget(name: "oto-present", dependencies: ["COtoTestProtocols", "CWaylandClient"]),
         .executableTarget(name: "oto-adversary", dependencies: ["COtoTestProtocols", "CWaylandClient"]),
         .executableTarget(name: "oto-vpointer", dependencies: ["COtoTestProtocols", "CWaylandClient"]),
         .executableTarget(name: "oto-vkeyboard", dependencies: ["COtoTestProtocols", "CWaylandClient", "CXkb"]),
         .executableTarget(name: "oto-lockclient", dependencies: ["COtoTestProtocols", "CWaylandClient"]),
-        // A stand-in for the menu bar: prints otorongo_shell_v1 `focused` events (PHASE3 exit 6).
+        // A stand-in for the menu bar: prints otorongo_shell_v1 `focused`
+        // events (docs/desktop/windowserver.md §13.4).
         .executableTarget(name: "oto-shellwatch", dependencies: ["CWaylandTestClient", "CWlroots"]),
         // One process that is a shell client and a service, for tools/smoke.
         .executableTarget(name: "oto-shellprobe", dependencies: [
             "CWaylandTestClient", "CWlroots", .product(name: "OtoIPC", package: "otorongo-ipc"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
         // A screen made by the real WindowServer, for refcheck's live scenes
-        // (P2.12): the server and the test client in one process.
+        // (docs/desktop/windowserver.md §9): the server and the test client in
+        // one process.
         .executableTarget(name: "oto-livescene", dependencies: [
             "WindowServerCore", "CWaylandTestClient", "CWlroots",
             .product(name: "CoreGraphics", package: "otorongo-coregraphics"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),
-        // The effect lanes of the benches (docs/EFFECTS.md §5): the server and
-        // the test client in one process, effects on, frames measured.
+        // The effect lanes of the benches (docs/desktop/windowserver.md §6.5):
+        // the server and the test client in one process, effects on, frames
+        // measured.
         .executableTarget(name: "oto-effectbench", dependencies: [
             "WindowServerCore", "CWaylandTestClient", "CWlroots",
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error)]),

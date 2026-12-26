@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE7 S6: the three third-party-style samples (Packages/otorongo-samples) run as .app bundles made by
+# The three third-party-style samples (Packages/otorongo-samples, docs/desktop/applications.md §8) run as .app bundles made by
 # otorongo-bundle, in a real (headless) session, started by lsd as a user would:
 #   Tally      `open x.tally` finds the document type in its Info.plist (made by --document-type); a name is typed and Return pressed
 #              (an undoable change), File > Save is run over MenuWire and the file read back; Undo likewise.
@@ -41,7 +41,7 @@ bundle --product Tally --identifier org.otorongo.samples.tally \
     --document-type "name=Tally List;ext=tally;role=Editor;class=Tally.TallyDocument"
 bundle --product Scribble --identifier org.otorongo.samples.scribble
 # Mixed case on purpose: NSServices slugs the identifier the way MenuWire.serviceName does (MenuWire.servicePrefix),
-# so a provider with a mixed-case identifier is found (the smoke found it was not, 2026-12-17).
+# so a provider with a mixed-case identifier is found.
 TT="send=public.utf8-plain-text;return=public.utf8-plain-text;port=TextTools;timeout=5000"
 bundle --product TextTools --identifier org.otorongo.samples.TextTools \
     --service "message=makeUppercase;menu=TextTools/Make Uppercase;$TT" \

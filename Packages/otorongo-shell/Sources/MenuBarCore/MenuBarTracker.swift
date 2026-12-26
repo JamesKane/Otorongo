@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The menu bar's tracking, above MenuTracker (PHASE4 S2.3): which title's
-// menu is open, and how the pointer and the arrow keys move between titles.
-// Where the titles are is the caller's to say.
+// The menu bar's tracking, above MenuTracker (docs/desktop/shell.md §3.5):
+// which title's menu is open, and how the pointer and the arrow keys move
+// between titles. Where the titles are is the caller's to say.
 //
 // A press on a title opens its menu, and a press on that title again closes
 // it. While a menu is open, the pointer reaching another title opens that

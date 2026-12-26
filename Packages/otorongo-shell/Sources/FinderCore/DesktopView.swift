@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The desktop (PHASE4 S5.6, D4): the picture behind everything, with the
-// disks and what is in ~/Desktop as icons down its right side.
+// The desktop (docs/desktop/shell.md §5.2): the picture behind everything, with
+// the disks and what is in ~/Desktop as icons down its right side.
 //
 // The startup disk's place is `empty`'s: its picture's middle 73 points in
 // from the right and 59 down, its name below. **Unverified,** no reference

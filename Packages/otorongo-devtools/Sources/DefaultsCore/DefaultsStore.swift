@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Where the preference domains are (ADR-0006, spike A's amendment): a domain is one property list,
-// `<domain>.plist`, in `$XDG_CONFIG_HOME` when that is an absolute path and `~/.config` otherwise: the file
-// `UserDefaults` of the stock Foundation reads and writes, and PrefPaneKit's `PreferenceStore` over it.
+// Where the preference domains are (docs/desktop/services.md §7, docs/dev/engineering.md §3.3):
+// a domain is one property list, `<domain>.plist`, in `$XDG_CONFIG_HOME` when that is an absolute path and
+// `~/.config` otherwise: the file `UserDefaults` of the stock Foundation reads and writes, and PrefPaneKit's
+// `PreferenceStore` over it.
 //
 // Files are read as bytes (`Data`) and parsed as XML or binary property lists by `PropertyListSerialization`;
 // a write goes to a temporary file in the same folder and is renamed over the old one, so a reader (or a

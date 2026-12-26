@@ -22,7 +22,7 @@ private func bar(at x0: Int = 5, width: Int = 4, color: RGB = .black) -> Raster 
     }
 
     /// One edge missing from a dense run is one missing edge, not a cascade
-    /// of "moved" edges: same positions pair first (PHASE3 §12 review).
+    /// of "moved" edges: same positions pair first.
     @Test func aMissingEdgeInADenseRunIsReportedAlone() {
         let r = Compare.pair([1, 2, 3, 6, 7, 17], [2, 3, 6, 7], within: 1, line: ScanLine(.row, 9))
         #expect(r.missing == [1, 17])
@@ -212,7 +212,7 @@ private struct NoText: TextRendering {
     </dict></plist>
     """
 
-    /// A live screen (PHASE2 P2.12) parses into oto-livescene's arguments.
+    /// A live screen (docs/desktop/windowserver.md §9) parses into oto-livescene's arguments.
     @Test func aLiveRecipeBecomesLiveSceneArguments() throws {
         let r = try SceneRecipe(plist: Data(Self.live.utf8))
         let live = try #require(r.live)
@@ -237,7 +237,7 @@ private struct NoText: TextRendering {
         }
     }
 
-    /// An AppKit app's windows (PHASE3 P3.10) and a crop.
+    /// An AppKit app's windows (docs/dev/build-and-test.md §6) and a crop.
     @Test func aLiveAppRecipeNamesTheAppAndACrop() throws {
         let app = "<key>app</key><dict><key>product</key><string>RefCheckApp</string>"
             + "<key>scene</key><string>aboutgui</string></dict><key>active</key>"

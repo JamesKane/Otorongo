@@ -6,7 +6,7 @@
 // with this toolchain (swift6 6.4.0) a run loop that is waiting asks the
 // kernel to wait for no time at all, over and over, so every application that
 // is doing nothing used a whole processor, and what other threads handed the
-// loop could wait tens of milliseconds (PHASE4 §11). There AppKit waits in
+// loop could wait tens of milliseconds (docs/dev/engineering.md §10.2). There AppKit waits in
 // poll(2) itself and gives the run loop only non-blocking passes:
 // `limitDate(forMode:)`, which runs what is due and drains the main queue.
 //

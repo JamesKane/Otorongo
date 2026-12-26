@@ -11,7 +11,7 @@ COMMENT=	Mac OS X 10.2 style desktop in Swift for FreeBSD and Wayland
 # The Swift runtime (libswiftCore, Foundation, ...) is linked dynamically. It comes from the swift-runtime package (the 85 MB
 # subset of the toolchain's libraries, in /usr/local/lib/swift-runtime and registered with ldconfig, so the loader finds it
 # whatever RUNPATH the toolchain wrote; AbyssBSD's tools/swift-cross/make-runtime-pkg.sh makes it for amd64 and aarch64). The toolchain,
-# lang/swift6, is a build-time dependency only (spike G, Q4).
+# lang/swift6, is a build-time dependency only (docs/dev/engineering.md §3.4).
 # libdrm, libinput and libseat are wlroots' (they come with it); libepoll-shim comes with libwayland but its headers are
 # needed to build.
 LIB_DEPENDS=	libcairo.so:graphics/cairo \

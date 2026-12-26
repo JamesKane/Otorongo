@@ -1,5 +1,5 @@
 # What an outline view and a table header draw besides the parts in
-# containers.dl (PHASE4 S5.3). Coordinates as there. Both triangles are
+# containers.dl (docs/frameworks/appkit-controls.md §5 and §4.3). Coordinates as there. Both triangles are
 # antialiased, so like `disclosure` they are drawn pixel by pixel, each pixel
 # the ink at the alpha that gives the reference's value over its background.
 

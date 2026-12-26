@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Where the Finder's Applications place is (ADR-0008: /usr/local/Applications at the top).
+// Where the Finder's Applications place is (docs/dev/packaging.md §5:
+// /usr/local/Applications at the top).
 
 import Testing
 @testable import FinderCore

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `dbus-bridge`'s menus (PHASE4 S6.2): the WindowServer says, over
+// `dbus-bridge`'s menus (docs/desktop/foreign-apps.md §2): the WindowServer says, over
 // ForeignMenuWire, which D-Bus connection a GTK window's menus are on and at
 // which paths; the bridge reads them (WindowMenus) and publishes them as a
 // MenuWire service under the window's address, where the menu bar finds
@@ -39,7 +39,7 @@ public final class DBusBridge {
     private var windows: [UInt64: ForeignWindowMenus] = [:]
     private var waiting: [UInt64: (properties: ForeignMenuWire.Properties, deadline: Double)] = [:]
     private var controls: [Int32] = []
-    /// X11 windows the WindowServer named (XWayland, P6.0d), by its number for them.
+    /// X11 windows the WindowServer named (XWayland, docs/desktop/foreign-apps.md §4), by its number for them.
     private var x11Windows: [UInt64: ForeignMenuWire.X11Window] = [:]
     /// The registrar Qt's `RegisterWindow` calls reach: the other half of an X11 pairing.
     public weak var registrar: AppMenuRegistrar? {
@@ -56,7 +56,7 @@ public final class DBusBridge {
     static let maxMessagesPerTurn = 64
 
     public var say: (String) -> Void = { _ in }
-    /// The notification service and the banner's connection (S7.N), if served.
+    /// The notification service and the banner's connection (docs/desktop/foreign-apps.md §3.5), if served.
     public var notifications: NotificationHub?
 
     public init(server: DBusServer, publisher: MenuPublisher) {

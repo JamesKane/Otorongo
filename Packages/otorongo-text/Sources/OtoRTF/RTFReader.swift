@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // An RTF reader, from the published RTF specification (1.9.1) and nothing
-// else (PHASE5 §6). It works on bytes: a file is never turned into a
+// else (docs/frameworks/text.md §8). It works on bytes: a file is never turned into a
 // `String` before it is understood. What it reads: the font and colour
 // tables, character styles (font, size, bold, italic, underline, strike,
 // colours, super and subscript), paragraph styles (alignment, indents,

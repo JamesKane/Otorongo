@@ -4,10 +4,10 @@
 # A picture of the desktop for the README: a real headless session (menu bar, Dock, Finder's desktop) with
 # System Preferences, Terminal, Activity Monitor and TextEdit open, captured by the WindowServer itself.
 #
-#   tools/screenshot-desktop.sh [OUT.png]     (build everything first; default docs/img/desktop.png)
+#   tools/screenshot-desktop.sh [OUT.png]     (build everything first; default docs/images/desktop.png)
 set -u
 WT=$(cd "$(dirname "$0")/.." && pwd)
-OUT=${1:-$WT/docs/img/desktop.png}
+OUT=${1:-$WT/docs/images/desktop.png}
 R=${OTO_SMOKE_DIR:-/run/user/$(id -u)/oto/shot}; H=$R/home
 rm -rf "$R"; mkdir -p "$H/.config" "$H/Desktop" "$R/agents"; chmod 700 "$R"
 B=$WT/Packages

@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The compositor and the seat with real clients (PHASE2 P2.5, P2.6): a
-// headless WindowServer at 1000 Hz, and the C test client speaking Wayland
-// as an application does. Both run on the test's thread, in turn, so no
-// test waits on a roundtrip; each takes milliseconds.
+// The compositor and the seat with real clients
+// (docs/desktop/windowserver.md §5, §7): a headless WindowServer at 1000 Hz,
+// and the C test client speaking Wayland as an application does. Both run on
+// the test's thread, in turn, so no test waits on a roundtrip; each takes
+// milliseconds.
 
 import Foundation
 import Testing
@@ -322,8 +323,9 @@ extension Wlroots {
     }
 
     /// A submenu that would leave the display slides back just far enough,
-    /// and one that fits isn't moved (PHASE4 S1.5): the box wlroots is given
-    /// is in the root window's surface coordinates, whatever the parent.
+    /// and one that fits isn't moved (docs/desktop/windowserver.md §5.3): the
+    /// box wlroots is given is in the root window's surface coordinates,
+    /// whatever the parent.
     @Test func aNestedPopupSlidesOnlyAsFarAsTheDisplayEdge() throws {
         let h = try Harness()
         let c = try h.connect()
@@ -362,9 +364,9 @@ extension Wlroots {
     }
 
     /// C6 counts the watched surface's new content and nothing else
-    /// (PHASE4 S1.5): not an input that changes nothing, nor another
-    /// window's frame (which `inputLatency` alone would take), nor the
-    /// surface's own bare commits: the test client makes one every frame,
+    /// (docs/desktop/windowserver.md §3.2): not an input that changes nothing,
+    /// nor another window's frame (which `inputLatency` alone would take), nor
+    /// the surface's own bare commits: the test client makes one every frame,
     /// to ask for the next.
     @Test func aReplyIsOnlyTheWatchedSurfacesNewContent() throws {
         let h = try Harness()

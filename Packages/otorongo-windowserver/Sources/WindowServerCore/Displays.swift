@@ -9,8 +9,8 @@
 // layout coordinates; only the scene that draws an output subtracts its
 // origin. The first display is the **main display**, as on a Mac: the menu
 // bar and the Dock go there, new windows open there, and it sits at the
-// origin. Configuration storage moves to a preferences domain with output
-// management (P2.7); ADE's displays.ini lines are not imported.
+// origin. The arrangement is not saved (docs/desktop/windowserver.md §2.6);
+// ADE's displays.ini lines are not imported.
 
 /// A rectangle in layout coordinates.
 package struct Rect: Equatable, Sendable {

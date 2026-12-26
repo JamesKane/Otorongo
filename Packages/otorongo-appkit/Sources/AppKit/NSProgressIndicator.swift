@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSProgressIndicator (PHASE5 T2), drawn with Appearance's `progress`
+// NSProgressIndicator (docs/frameworks/appkit-controls.md §2), drawn with Appearance's `progress`
 // (determinate; verified, copying-1/2) and `progress.indeterminate` (the
-// barber pole; composed, no gallery image: REFERENCE-SCREENS §5). The bar is
+// barber pole; composed, no gallery image: docs/dev/reference-screens.md §5). The bar is
 // 16 px tall in a part 19 px high (shading below). The spinning style is not
 // built: it draws the bar's indeterminate form.
 

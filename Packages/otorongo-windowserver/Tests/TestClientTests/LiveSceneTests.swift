@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// oto-livescene (PHASE2 P2.12) makes a screen with the real WindowServer:
-// two windows over a white desktop, one active. The pixels say the frame,
-// the shadow and the active/inactive lights are where they should be. No
-// reference image is needed; refcheck's live scenes compare with those.
+// oto-livescene (docs/desktop/windowserver.md §9) makes a screen with the real
+// WindowServer: two windows over a white desktop, one active. The pixels say
+// the frame, the shadow and the active/inactive lights are where they should
+// be. No reference image is needed; refcheck's live scenes compare with those.
 
 import Foundation
 import Testing

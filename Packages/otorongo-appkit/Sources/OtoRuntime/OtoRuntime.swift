@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// OtoRuntime: `Selector` and action tables (PHASE3 P3.2,
-// docs/spikes/selector-decision.md). Natively there is no Objective-C
+// OtoRuntime: `Selector` and action tables (docs/frameworks/overview.md §2.8).
+// Natively there is no Objective-C
 // runtime, so a selector is a name and a class's actions are a table the
 // `@Responder` macro writes from its `@IBAction` methods. Under Objective-C
-// interop (Phase 8) none of this exists: `Selector` is the real `SEL`.
+// interop (docs/frameworks/overview.md §8) none of this exists: `Selector` is the real `SEL`.
 
 import Foundation
 

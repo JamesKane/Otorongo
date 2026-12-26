@@ -1,11 +1,11 @@
 #!/bin/sh
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# PHASE6 S3: the login window in a real (headless) session. loginwindow runs oto-greeter before it starts
+# The login window (docs/desktop/session.md §3) in a real (headless) session. loginwindow runs oto-greeter before it starts
 # the session; the smoke chooses the person with Return, types a wrong password (the session must not
 # start), then the right one (it must), using the greeter's fake authenticator so no PAM or account is needed.
 #   OTO_GREETER_PASSWORD=SECRET   asks the system's PAM instead (the service the port installs, `otorongo`): the person is
-#                                 the user running the smoke, SECRET their password (D8: the login window on a real stack)
+#                                 the user running the smoke, SECRET their password (the login window on a real stack)
 #
 #   tools/smoke/greeter.sh [tree]   (build the shell, windowserver and services first)
 set -u

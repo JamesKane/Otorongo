@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `org.freedesktop.portal.Desktop` (PHASE4 S7, FOREIGN-APPS §3): the portals
+// `org.freedesktop.portal.Desktop` (docs/desktop/foreign-apps.md §3.6): the portals
 // a foreign application finds on its session "bus", for the few things that
 // can be answered honestly here:
 //
@@ -9,7 +9,7 @@
 //             Finder.
 //
 //   FileChooser  OpenFile and SaveFile, answered with Otorongo's own panels
-//             (PortalFileChooser.swift, PHASE5 T3).
+//             (PortalFileChooser.swift, docs/desktop/shell.md §1.2).
 //
 // Screenshot is not here and is not advertised: it needs a capture UI that
 // the desktop doesn't have, and an application that finds no such interface

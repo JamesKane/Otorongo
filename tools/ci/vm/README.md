@@ -3,7 +3,7 @@
 When the `otorongo-ci` jail on `abyss-build` is unreachable, these scripts run
 the same checks in a local FreeBSD 15.1 amd64 VM under QEMU and KVM.
 
-- Copy them into a VM directory outside the repo (the Phase 1 one is
+- Copy them into a VM directory outside the repo (for example
   `~/Projects/desktop/otorongo-vm/`), with an ssh key `id_ed25519` and a
   cloud-init NoCloud `seed.iso` that creates a wheel user with that key and
   passwordless sudo, and touches `~/.cloud-init-done`.

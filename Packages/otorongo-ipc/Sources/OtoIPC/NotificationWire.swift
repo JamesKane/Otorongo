@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// How `dbus-bridge` and the notification banner talk (PHASE4 S7.N). The
+// How `dbus-bridge` and the notification banner talk (docs/desktop/foreign-apps.md §3.5). The
 // bridge is where applications call org.freedesktop.Notifications; the
 // banner is the shell process that draws what they say. One connection,
 // made by the banner to the bridge's own service (`ForeignMenuWire.serviceName`)

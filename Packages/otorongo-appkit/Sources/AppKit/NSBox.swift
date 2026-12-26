@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSBox (PHASE3 P3.5). A separator box draws Appearance's `rule.separator`
-// (horizontal) or `rule.separator.vertical`, verified in Phase 1
+// NSBox (docs/frameworks/appkit-controls.md §2). A separator box draws Appearance's `rule.separator`
+// (horizontal) or `rule.separator.vertical`, verified against the references
 // (appearance-1, display-1, keyboard-1). A titled primary box draws the
 // `groupbox` part, which no gallery reference shows (unverified; Jaguar's
 // panes use separators). The box's content view sits inside its border.

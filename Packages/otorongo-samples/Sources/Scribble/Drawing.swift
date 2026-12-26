@@ -2,7 +2,7 @@
 //
 // Scribble's model, with no view: colours and their text form, strokes and
 // the shapes they make, and what a drop means. Written for Otorongo's
-// samples (PHASE7 S6); not derived from any Apple sample code.
+// samples (docs/desktop/applications.md §8); not derived from any Apple sample code.
 
 import AppKit
 

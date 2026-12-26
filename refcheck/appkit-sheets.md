@@ -1,6 +1,6 @@
 # Sheets, drawers, the colour and font panels
 
-**Sheets and the colour panel have no gallery reference** (REFERENCE-SCREENS §5); the drawer has one, `mail-1` (see below). They are composed
+**Sheets and the colour panel have no gallery reference** (docs/dev/reference-screens.md §5); the drawer has one, `mail-1` (see below). They are composed
 from verified parts and stay unverified until a capture from 10.2.8 is available.
 
 - **Sheet:** `pinstripe` over the whole window, a 1-px grey (0.55) rim at the left, right
@@ -18,7 +18,7 @@ from verified parts and stay unverified until a capture from 10.2.8 is available
 ## Owner ruling (2026-12-02)
 
 The sheet and Save-panel form, and the colour panel, are built by inference from verified
-components (REFERENCE-SCREENS §5, step 3) for now. References are to be captured later from
+components (docs/dev/reference-screens.md §5, step 3) for now. References are to be captured later from
 real hardware (a Power Mac G4 tower, once the owner has an installer). Until then these three
 are "composed, unverified"; when captures exist, write recipes (`appkit-sheet@…`,
-`appkit-colorpanel@…`) and run them. Not a reason to hold T3.
+`appkit-colorpanel@…`) and run them. Not a reason to hold the panels back.

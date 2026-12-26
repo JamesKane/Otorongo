@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the Currency Converter sample (PHASE3 P3.9) asks of AppKit beyond
+// What the Currency Converter sample (docs/desktop/applications.md §8) asks of AppKit beyond
 // the controls: hiding and unhiding, the standard About panel, and the
 // field editor's Edit-menu validation.
 

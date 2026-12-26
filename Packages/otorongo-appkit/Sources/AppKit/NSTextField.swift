@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTextField, NSTextFieldCell and NSSecureTextField (PHASE3 P3.5).
+// NSTextField, NSTextFieldCell and NSSecureTextField (docs/frameworks/appkit-controls.md §2).
 //
-// Editing uses a field editor: an NSTextView (Phase 5 T1; Jaguar's is a
+// Editing uses a field editor: an NSTextView (Jaguar's is a
 // shared one, here each editing session makes its own, and the field stays
-// the first responder and forwards to it: PHASE5 §10). It is AppKit's
+// the first responder and forwards to it: docs/frameworks/appkit-text.md §5). It is AppKit's
 // own. The bezel is Appearance's `textfield` part, the
 // selection `textfield.selection`, and the keyboard focus halo `focusring`,
-// all verified in Phase 1 (keyboard-1, tasks-1, font-1); the caret is drawn
+// all verified against the references (keyboard-1, tasks-1, font-1); the caret is drawn
 // where the part draws it (x 4.5 + the text before it, rows 3 to h-3).
 //
 // Keys while editing: typing replaces the selection; Delete and forward

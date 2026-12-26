@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTableColumn and NSTableHeaderCell (PHASE4 S5.3).
+// NSTableColumn and NSTableHeaderCell (docs/frameworks/appkit-controls.md §4.3).
 //
 // From Apple's pages. A column's starting width (100), least width (10),
 // greatest width, and that it is editable are not on those pages. Apple's

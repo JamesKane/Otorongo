@@ -210,7 +210,7 @@ final class SpawnTests: XCTestCase {
     }
 
     /// The child's signals start at their defaults, unblocked, whatever the
-    /// calling thread has blocked (P1.2's finding, for posix_spawn).
+    /// calling thread has blocked (docs/dev/engineering.md §8, for posix_spawn).
     func testABlockedSignalInTheCallerIsNotInherited() {
         var block = sigset_t(), old = sigset_t()
         sigemptyset(&block)

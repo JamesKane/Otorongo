@@ -1,10 +1,10 @@
 # otorongo-devtools
 
-See [docs/ARCHITECTURE.md §6.1](../../docs/ARCHITECTURE.md) for what this package is and what it may depend on, and [docs/PHASE1.md](../../docs/PHASE1.md) for its Phase 1 work.
+See [docs/overview/architecture.md §6.1](../../docs/overview/architecture.md) for what this package is and what it may depend on, and [docs/dev/build-and-test.md](../../docs/dev/build-and-test.md) for how its tools are used.
 
 ## otorongo-bundle
 
-Makes `Name.app` from a built SwiftPM executable: `Contents/<FreeBSD|Linux>/<exe>` (ADR-0006), the package's
+Makes `Name.app` from a built SwiftPM executable: `Contents/<FreeBSD|Linux>/<exe>` (docs/desktop/services.md §5.1), the package's
 resource bundles (`Pkg_Target.bundle` on FreeBSD, `.resources` on Linux) in `Contents/Resources`, and an
 `Info.plist` from an optional template plus flags.
 

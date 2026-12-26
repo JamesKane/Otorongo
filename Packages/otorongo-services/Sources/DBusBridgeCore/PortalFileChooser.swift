@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `org.freedesktop.portal.FileChooser` (PHASE5 T3): a foreign application
+// `org.freedesktop.portal.FileChooser` (docs/desktop/foreign-apps.md §3.6): a foreign application
 // asks for a file to open or a name to save, and gets Otorongo's own Open or
 // Save panel instead of drawing one of its own. The bridge only parses the
 // request and builds the answer; the panel is a program of its own

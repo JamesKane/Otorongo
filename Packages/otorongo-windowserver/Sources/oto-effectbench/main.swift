@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-effectbench: the effect lanes of the frame-contract benches
-// (docs/EFFECTS.md §5; run by tools/bench/otorongo-windowserver.sh). A
-// headless WindowServer and a test client in one process, effects ON
-// (reduce-effects off, the default durations), one effect after another
-// started the moment the last ends, so an effect is in flight for most of the
-// measured frames. It reports what the C1 benches report, in the same words,
-// so the gate reads them the same way:
+// (docs/desktop/windowserver.md §6.5; run by
+// tools/bench/otorongo-windowserver.sh). A headless WindowServer and a test
+// client in one process, effects ON (reduce-effects off, the default durations),
+// one effect after another started the moment the last ends, so an effect is in
+// flight for most of the measured frames. It reports what the C1 benches report,
+// in the same words, so the gate reads them the same way:
 //
 //   oto-effectbench LANE [--hz N] [--frames N] [--warmup N] [--windows N]
 //                        [--assert-missed-permille N] [--assert-cost-p99-us N]

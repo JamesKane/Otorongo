@@ -1,13 +1,14 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The rest of the standard protocols (PHASE2 P2.7): pointer constraints and
-// relative pointer, explicit sync, output management, text input and input
-// method, idle notify and idle inhibit, and the foreign-toplevel lists the
-// shell reads. From ADE (e329b0c2^/381a0bc4, undertow PointerConstraints,
-// ExplicitSync, OutputManagement, TextInput and DisplaySleep), relicensed
-// BSD-2-Clause by the owner. Changed from ADE: no displays.ini or
-// energy.ini (preferences domains arrive with System Preferences), and the
-// displays do not sleep yet; idle state is reported, not acted on.
+// The rest of the standard protocols (docs/desktop/windowserver.md §4.1):
+// pointer constraints and relative pointer, explicit sync, output management,
+// text input and input method, idle notify and idle inhibit, and the
+// foreign-toplevel lists the shell reads. From ADE (e329b0c2^/381a0bc4,
+// undertow PointerConstraints, ExplicitSync, OutputManagement, TextInput and
+// DisplaySleep), relicensed BSD-2-Clause by the owner. Changed from ADE: no
+// displays.ini or energy.ini (preferences domains arrive with System
+// Preferences), and the displays do not sleep yet; idle state is reported, not
+// acted on.
 //
 // Rules kept: a listener's context is the object it is about, because
 // wlroots 0.20 emits several of these signals with NULL data (ADE §2.94);
@@ -334,8 +335,8 @@ final class TextInputEntry {
 /// surface gets the keyboard; the enabled one on the focused surface is
 /// active, its state goes to the input method, and the method's commits
 /// come back to it. Nothing here logs text: a commit can be a password.
-/// (The method's keyboard grab and candidate popups are deferred: P2.7's
-/// Done note.)
+/// (The method's keyboard grab and candidate popups are not built:
+/// docs/desktop/windowserver.md §15.)
 @safe // holds compositor-owned pointers only while its destroy listener keeps it registered, and frees its own listeners in deinit; pointer members stay unsafe-typed, so each dereference is marked `unsafe`
 package final class TextInputRelay {
     private unowned let compositor: Compositor

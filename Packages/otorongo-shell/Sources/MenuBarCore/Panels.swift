@@ -1,16 +1,16 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The system menu's two panels (PHASE4 S2.5). Both are ordinary windows of
-// the shell's, which the WindowServer never makes the application in front.
+// The system menu's two panels (docs/desktop/shell.md §3.3). Both are ordinary
+// windows of the shell's, which the WindowServer never makes the application in
+// front.
 //
-// About This Computer follows the layout verified against `aboutgui` in
-// Phase 3 (RefCheckApp's scene), with Otorongo's own words and this
+// About This Computer follows the layout verified against `aboutgui`
+// (RefCheckApp's scene), with Otorongo's own words and this
 // machine's figures. Where Jaguar has its Mac OS X logo there is our mark
 // (the owner's panther head), the X's size and place: 100 points square,
 // 14 down, in the middle (the X spans 94-193 across and 14-138 down in
 // `aboutgui`'s content). Under it, where "Mac OS X" is, the name.
-// More Info… starts System Profiler, as Jaguar's starts Apple System Profiler
-// (backlog D42).
+// More Info… starts System Profiler, as Jaguar's starts Apple System Profiler.
 //
 // Log Out asks first, in a small titled panel: Jaguar's is a borderless
 // alert, which AppKit can't draw yet (a recorded deviation). Its words are

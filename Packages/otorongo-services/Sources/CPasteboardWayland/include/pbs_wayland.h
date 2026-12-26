@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
  * pbs's connection to the WindowServer: the seat's selection through
- * ext-data-control (PHASE4 S4.2, P4.0c), which the privileged socket alone
+ * ext-data-control (docs/desktop/services.md §4.2), which the privileged socket alone
  * offers. Only what pbs does: hear of the selection, read from its offer,
  * and make it ours. The primary selection is left alone.
  */

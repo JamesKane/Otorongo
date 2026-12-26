@@ -1,7 +1,7 @@
 // swift-tools-version:5.9
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// The Phase 3 action-path probe (PHASE3 P3.0b), for the owner to build on a
+// The action-path probe (docs/frameworks/overview.md §4.3), for the owner to build on a
 // Mac with Xcode's toolchain: `swift run ActionProbe`. It proves the
 // two-SDK action shim on a plain NSObject controller before AppKit is built
 // on it. On a Mac `@Responder` expands to nothing (samples/otorongo-actions)

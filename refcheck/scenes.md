@@ -1,4 +1,4 @@
-# Scene checks: whole screens (PHASE1 §1.1 item 4, P1.17, P1.19)
+# Scene checks: whole screens (docs/dev/reference-screens.md §2)
 
 ## Final verdicts (2026-11-28)
 
@@ -17,7 +17,7 @@ All nine scenes pass `otorongo-refcheck`. Every accepted difference lies inside 
 | `font-1` | PASS (with 12 accepted) | 12 |
 
 
-## Live scenes: the WindowServer's own screen (PHASE2 P2.12)
+## Live scenes: the WindowServer's own screen (docs/desktop/windowserver.md §9 and §13.4)
 
 `otorongo-refcheck scene` makes these with `oto-livescene`: a headless
 WindowServer and a test client in one process, the window placed at the
@@ -36,7 +36,7 @@ The shadow samples (beside the window, under it, the corners) are within
 No reference shows an inactive window over a plain background, so the
 inactive shadow takes the §5 route (`window-shadow-inactive.md`).
 
-## Live AppKit windows (PHASE3 P3.10)
+## Live AppKit windows
 
 The same live path, with a real AppKit app instead of the test client:
 `oto-livescene --app` starts `RefCheckApp` (`Packages/otorongo-integration`)
@@ -70,10 +70,10 @@ and `scenes/appkit-*.plist`; a `crop` judges one control.
 | `activitymonitor-tasks-2` (Activity Monitor's Process Listing, More Info open, 2026-12-17) | **PASS (with accepted)** | the lights, the stepper at 13×22, the scroller thumb's ends, the tab ends, the open disclosure glyph | `gadget.*-active`, `stepper@timedate-1`, `scroller-v`, `tabs`, `disclosure@tasks-1`; masks: every text area (a substitute font), the bitmap strings of the list |
 | `activitymonitor-tasks-3` (Activity Monitor's Process Listing, Statistics tab, 2026-12-17) | **PASS (with accepted)** | the lights, the stepper at 13×22, the scroller thumb's ends, the tab ends, the open disclosure glyph | `gadget.*-active`, `stepper@timedate-1`, `scroller-v`, `tabs`, `disclosure@tasks-1`; masks: every text area (a substitute font), the bitmap strings of the list |
 
-Every control here is pixel-identical (within 1 level) to Phase 1's own part
+Every control here is pixel-identical (within 1 level) to the part's own
 render of the same crop; the accepted regions are those parts' recorded
 deviations, which these crops' scan lines now cross. Text and the Apple
-logo are masked, as in Phase 1. Tab panes and the Open panel's dialog
+logo are masked, as in the part scenes. Tab panes and the Open panel's dialog
 pinstripe are drawn by stand-in views (`NSTabView` and `NSOpenPanel` come
 later), and the Open panel's own focus halo (`focusring.outside`) is not
 judged: an ordinary field's halo is, on `keyboard-1`.
@@ -102,7 +102,7 @@ PASS, "PASS (with N accepted)", or FAIL for anything unaccepted.
 | `openfile` | **FAIL** | 21 | 1 | 0.10 % | `popup@appearance-1`, `parts-containers` (browser.arrow), `scroller-h`, `scroller-v`, `button-regular@shutdownwindow-1`, `button-disabled@openfile` |
 | `font-1` | **PASS (with 12 accepted)** | 12 | 0 | 0.16 % | `popup-small-pulldown@font-1`, `scroller-v` |
 
-Masked everywhere: the window shadow (the WindowServer draws it, Phase 2),
+Masked everywhere: the window shadow (the WindowServer draws it),
 text runs (Noto Sans for Lucida Grande), and icons and the padlock (own
 artwork). Also masked: the Mac OS X logo and wordmark (`aboutgui`); the
 calendar, clock face and month/year arrows (`timedate-1`, no part yet); and,

@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 import PackageDescription
 
-// Tests only (ARCHITECTURE §6.1): AppKit apps under a headless WindowServer,
+// Tests only (docs/overview/architecture.md §6.1): AppKit apps under a headless WindowServer,
 // each run as a process, driven with virtual input and checked on the
 // WindowServer's capture. No kit depends on this package, and it depends on
 // the WindowServer only through its built binaries.
@@ -28,7 +28,7 @@ let package = Package(
             .product(name: "OtoPlatform", package: "otorongo-platform"),
             .product(name: "OtoIPC", package: "otorongo-ipc"),
         ], swiftSettings: [.strictMemorySafety(), .treatWarning("StrictMemorySafety", as: .error), .unsafeFlags(["-Xfrontend", "-disable-cross-import-overlays"])]),
-        // Real AppKit windows for the live reference checks (PHASE3 P3.10),
+        // Real AppKit windows for the live reference checks (docs/dev/build-and-test.md §6),
         // placed and captured by the WindowServer's `oto-livescene --app`.
         .executableTarget(name: "RefCheckApp", dependencies: [
             .product(name: "OtoAppKit", package: "otorongo-appkit"),

@@ -1,8 +1,9 @@
 /* SPDX-License-Identifier: BSD-2-Clause
  *
- * otorongo_workspace_v1 (PHASE4 S5.5): the running applications, pushed to
- * any client that asks. The wire side only; what is listed is Swift's
- * (Workspace.swift). C for the same reason as the rest of this target.
+ * otorongo_workspace_v1 (docs/desktop/windowserver.md §4.4): the running
+ * applications, pushed to any client that asks. The wire side only; what is
+ * listed is Swift's (Workspace.swift). C for the same reason as the rest of
+ * this target.
  */
 #include "cwlroots.h"
 #include "otorongo-workspace-v1-protocol.h"

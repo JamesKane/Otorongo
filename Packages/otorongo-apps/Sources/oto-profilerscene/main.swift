@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // oto-profilerscene: System Profiler's window with the Orange Pi's recorded
-// facts, drawn off screen into a PNG (backlog D42; there is no reference
+// facts, drawn off screen into a PNG (docs/desktop/applications.md §6; there is no reference
 // screenshot, refcheck/systemprofiler-composed.md). A development tool, not
 // part of the product.
 //

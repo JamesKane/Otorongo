@@ -4,10 +4,10 @@
 *.xcodeproj/
 Package.resolved.bak
 
-# Scratch imports from the ADE tree (see docs/SALVAGE.md)
+# Scratch imports from the ADE tree (see docs/dev/engineering.md §2.3)
 /import/
 
-# Jaguar reference screenshots are never committed (docs/REFERENCE-SCREENS.md §3)
+# Jaguar reference screenshots are never committed (docs/dev/reference-screens.md §3)
 /reference/
 **/macosx102*.png
 
@@ -17,7 +17,7 @@ Package.resolved.bak
 .DS_Store
 *.swp
 
-# refcheck output (PHASE1 P1.16): renders, differences, reports
+# refcheck output (docs/dev/reference-screens.md): renders, differences, reports
 /refcheck/out/
 
 # Python bytecode from tools

@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// What the Dock shows (PHASE4 S3.6): the applications kept in it, then those
-// that run and aren't, a separator, and the Trash. Which application a
-// running one is comes from `lsd`, by its process: never by its app id,
-// which any program may claim.
+// What the Dock shows (docs/desktop/shell.md §4.1): the applications kept in
+// it, then those that run and aren't, a separator, and the Trash. Which
+// application a running one is comes from `lsd`, by its process: never by its
+// app id, which any program may claim.
 
 import WaylandClient
 
@@ -143,8 +143,8 @@ package struct DockModel: Equatable, Sendable {
             out[out.count - 1].windows = said.windows
         }
         // After the separator, an icon for each minimised window: its
-        // application's. (Jaguar showed the window's own picture: D5 puts
-        // that in Phase 6.)
+        // application's. (Jaguar showed the window's own picture:
+        // docs/desktop/shell.md §4.6.)
         let windows: [DockTile] = minimized.compactMap { id in
             guard let owner = running.first(where: { $0.windows.contains { $0.id == id } }),
                   let window = owner.windows.first(where: { $0.id == id }) else { return nil }

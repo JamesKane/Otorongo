@@ -12,5 +12,5 @@
 ## Deviations (deliberate)
 
 - text is drawn in the substitute font (masked): widths differ by a few px; each title's ink starts within 2 px of the reference
-- system menu: a placeholder mark, not Apple's (P4.0e), masked
+- system menu: a placeholder mark, not Apple's (docs/desktop/shell.md §3.1), masked
 - extras hang from the right, so the narrower clock puts the volume 4 px right; masked here, its drawing is status.volume.3

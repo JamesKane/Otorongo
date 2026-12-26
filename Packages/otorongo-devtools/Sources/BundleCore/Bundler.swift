@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `otorongo-bundle`'s work (PHASE3 P3.8, ADR-0006, SERVICES-IPC-BUNDLES §5):
+// `otorongo-bundle`'s work (docs/desktop/services.md §5):
 // turn a SwiftPM product into an application bundle,
 //
 //   Foo.app/Contents/Info.plist
 //   Foo.app/Contents/PkgInfo            "APPL????"
-//   Foo.app/Contents/<platform>/Foo     the executable (ADR-0006: `FreeBSD`, `Linux`; not `MacOS`)
+//   Foo.app/Contents/<platform>/Foo     the executable (docs/desktop/services.md §5.1: `FreeBSD`, `Linux`; not `MacOS`)
 //   Foo.app/Contents/Resources/…        the resources folder, and the package's SwiftPM resource
 //                                       bundles (`.bundle` on FreeBSD, `.resources` on Linux), copied
 //                                       or linked
@@ -344,7 +344,7 @@ package enum Bundler {
         return info
     }
 
-    /// The `Contents/` directory name for this host's executables (ADR-0006).
+    /// The `Contents/` directory name for this host's executables (docs/desktop/services.md §5.1).
     package static var hostPlatform: String {
         #if os(FreeBSD)
         "FreeBSD"

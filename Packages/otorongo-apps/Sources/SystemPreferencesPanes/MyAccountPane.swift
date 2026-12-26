@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// My Account (PHASE6 S2), composed: the gallery has no picture of it
+// My Account (docs/desktop/applications.md §7.4), composed: the gallery has no picture of it
 // (`refcheck/sysprefs-myaccount-composed.md`). It shows who is logged in (the
 // name, the short name, the picture) and has the entry for changing the
 // password. **Changing the password is not built**: the button says so, no

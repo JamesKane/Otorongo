@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// `dbus-bridge` (PHASE4 S6.2, FOREIGN-APPS §3): what a foreign application
-// takes for its session bus, and never a bus (ADR-0005). It answers
+// `dbus-bridge` (docs/desktop/foreign-apps.md §3): what a foreign application
+// takes for its session bus, and never a bus (docs/overview/architecture.md §8.5). It answers
 // org.freedesktop.DBus for each connection, ServiceUnknown for every other
 // name, and serves GTK windows' menus as MenuWire.
 //
@@ -68,7 +68,7 @@ let host = MenuServiceHost(registration: registration)
 host.say = say
 let bridge = DBusBridge(server: server, publisher: host)
 bridge.say = say
-// org.freedesktop.Notifications, shown by the banner (PHASE4 S7.N).
+// org.freedesktop.Notifications, shown by the banner (docs/desktop/foreign-apps.md §3.5).
 if let hub = NotificationHub(server: server) {
     hub.say = say
     bridge.notifications = hub
@@ -76,13 +76,13 @@ if let hub = NotificationHub(server: server) {
     say("can't serve org.freedesktop.Notifications")
 }
 // Owned from the start: Qt decides at its own start whether a global menu
-// exists (PHASE4 S7.Q).
+// exists (docs/desktop/foreign-apps.md §2.4).
 let registrar = AppMenuRegistrar(uniqueName: { [server] in server.uniqueName(of: $0) })
 registrar.say = say
 server.register(registrar)
 bridge.registrar = registrar
 host.onControl = { bridge.adoptControl($0) }
-// The portals and FileManager1 (PHASE4 S7): answered here, done through lsd
+// The portals and FileManager1 (docs/desktop/foreign-apps.md §3.6, §3.7): answered here, done through lsd
 // and the Finder without ever waiting for either.
 let portalBackend = LaunchServicesBackend()
 if !Portals.install(on: server, backend: portalBackend, say: say) { say("can't answer for the portals") }

@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
 // The running applications, as every client may have them
-// (otorongo-workspace-v1, PHASE4 S5.5, **Proposed**): NSWorkspace's list.
-// Its members are the applications the WindowServer keeps something about
+// (otorongo-workspace-v1, docs/desktop/windowserver.md §4.4): NSWorkspace's
+// list. Its members are the applications the WindowServer keeps something about
 // (`appMemory`): from the first window on screen, or the first word of
 // where its menus are, until the last connection ends.
 

@@ -27,13 +27,13 @@ GIMP_RUN_DEPENDS=	gimp:graphics/gimp-app
 
 # The icon theme (share/icons/Otorongo) needs its icon-theme.cache: graphics/gtk-update-icon-cache ships a pkg trigger that
 # makes it for every package installing under share/icons, but only for packages installed after it, so the dependency
-# fixes the order (D4: with GTK installed first the cache was there; without it, none).
+# fixes the order (with GTK installed first the cache was there; without it, none).
 RUN_DEPENDS+=	gtk-update-icon-cache:graphics/gtk-update-icon-cache
 
 OTO_BUILD_STEPS=	otorongo-devtools:otorongo-foreign
 
 # Firefox reads <install dir>/distribution/policies.json; www/firefox installs under ${PREFIX}/lib/firefox (MOZILLA is the
-# port's name; ESR ports use their own directory, see docs/PORTS.md).
+# port's name; ESR ports use their own directory, see docs/dev/packaging.md §1.5).
 FIREFOX_DIR=	lib/firefox
 DOCSDIR=	${PREFIX}/share/doc/${PORTNAME}${PKGNAMESUFFIX}
 
@@ -50,7 +50,7 @@ do-install:
 	${INSTALL_DATA} ${WRKSRC}/tools/foreign/settings.ini ${STAGEDIR}${PREFIX}/share/otorongo/foreign/settings.ini
 	${INSTALL_DATA} ${FILESDIR}/policies.json ${STAGEDIR}${PREFIX}/${FIREFOX_DIR}/distribution/policies.json
 	${INSTALL_DATA} ${FILESDIR}/QT.md ${STAGEDIR}${DOCSDIR}/QT.md
-	${INSTALL_DATA} ${WRKSRC}/docs/FOREIGN-THEME.md ${STAGEDIR}${DOCSDIR}/FOREIGN-THEME.md
+	${INSTALL_DATA} ${WRKSRC}/docs/desktop/foreign-apps.md ${STAGEDIR}${DOCSDIR}/foreign-apps.md
 
 post-install:
 	cd ${STAGEDIR}${PREFIX} && ${FIND} share/themes/Otorongo-Aqua share/icons/Otorongo share/otorongo/foreign \
@@ -58,7 +58,7 @@ post-install:
 	cd ${STAGEDIR}${PREFIX} && ${FIND} share/themes/Otorongo-Aqua share/icons/Otorongo share/otorongo/foreign -type d | \
 		${SORT} -r | ${SED} -e 's|^|@dir |' >>${TMPPLIST}
 	@${ECHO_CMD} "share/doc/${PORTNAME}${PKGNAMESUFFIX}/QT.md" >>${TMPPLIST}
-	@${ECHO_CMD} "share/doc/${PORTNAME}${PKGNAMESUFFIX}/FOREIGN-THEME.md" >>${TMPPLIST}
+	@${ECHO_CMD} "share/doc/${PORTNAME}${PKGNAMESUFFIX}/foreign-apps.md" >>${TMPPLIST}
 	@${ECHO_CMD} "@dir share/doc/${PORTNAME}${PKGNAMESUFFIX}" >>${TMPPLIST}
 	@${ECHO_CMD} "${FIREFOX_DIR}/distribution/policies.json" >>${TMPPLIST}
 	@${ECHO_CMD} "@dir ${FIREFOX_DIR}/distribution" >>${TMPPLIST}

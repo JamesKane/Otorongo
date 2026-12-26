@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: BSD-2-Clause
 #
-# Shared by the PHASE6 "Jaguar user's checklist" smokes (finder-watch.sh, effects.sh, gtktheme.sh): a
+# Shared by smokes of the acceptance checklist (docs/overview/roadmap.md §1.1: finder-watch.sh, effects.sh, gtktheme.sh): a
 # headless loginwindow session with the real WindowServer, bootstrapd, lsd, the Finder and, when asked, the
 # Dock. Sourced, not run. The caller sets WT (the tree) first and, to start the Dock, OTO_SMOKE_DOCK=1.
 #

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// NSTableView (PHASE4 S5.3): rows in columns, all one height, cell-based and
+// NSTableView (docs/frameworks/appkit-controls.md §4): rows in columns, all one height, cell-based and
 // view-based over one row structure.
 //
 // **Rows** are numbers; where one is, is arithmetic. Only the rows that show
@@ -33,7 +33,7 @@
 // Not here yet: editing, rows of different heights, row views, columns
 // resized or moved by dragging, column selection and type select.
 //
-// **Dragging rows** (S5.6, NSTableDragging.swift).
+// **Dragging rows** (NSTableDragging.swift).
 
 @_spi(Otorongo) internal import Appearance
 

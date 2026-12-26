@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: BSD-2-Clause
 //
-// Controls (PHASE3 P3.5): each control's states drawn by AppKit equal the
+// Controls (docs/frameworks/appkit-controls.md §2): each control's states drawn by AppKit equal the
 // same Appearance parts drawn directly (the parts are verified against the
 // references; these tests prove AppKit lays them out the same), and their
 // behaviour follows Cocoa.

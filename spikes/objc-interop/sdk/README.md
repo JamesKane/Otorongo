@@ -1,6 +1,6 @@
-# Clean-room mini-SDK (spike only)
+# Clean-room mini-SDK (experiment only)
 
-Everything here is written for the Otorongo ObjC-interop spike from public ABI
+Everything here is written for the Otorongo ObjC-interop experiment from public ABI
 knowledge (SPDX: BSD-2-Clause). Nothing here is copied from Apple's SDK, objc4
 (APSL) or any GPL source.
 
