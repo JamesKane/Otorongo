@@ -45,12 +45,19 @@ These rules bind every change. How to build, test and check is in
 | Source | Rule |
 |---|---|
 | GPL code, Darling in particular, and GPL compositors | **Never consulted.** |
-| GNUstep (LGPL) and Apple's APSL-2.0 sources (CoreFoundation, objc4 and the like) | Not consulted. A later decision may allow, but never require, consulting them. |
+| GNUstep's sources (LGPL; its tools, examples and configuration are GPL) | Not consulted for code of our own. Compiling against its installed headers is using it, and is allowed (below). |
+| Apple's APSL-2.0 sources (CoreFoundation, objc4 and the like) | Not consulted. A later decision may allow, but never require, consulting them. |
 | Apple's public documentation; the shape of the public API as published (class, method and constant names, declared behaviour) | Allowed. |
 | Cocotron (MIT), BSD-, MIT- and ISC-licensed code | Allowed, with attribution as in §2.1. |
 | ADE, the earlier desktop by the same author | Allowed (§2.3). |
 
-**Dynamically linked LGPL libraries are allowed.** cairo is used under its MPL-1.1 option.
+**An LGPL library may be used only if it is linked dynamically.** No LGPL source or object file goes
+into this repository or into one of our binaries: never static, never vendored. cairo is used under its
+MPL-1.1 option. GNUstep's Foundation (`gnustep-base`) may be linked this way, built without `libbfd`
+(with it the whole library becomes GPL); nothing of ours links, copies from or ships its GPL tools.
+`libobjc2`, the Objective-C runtime from the same project, is MIT and may be used. Neither is used yet.
+Each library one of them brings along is checked and listed in [LICENSES.md](../../LICENSES.md) before
+it is added.
 
 **A protocol is an interface, and an interface cannot be restricted by a licence.** A protocol
 description under a copyleft licence (GTK's `gtk-shell.xml`, KDE's application-menu protocol) may be
@@ -518,5 +525,5 @@ compositor's side is in [windowserver.md §14](../desktop/windowserver.md).
 - Five modules report unmarked unsafe uses as warnings that only `tools/dev build` rejects (§6.1).
 - No Swift compiler for FreeBSD aarch64 is packaged; the contention behaviour of `Synchronization.Mutex`
   is unmeasured there.
-- GNUstep and Apple's APSL sources stay unconsulted until a decision allows them (§2.2).
+- Apple's APSL sources stay unconsulted until a decision allows them (§2.2).
 - The cause of the "not in scope" first build after files are added (§10.5) is unknown.
