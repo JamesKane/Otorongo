@@ -9,7 +9,7 @@
 
 **The Mac OS X 10.2 Jaguar desktop, rebuilt in Swift on FreeBSD and Wayland,
 with a Cocoa-shaped SDK, and built to become the framework layer of
-AbyssBSD-Rust's macOS personality.**
+AbyssBSD's macOS personality.**
 
 ## 2. Who it is for
 
@@ -31,7 +31,7 @@ non-goal.
 `.app` bundles, `defaults` and `open`. On Otorongo they write applications
 with the same concepts and, as far as Jaguar's API reaches, the same
 spellings, in Swift. What they learn transfers both ways. Code written for
-Otorongo's frameworks is code written for the frameworks AbyssBSD-Rust's macOS
+Otorongo's frameworks is code written for the frameworks AbyssBSD's macOS
 personality will carry ([PERSONALITY-BRIDGE.md](PERSONALITY-BRIDGE.md)).
 
 ## 3. The five commitments
@@ -70,7 +70,7 @@ personality will carry ([PERSONALITY-BRIDGE.md](PERSONALITY-BRIDGE.md)).
    shaped properly, and the type is chosen for legibility. Nothing nags: no
    pop-up stream, and no notification centre (Jaguar had none).
 5. **Upstream-shaped and adoptable.** BSD-2-Clause. No GPL code consulted.
-   No message bus. The same binaries run on FreeBSD and on AbyssBSD-Rust.
+   No message bus. The same binaries run on FreeBSD and on AbyssBSD.
    Services are the kind that map onto Mach bootstrap ports later.
 
 ## 4. What it is made of
@@ -81,7 +81,7 @@ personality will carry ([PERSONALITY-BRIDGE.md](PERSONALITY-BRIDGE.md)).
 | Frameworks | `AppKit`, `CoreGraphics`, the text system, `CoreFoundation`-style services, built on the toolchain's Foundation | Cocoa, ApplicationServices (Quartz 2D, ATS) |
 | Services | bootstrap registry, pasteboard, distributed notifications, Launch Services, preferences, menus | `mach_init`/bootstrap, `pbs`, `notifyd`, Launch Services, `CFPreferences` |
 | WindowServer | A Swift Wayland compositor on wlroots | Quartz Compositor / WindowServer with Quartz Extreme |
-| OS | FreeBSD 15.x (or AbyssBSD-Rust) on amd64 and aarch64 | Darwin 6 |
+| OS | FreeBSD 15.x (or AbyssBSD) on amd64 and aarch64 | Darwin 6 |
 
 [ARCHITECTURE.md](ARCHITECTURE.md) has the full picture.
 
@@ -102,7 +102,7 @@ personality will carry ([PERSONALITY-BRIDGE.md](PERSONALITY-BRIDGE.md)).
   - the hard-won lessons in `HANDOFF.md`.
 
   [SALVAGE.md](SALVAGE.md) lists the verdict for each module.
-- **From AbyssBSD-Rust**: the licence and provenance rules, the no-bus rule,
+- **From AbyssBSD**: the licence and provenance rules, the no-bus rule,
   feature probing, the no-silent-stubs rule, and the personality design
   itself.
 - **From Apple**: the public documentation of Mac OS X 10.2 and its API as
@@ -125,7 +125,7 @@ What we deliberately **do not** borrow from ADE:
   macOS personality is 64-bit amd64/aarch64 only; this is accepted
   ([ADR-0001](adr/0001-swift-amd64-arm64.md)).
 - **Running Mac binaries.** Native Otorongo runs FreeBSD ELF programs. Mach-O
-  belongs to the AbyssBSD-Rust personality, which Otorongo feeds but does not
+  belongs to the AbyssBSD personality, which Otorongo feeds but does not
   contain.
 - **Classic, Carbon, AppleScript, Sherlock, iChat, iTunes.** Out of scope.
   Some may return as later "Jaguar parity" items, implemented as ordinary
@@ -149,4 +149,4 @@ Jaguar-style login window. They get:
 
 A Mac developer can take a small Jaguar-era Swift/AppKit sample, build it with
 `swift build` plus a bundling step, and run it as `Sample.app`. The same
-binaries run on AbyssBSD-Rust.
+binaries run on AbyssBSD.

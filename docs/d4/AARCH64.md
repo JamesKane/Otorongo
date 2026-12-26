@@ -1,8 +1,8 @@
 # D4 on aarch64: the smoke scripts in an AbyssBSD guest
 
-Backlog row D4 (`docs/RELEASE2-BACKLOG.md`). The owner's ruling: the ports build runs in the amd64 guest (`AMD64.md`); on
+Backlog row D4 (AbyssBSD's backlog). `tools/swift-cross` and `cargo xtask` below are AbyssBSD's. The owner's ruling: the ports build runs in the amd64 guest (`AMD64.md`); on
 aarch64 only the **smoke scripts** run, against the cross-built install in a QEMU guest of our kernel. Run 2026-12-20,
-QEMU 11.1.3 (TCG, no KVM), 4 CPUs, 4 GiB, board-root image of this repository's HEAD (`cargo xtask --remote image --arch aarch64
+QEMU 11.1.3 (TCG, no KVM), 4 CPUs, 4 GiB, board-root image of AbyssBSD's HEAD (`cargo xtask --remote image --arch aarch64
 --release --root board`), FreeBSD 15.2 userland, packages from the FreeBSD 15 aarch64 repository.
 
 **Result: all 21 applicable smokes pass; 1 (the SDK client) is not applicable.** The Qt menu smoke failed in the first run and

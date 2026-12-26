@@ -1,6 +1,6 @@
 # D3 on aarch64: WindowServer on AbyssBSD's own DRM, libinput, seatd and evdev (QEMU guest)
 
-Backlog row D3 (`docs/RELEASE2-BACKLOG.md`). The compositor and VT design is in [SESSION.md](SESSION.md). This file is the
+Backlog row D3 (AbyssBSD's backlog). `tools/swift-cross` and `cargo xtask` below are AbyssBSD's, and this was run when Otorongo sat at `desktop/otorongo` in its repository. The compositor and VT design is in [SESSION.md](SESSION.md). This file is the
 aarch64 guest's result, 2026-12-20. Source: commit `ea631727` plus the fix below.
 
 **Result: steps 3, 4 and 5 pass** in a QEMU aarch64 guest running our kernel (AbyssBSD, FreeBSD 15.2 userland) under

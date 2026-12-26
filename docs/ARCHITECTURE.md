@@ -35,7 +35,7 @@
  │     │ loginwindow supervises everything above (session leader)            │
  └─────┼─────────────────────────────────────────────────────────────────────┘
        │ DRM/KMS · libinput · seatd · devd · sound(4) · mixer(3) · PAM
- ┌─────▼──────────── FreeBSD 15.x  (or AbyssBSD-Rust, same ABI) ─────────────┐
+ ┌─────▼──────────── FreeBSD 15.x  (or AbyssBSD, same ABI) ─────────────┐
  └───────────────────────────────────────────────────────────────────────────┘
 ```
 

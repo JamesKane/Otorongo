@@ -2,18 +2,24 @@
 
 A Mac OS X 10.2 Jaguar work-alike desktop in Swift on FreeBSD and Wayland.
 **Resuming? Read [docs/HANDOFF.md](docs/HANDOFF.md) first.**
-It is also the foundation for AbyssBSD's macOS personality. Start with
+Otorongo is its own project. It runs on FreeBSD 15 and on AbyssBSD, and its
+libraries and desktop are meant to be usable on other BSDs. It is also the
+foundation for AbyssBSD's macOS personality. Start with
 [README.md](README.md), then [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Related trees (read-only from here)
 
+Nothing in this repository may depend on a file outside it.
+
 - `https://github.com/JamesKane/AbyssBSD/tree/7fd8e016698e/desktop`: ADE, the prior Jaguar-style desktop.
   Rust at HEAD; the Swift version is at commit `e329b0c2^`. See
   [docs/SALVAGE.md](docs/SALVAGE.md).
-- The repository root (this tree sits at `desktop/otorongo/` in it): the target OS. Read
-  `docs/macos-personality-design.md` and ADR-0007 there, and the root `CLAUDE.md`, whose rules apply
-  here too (the stricter one wins).
-- Scoria is deferred indefinitely (ADR-0041 in the repository root). Do not design
+- AbyssBSD (`https://github.com/JamesKane/AbyssBSD`): one of the systems Otorongo runs on, and the
+  user of its kits (the macOS personality, `docs/designs/darwin.md` there; the installer, `installer/`
+  there). It holds this repository as a git submodule at `desktop/otorongo`, and builds its packages
+  with its own `tools/swift-cross`. A change here reaches AbyssBSD when its submodule pointer moves;
+  a change that breaks `otorongo-platform`, `otorongo-ipc` or the kits' API breaks its installer.
+- AbyssBSD's Scoria is deferred indefinitely (`docs/designs/desktop-scoria.md` there). Do not design
   against it.
 
 ## Rules
@@ -21,11 +27,20 @@ It is also the foundation for AbyssBSD's macOS personality. Start with
 [docs/adr/README.md](docs/adr/README.md) lists which ADRs are accepted and which are proposed. Follow them all
 until they are amended.
 
-- BSD-2-Clause with SPDX headers. **Never consult GPL code** (Darling
-  especially). Do not consult GNUstep or Apple APSL sources until the licence
+- BSD-2-Clause with SPDX headers; the copyright holder is "the Otorongo
+  authors" ([LICENSE](LICENSE)). **Never consult GPL code** (Darling
+  especially). MIT- and ISC-licensed sources may be used as BSD-licensed ones
+  are: a file derived from one carries that licence's SPDX identifier and
+  keeps the original copyright notice, with the Otorongo authors after it. Do not consult GNUstep or Apple APSL sources until the licence
   policy allows it ([ADR-0002](docs/adr/0002-licence.md)).
 - amd64 and aarch64 only. Swift 6.4 from FreeBSD's `swift6` package
   (`/usr/local/swift6/usr/local/bin`); swift-testing for new tests.
+- FreeBSD 15 is the first system and the reference; AbyssBSD runs the same
+  binaries. What only one system has (virtual terminals, `rc.d`, device
+  names) stays behind `otorongo-platform` or in the shell's own code for it,
+  never in a kit.
+- Every dependency is listed in [LICENSES.md](LICENSES.md) before it is added.
+- Temporary files go on disk, under `.build` or `~/.cache`, not in `/tmp`.
 - Public framework API is ObjC-ready ([ADR-0003](docs/adr/0003-framework-api-shape.md)).
 - Several packages under `Packages/`. Kits (CoreGraphics, text, AppKit, …)
   depend only downward and never on the shell, services or WindowServer

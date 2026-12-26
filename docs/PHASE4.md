@@ -78,7 +78,7 @@ from that XML **[I]**, so importing them is part of this decision.
 
 - (a) Amend ADR-0002 to allow vendoring this XML. The question for you is
   what generated code in the tree means for BSD-2-Clause and for
-  AbyssBSD-Rust adopting it.
+  AbyssBSD adopting it.
 - (b) Write our own protocol description from observing the wire. Its legal
   standing has not been assessed.
 - (c) No foreign global menus: GTK apps keep in-window menus. This drops "with

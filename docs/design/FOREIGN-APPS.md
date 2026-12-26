@@ -75,7 +75,7 @@ is one more D-Bus interface and the KDE appmenu protocol in the WindowServer.
 ## 4. Decision: XWayland? (accepted: opt-in; built, PHASE6 S6b)
 
 ADE decided **no** (PRODUCT §5.2, PHASE9 §6.3) and asserted it in tests.
-AbyssBSD-Rust's Scoria runs X11 through `xwayland-satellite`.
+AbyssBSD's Scoria runs X11 through `xwayland-satellite`.
 
 Arguments for allowing it in Otorongo:
 

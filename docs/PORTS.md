@@ -40,7 +40,7 @@ extracts from the 604.0.0 tag (the version in `Package.resolved`). The directory
 The programs link the Swift runtime and Foundation dynamically. `x11/otorongo` run-depends on **`lang/swift-runtime`**
 (the 85 MB subset of the toolchain's shared libraries, in `/usr/local/lib/swift-runtime`, registered with `ldconfig` so the
 toolchain's `RUNPATH` does not matter; port in `ports/lang/swift-runtime`; the package for amd64 and aarch64 is made by
-`tools/swift-cross/make-runtime-pkg.sh`, see `docs/SWIFT-AARCH64.md`, D8a). `lang/swift6` is a build dependency only.
+`tools/swift-cross/make-runtime-pkg.sh` in AbyssBSD's repository, see its `docs/system/swift.md`). `lang/swift6` is a build dependency only.
 `devel/otorongo-devel` run-depends on `swift-runtime` as well; a client brings its own compiler.
 
 **The kits are shared libraries.** Every kit package's library product is `.dynamic` (CoreGraphics, OtoPlatform, OtoIPC,
@@ -61,7 +61,7 @@ Checked 2026-12-19 in the CI jail (FreeBSD 15.1 amd64, `swift6` 6.4.0): every pa
 `-Xswiftc -no-toolchain-stdlib-rpath` (the programs' `RUNPATH` is `$ORIGIN`, no path into the toolchain) with the
 `swift-runtime` package installed in the jail: all three ports stage, `check-plist` finds nothing, `stage-qa` reports no
 error, the packages build (`otorongo` 4.6 MB, was 10.2 MB; `otorongo-devel` depends on `swift-runtime`), and the headless
-session runs from the staged tree (`staged-session: ok`). aarch64: the kits are cross-built into the `otorongo-kits` package and proven in an aarch64 guest (docs/SWIFT-AARCH64.md); the ports build itself is amd64 only.
+session runs from the staged tree (`staged-session: ok`). aarch64: the kits are cross-built into the `otorongo-kits` package and proven in an aarch64 guest (AbyssBSD's `docs/system/swift.md`); the ports build itself is amd64 only.
 
 ### The SDK, and what it lacks
 

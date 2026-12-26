@@ -1,6 +1,6 @@
 # D4 on amd64: the ports build and the smoke scripts in an AbyssBSD guest
 
-Backlog row D4 (`docs/RELEASE2-BACKLOG.md`); D8, D17 and D19 are checked in the same guest. Run 2026-12-20. The owner's ruling: the
+Backlog row D4 (AbyssBSD's backlog); D8, D17 and D19 are checked in the same guest. Run 2026-12-20. The owner's ruling: the
 ports build runs in the amd64 guest (this file); aarch64 runs only the smokes (`AARCH64.md`).
 
 **Result: the four ports build in the guest from the ports tree (about 12 minutes, KVM, 8 CPUs), their packages install on a clean

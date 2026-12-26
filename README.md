@@ -4,7 +4,20 @@
 
 **The Mac OS X 10.2 Jaguar desktop, rebuilt in Swift on FreeBSD and
 Wayland.** It comes with a Cocoa-shaped SDK, and it is built to become the
-framework layer of AbyssBSD-Rust's macOS personality.
+framework layer of AbyssBSD's macOS personality.
+
+Otorongo is its own project, under its own [licence](LICENSE) (BSD-2-Clause,
+the Otorongo authors). It runs on:
+
+- **FreeBSD 15** on amd64 and aarch64: the first system and the reference.
+- **[AbyssBSD](https://github.com/JamesKane/AbyssBSD)**, which runs the same
+  binaries, ships Otorongo as its desktop and builds its installer on
+  Otorongo's kits.
+- **Linux**, for development and the tests only.
+
+Other BSDs are welcome: the kits (CoreGraphics, the text engine, AppKit) need
+Swift 6, cairo, FreeType, HarfBuzz and Wayland; the desktop also needs
+wlroots, seatd and libinput.
 
 *Otorongo* is the Quechua word for the jaguar.
 
@@ -64,7 +77,7 @@ tools/gen-protocols.sh                  # regenerate Wayland protocol code from 
 |---|---|
 | [docs/VISION.md](docs/VISION.md) | who it is for, the commitments, non-goals |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | processes, framework stack, communication, layout |
-| [docs/PERSONALITY-BRIDGE.md](docs/PERSONALITY-BRIDGE.md) | how Otorongo feeds the AbyssBSD-Rust `Abi::Darwin64` personality |
+| [docs/PERSONALITY-BRIDGE.md](docs/PERSONALITY-BRIDGE.md) | how Otorongo feeds the AbyssBSD `Abi::Darwin64` personality |
 | [docs/design/FRAMEWORKS.md](docs/design/FRAMEWORKS.md) | AppKit, CoreGraphics, the text system, core services |
 | [docs/design/WINDOWSERVER-AND-SHELL.md](docs/design/WINDOWSERVER-AND-SHELL.md) | the compositor, protocols, window rules, menu bar, Dock, Finder, loginwindow |
 | [docs/design/FOREIGN-APPS.md](docs/design/FOREIGN-APPS.md) | GTK/Qt/X11 apps, global menus, `dbus-bridge` |

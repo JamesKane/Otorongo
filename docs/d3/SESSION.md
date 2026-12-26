@@ -1,6 +1,6 @@
 # D3: the WindowServer's session on a VT, and outputs that come back (compositor side)
 
-Backlog row D3 ([`docs/RELEASE2-BACKLOG.md`](../../../../docs/RELEASE2-BACKLOG.md)). This file is the compositor and
+Backlog row D3 (AbyssBSD's backlog, now its `docs/overview/roadmap.md`). This file is the compositor and
 session code's side: design, what changed, how to test a VT switch in a guest, risks. The guests' own results are in
 `AMD64.md` and `AARCH64.md` beside it (not edited here). Developed on Linux with headless tests; **nothing here has run
 against real DRM yet.**
@@ -69,7 +69,7 @@ Nothing keeps a `wlr_output` pointer past wlroots' destroy signal.
 * **The session lock** (`ext-session-lock`): wlroots destroys a lock surface with its output; `LockSurfaceEntry.outputName` is now read once at creation. Scenes stay locked across a pause, and a display that appears while locked is born locked (`Server.addOutput`; before, `Stage.adopt` did not copy the lock, so a new display showed the desktop). The lock client (`oto-lock`) must make a lock surface for the re-announced `wl_output`; not checked on the client side.
 * **Where the log lines come from**: `ServerLog.say` writes to fd 2; loginwindow starts WindowServer with its own stderr (`Spawn` `.inherit`), and rc's `daemon -o` collects it in `/var/log/otorongo_session.log`.
 
-## What changed (files, under `desktop/otorongo/`)
+## What changed (files)
 
 * `Packages/otorongo-windowserver/Sources/WindowServerCore/`: `Backend.swift` (pause seam, `paused`, stand-ins
   `standInVTAway/Back(rename:dropping:)`, `standInUnplug`, `standInPlug`, `WlrootsOutput.detach/attach/rename`),

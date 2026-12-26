@@ -29,7 +29,7 @@ Every dependency is listed here **before** it is added.
 | DejaVu Sans, Sans Bold 2.37 (fallback for missing glyphs; tests) | Bitstream Vera + Arev | Appearance `Themes/Fallback`, OtoText tests | vendored, licence beside it |
 | Tango Icon Library 0.8.90 (icon sources) | Public domain (COPYING; per-file CC public domain dedication) | icon draw lists in `Packages/otorongo-appearance/Sources/Appearance/Themes/Aqua/icons/` (via `tools/icons/build-icons.sh`) | converted at build time; sources not vendored |
 
-Not used: anything GPL; GNUstep (LGPL; pending AbyssBSD-Rust's policy); Apple
+Not used: anything GPL; GNUstep (LGPL; pending AbyssBSD's policy); Apple
 APSL sources (pending the personality's Q1); Apple artwork, fonts or
 screenshots.
 

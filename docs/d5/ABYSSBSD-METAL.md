@@ -1,7 +1,7 @@
 # D5 on the Orange Pi 6 Plus: Otorongo on AbyssBSD (metal)
 
 Backlog row D5. Run 2026-12-20 on the Orange Pi 6 Plus (CIX Sky1) at 192.168.0.20, owner at the machine, **AbyssBSD booted from
-the Samsung 990 PRO** (kernel and loader of this repository's main at `f4efea82`), FreeBSD 15.1 userland on `abyssroot`.
+the Samsung 990 PRO** (kernel and loader of AbyssBSD's main at `f4efea82`), FreeBSD 15.1 userland on `abyssroot`.
 Companion of [ORANGE-PI.md](ORANGE-PI.md) (stock FreeBSD 16). Logs: [abyssbsd-metal/](abyssbsd-metal/).
 
 **Result: AbyssBSD boots on the board; all 21 applicable smokes pass headless on it; the session runs on the real display (komeda,
@@ -42,7 +42,7 @@ authentication helper): `rsync` of `desktop/otorongo` to `~/swift-build/d4-aarch
 packages, 3 minutes, incremental), `make-otorongo-stage-aarch64.sh`, `make-d4-tree-aarch64.sh`; tars unpacked at `/`,
 `finish-stage-guest.sh`, the GTK theme installer, user `oto` (group video).
 
-**Defect fixed:** `tools/swift-cross/make-otorongo-stage-aarch64.sh` did not stage `auth-helper` or the `otorongo_authd` rc script
+**Defect fixed:** AbyssBSD's `tools/swift-cross/make-otorongo-stage-aarch64.sh` did not stage `auth-helper` or the `otorongo_authd` rc script
 (the amd64 stage script did), so an aarch64 install had no PAM helper. Both are added. (The script also needs the sources at
 `$B/../desktop/otorongo` or `$B/otopk-src`; on the server `~/swift-build/otopk-src` is an older tree, so a symlink
 `~/swift-build/desktop/otorongo -> d4-aarch64/otopk-src` was made.)

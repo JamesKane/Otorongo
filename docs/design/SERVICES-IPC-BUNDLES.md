@@ -16,7 +16,7 @@ is capability IPC, and it is what the personality's `sys/mach` and
 Otorongo uses the same model on FreeBSD primitives, so that its services can
 later be reached through Mach ports without a redesign:
 
-| Mach concept | Otorongo on FreeBSD | AbyssBSD-Rust personality |
+| Mach concept | Otorongo on FreeBSD | AbyssBSD personality |
 |---|---|---|
 | bootstrap port, `bootstrap_look_up(name)` | `bootstrapd` socket, `lookup(name)` returns a connected socket fd | `darwinlaunchd` |
 | send right | a connected `SOCK_SEQPACKET` fd | Mach send right |

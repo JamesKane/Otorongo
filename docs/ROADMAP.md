@@ -23,7 +23,7 @@ A screen without a passing `refcheck/` record is not done.
 | **5. Real apps** | `NSScrollView`, `NSTableView`/`NSOutlineView`/`NSBrowser` (column view), the text system to `NSTextView`, `NSDocument`/undo, panels (open/save/alert/colour/font), sheets and drawers (`otorongo-window-v1`), drag and drop, Services. Apps: TextEdit, Terminal, Preview, Activity Monitor. | TextEdit edits, saves and undoes RTF and plain text; Terminal runs a shell; Services → "Make New Sticky Note"-class round trip works. |
 | **6. Settings and polish** | System Preferences and panes with `settings-helper`; login window greeter with PAM; screen lock; Exposé (from ADE's Ebb); genie, sheets and Dock effects within budgets; Graphite; foreign-app GTK theme, icons and cursors; Qt menus and XWayland if accepted. | A Jaguar user's checklist (to be written) passes on both ISAs. |
 | **7. Delivery** | Ports overlay and packages (including a Firefox `distribution/policies.json` with `browser.tabs.inTitlebar` = 0, so Firefox gets an Aqua frame; PHASE2 P2.0c); documentation for Mac developers ("Coming from Cocoa"); the `otorongo-bundle` tool; the first third-party sample apps. | `pkg install otorongo` on FreeBSD 15 gives the 1.0 described in VISION §7. |
-| **8. Personality foundation** | With AbyssBSD-Rust's D2/D3 underway: the ObjC face (option A or B) for `AppKit`/`CoreGraphics`; the `CoreText` face; `bootstrapd` ↔ `darwinlaunchd` bridge; shared `lsd` index. | A Mach-O Tier-1 AppKit test app runs under the personality using Otorongo-built frameworks. |
+| **8. Personality foundation** | With AbyssBSD's D2/D3 underway: the ObjC face (option A or B) for `AppKit`/`CoreGraphics`; the `CoreText` face; `bootstrapd` ↔ `darwinlaunchd` bridge; shared `lsd` index. | A Mach-O Tier-1 AppKit test app runs under the personality using Otorongo-built frameworks. |
 
 ### What Phase 2 inherits from Phase 1
 
@@ -89,7 +89,7 @@ service and importers), and Fast User Switching (candidate).
    functional. The style stops at Jaguar's Aqua, with no brushed metal and
    no later flat styles. Later features such as Exposé and Spotlight are fair
    game, drawn in that style.
-4. **Licence.** BSD-2-Clause is proposed, so that AbyssBSD-Rust can adopt
+4. **Licence.** BSD-2-Clause is proposed, so that AbyssBSD can adopt
    the code.
 
 ## 5. Other open points

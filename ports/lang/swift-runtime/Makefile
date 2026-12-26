@@ -31,7 +31,7 @@ do-install:
 .include <bsd.port.pre.mk>
 
 # The toolchain is a build-time dependency only: its libraries are copied, the compiler is not. amd64: lang/swift6.
-# aarch64: the swift-aarch64 package (tools/swift-cross), which keeps its libraries in sdk/usr/lib/swift/freebsd.
+# aarch64: the swift-aarch64 package (AbyssBSD's tools/swift-cross), which keeps its libraries in sdk/usr/lib/swift/freebsd.
 .if ${ARCH} == amd64
 SWIFT_LIBS=	${LOCALBASE}/swift6/usr/local/lib/swift/freebsd
 BUILD_DEPENDS=	${SWIFT_LIBS}/libswiftCore.so:lang/swift6

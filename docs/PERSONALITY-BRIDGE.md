@@ -1,18 +1,18 @@
-# Otorongo and the AbyssBSD-Rust macOS personality
+# Otorongo and the AbyssBSD macOS personality
 
 - Status: **Draft, foundational.** Every other Otorongo design is checked
   against this one.
 - Date: 2026-11-27
-- Inputs: AbyssBSD-Rust's
-  [`docs/macos-personality-design.md`](../../../OS/AbyssBSD-Rust/docs/macos-personality-design.md)
+- Inputs: AbyssBSD's
+  [`docs/designs/darwin.md`](https://github.com/JamesKane/AbyssBSD/blob/main/docs/designs/darwin.md)
   (called "the personality design" below), its ADR-0007 (licence), ADR-0018
   (the old Swift ADE) and ADR-0026 (Scoria); the ADE desktop at
   `https://github.com/JamesKane/AbyssBSD/tree/7fd8e016698e/desktop`.
 
 ## 1. The relationship in one paragraph
 
-AbyssBSD-Rust runs unmodified FreeBSD 15.x ELF binaries. Otorongo is ordinary
-FreeBSD 15.x userland, so **Otorongo runs on AbyssBSD-Rust from day one, as a
+AbyssBSD runs unmodified FreeBSD 15.x ELF binaries. Otorongo is ordinary
+FreeBSD 15.x userland, so **Otorongo runs on AbyssBSD from day one, as a
 native desktop, with no personality at all.** The macOS personality
 (`Abi::Darwin64`) is a later, separate thing: unmodified Mach-O programs loaded
 by `darwinrun`/`dyld` under `/compat/darwin`, linking against Apple-named
@@ -22,12 +22,12 @@ AppKit/CoreGraphics/CoreText/CoreAnimation (stage D6, with its open question
 Q4: "worth committing to?"). **Otorongo's frameworks are the proposed answer to
 Q4**. In its licence table (§8), the AppKit candidates are GNUstep
 (LGPL, unresolved) and Cocotron (MIT, dormant), and a clean-room AppKit under
-AbyssBSD-Rust's licence is the gap Otorongo would fill.
+AbyssBSD's licence is the gap Otorongo would fill.
 
 So Otorongo is built to be useful twice:
 
 1. **Now**, as a Jaguar-style desktop and a Cocoa-shaped Swift SDK on stock
-   FreeBSD (amd64, aarch64), which also runs unchanged on AbyssBSD-Rust.
+   FreeBSD (amd64, aarch64), which also runs unchanged on AbyssBSD.
 2. **Later**, as the source of the frameworks inside the Darwin runtime
    bundle, rebuilt as Mach-O with an Objective-C face.
 
@@ -147,7 +147,7 @@ Scoria's `scoriad`, Sway). So, per [ADR-0004](adr/0004-standard-protocols-first.
 
 - **Licence:** BSD-2-Clause with SPDX headers; MIT inputs keep their headers
   ([ADR-0002](adr/0002-licence.md)). Never consult GPL code: Darling is a hard
-  boundary. GNUstep (LGPL) is not consulted until AbyssBSD-Rust settles its
+  boundary. GNUstep (LGPL) is not consulted until AbyssBSD settles its
   LGPL policy. Apple's APSL-2.0 sources are not consulted until the
   personality's Q1 is settled. Apple's public *documentation* and public
   headers' declared API shape are the behavioural reference.
@@ -176,7 +176,7 @@ Scoria's `scoriad`, Sway). So, per [ADR-0004](adr/0004-standard-protocols-first.
    personality's own libobjc confirms it in Phase 8.
 2. Whether `CoreAudio` should be shared (a HAL over `sound(4)` for both), or
    left to the personality.
-3. AbyssBSD-Rust's personality design assumes AbyssBSD-authored runtime
+3. AbyssBSD's personality design assumes AbyssBSD-authored runtime
    components are Rust (G6, §8). Carrying Swift-built frameworks in the
    runtime bundle needs an amendment there.
 4. Whether the personality's runtime bundle should carry Otorongo's

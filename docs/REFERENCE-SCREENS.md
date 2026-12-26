@@ -160,10 +160,10 @@ IDs are the gallery's section slugs with the view number.
 ### 4.6 Installer: AbyssBSD's, not Otorongo's
 
 Otorongo is installed as packages on FreeBSD and ships no installer. AbyssBSD's installer
-(`installer/` at the repository root, INSTALLER.md §5.7) is built on Otorongo's AppKit and follows
+(`installer/` in AbyssBSD's repository, its `docs/system/installer.md`) is built on Otorongo's AppKit and follows
 Jaguar's Installer, so the gallery's installer shots are **its** references, kept with these: `welcome`,
 `licence-1…3`, `copying-1…6` and `complete` (all 800×600, emulator-rendered, the whole screen with the
-window in it). Its refcheck records are in `installer/refcheck/`.
+window in it). Its refcheck records are in `installer/refcheck/` there.
 
 `copying-1…6` also hold the gallery's only views of the determinate **progress bar** (empty in
 `copying-1`, partly filled in the others), which Otorongo uses as crops of that control. **No barber pole
