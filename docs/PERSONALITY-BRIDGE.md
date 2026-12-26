@@ -147,8 +147,8 @@ Scoria's `scoriad`, Sway). So, per [ADR-0004](adr/0004-standard-protocols-first.
 
 - **Licence:** BSD-2-Clause with SPDX headers; MIT inputs keep their headers
   ([ADR-0002](adr/0002-licence.md)). Never consult GPL code: Darling is a hard
-  boundary. GNUstep (LGPL) is not consulted until AbyssBSD settles its
-  LGPL policy. Apple's APSL-2.0 sources are not consulted until the
+  boundary. GNUstep's libraries may be linked dynamically, and its sources are
+  not consulted for our own code ([ADR-0002](adr/0002-licence.md), 2026-12-25). Apple's APSL-2.0 sources are not consulted until the
   personality's Q1 is settled. Apple's public *documentation* and public
   headers' declared API shape are the behavioural reference.
 - **ISAs:** amd64 and aarch64 only. The personality itself is

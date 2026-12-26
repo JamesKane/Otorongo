@@ -31,8 +31,10 @@ until they are amended.
   authors" ([LICENSE](LICENSE)). **Never consult GPL code** (Darling
   especially). MIT- and ISC-licensed sources may be used as BSD-licensed ones
   are: a file derived from one carries that licence's SPDX identifier and
-  keeps the original copyright notice, with the Otorongo authors after it. Do not consult GNUstep or Apple APSL sources until the licence
-  policy allows it ([ADR-0002](docs/adr/0002-licence.md)).
+  keeps the original copyright notice, with the Otorongo authors after it. An LGPL library
+  may be used only if it is linked dynamically, never vendored; that includes GNUstep's
+  Foundation. Do not consult GNUstep's sources for our own code, nor Apple's APSL sources
+  ([ADR-0002](docs/adr/0002-licence.md)).
 - amd64 and aarch64 only. Swift 6.4 from FreeBSD's `swift6` package
   (`/usr/local/swift6/usr/local/bin`); swift-testing for new tests.
 - FreeBSD 15 is the first system and the reference; AbyssBSD runs the same

@@ -29,9 +29,16 @@ Every dependency is listed here **before** it is added.
 | DejaVu Sans, Sans Bold 2.37 (fallback for missing glyphs; tests) | Bitstream Vera + Arev | Appearance `Themes/Fallback`, OtoText tests | vendored, licence beside it |
 | Tango Icon Library 0.8.90 (icon sources) | Public domain (COPYING; per-file CC public domain dedication) | icon draw lists in `Packages/otorongo-appearance/Sources/Appearance/Themes/Aqua/icons/` (via `tools/icons/build-icons.sh`) | converted at build time; sources not vendored |
 
-Not used: anything GPL; GNUstep (LGPL; pending AbyssBSD's policy); Apple
-APSL sources (pending the personality's Q1); Apple artwork, fonts or
-screenshots.
+Allowed, and not used yet ([ADR-0002](docs/adr/0002-licence.md), 2026-12-25):
+
+| Dependency | Licence | How |
+|---|---|---|
+| libobjc2 (Objective-C runtime), with robin-map at build time | MIT | dynamic link |
+| gnustep-base (Foundation) | LGPL-2.1-or-later, some files LGPL-3.0-or-later; its tools are GPL and are not used | dynamic link only, built without `libbfd`, which would make it GPL. What it links in turn (GnuTLS, libgcrypt, GMP, ICU, libxml2, libxslt, libffi, curl) is checked and listed when it is added |
+
+Not used: anything GPL; an LGPL library linked statically or vendored;
+GNUstep's sources as a reference for our own code; Apple APSL sources
+(pending the personality's Q1); Apple artwork, fonts or screenshots.
 
 **Picture formats (PHASE5 P5.0c).** PNG goes through cairo (libpng), JPEG through
 libjpeg-turbo, and GIF and TIFF are read by Otorongo's own code from the

@@ -16,7 +16,8 @@ table (§8), which leaves APSL-2.0 and LGPL open.
   headers.
 - **Never consulted:** GPL sources, Darling in particular.
 - **Not consulted until AbyssBSD-Rust decides:** GNUstep (LGPL) and Apple's
-  APSL-2.0 sources (CF, objc4, AppKit-adjacent open source).
+  APSL-2.0 sources (CF, objc4, AppKit-adjacent open source). *Amended
+  2026-12-25 for GNUstep, below.*
 - **Allowed references:** Apple's public documentation, the shape of the
   public API as published (class, method and constant names, declared
   behaviour), Cocotron (MIT), and the author's own ADE code.
@@ -67,3 +68,29 @@ Background, not legal advice and not the ground of the ruling: in *Google v.
 Oracle* (2021) the US Supreme Court held Google's reuse of the Java
 interfaces to be fair use, without deciding whether such interfaces are
 copyrightable.
+
+## Amendments (2026-12-25): GNUstep's libraries
+
+**The owner's rule, again and wider:** "LGPL is safe and can be used only if
+dynamically linked." What the owner objects to is the GPL's demand that code
+which uses it takes its licence. So the wait for AbyssBSD's decision is over,
+as far as GNUstep goes:
+
+- **`libobjc2` may be used.** It is an Objective-C runtime from the GNUstep
+  project under the MIT licence, not the LGPL, and FreeBSD's ports have it.
+  `robin-map`, which it is built with, is MIT too.
+- **GNUstep's Foundation (`gnustep-base`) may be linked, dynamically only.**
+  Its `Source` and `Headers` are LGPL. Its `Tools`, `Examples` and `config`
+  are GPL: nothing of ours links them, copies from them or ships them.
+- **It is built without `libbfd`.** With `--enable-bfd` the whole library
+  becomes GPL, as its own `configure` warns. FreeBSD's port keeps it off.
+- **Never static, never vendored.** No LGPL source or object file goes into
+  this repository or into one of our binaries.
+- **Its sources are still not consulted** for code of our own, now because
+  our code is BSD-2-Clause and written from Apple's public documentation.
+  Compiling against its installed headers is using it, and is fine.
+- Each library that it brings along is checked and listed in
+  [LICENSES.md](../../LICENSES.md) before it is added.
+
+**As before:** GPL is never consulted, linked or shipped. Apple's APSL sources
+are not consulted until the personality decides.
