@@ -35,7 +35,9 @@ until the owner changes them.
   are: a file derived from one carries that licence's SPDX identifier and
   keeps the original copyright notice, with the Otorongo authors after it. An LGPL library
   may be used only if it is linked dynamically, never vendored; that includes GNUstep's
-  Foundation. Do not consult GNUstep's sources for our own code, nor Apple's APSL sources
+  Foundation. Do not consult GNUstep's sources for our own code. **The only licences rejected are
+  the GPL (every version that is not the LGPL) and others that bind the combined work**: Apache-2.0,
+  MPL and Apple's APSL-2.0 sources may be used, each file staying under its own licence
   ([docs/dev/engineering.md §2](docs/dev/engineering.md)).
 - amd64 and aarch64 only. Swift 6.4 from FreeBSD's `swift6` package
   (`/usr/local/swift6/usr/local/bin`); swift-testing for new tests.

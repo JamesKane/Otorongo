@@ -158,8 +158,16 @@ a window's frame) exist by name.
 - **`Appearance`** paints parts into a `CGContextRef` by name and state.
 - **Geometry** (`CGFloat`, `CGPoint`, `CGSize`, `CGRect`) is declared in a C header of ours with the layout the
   Swift kits already use.
-- **No Objective-C object crosses the boundary.** Strings cross as UTF-8 or UTF-16 buffers, and images and fonts as
-  the kits' own references.
+- **No object of Foundation or AppKit crosses the boundary.** Strings cross as UTF-8 or UTF-16 buffers, and images
+  and fonts as the kits' own references.
+- **The kits' own references are CoreFoundation objects.** Programs call `CFRetain`, `CFRelease` and `CFEqual` on
+  a `CGImageRef`, keep a `CGColorRef` in an `NSArray`, and pass a `CTFontRef` where an `NSFont` is expected. So
+  every type of `CoreGraphics` (`CGColor`, `CGColorSpace`, `CGImage`, `CGPath`, `CGFont`, `CGGradient`,
+  `CGDataProvider`, `CGContext` and the rest) and of the `CoreText` face is registered with CoreFoundation's
+  runtime, and an instance begins as §3.2 requires. For this CoreFoundation gives the kits a C interface that
+  registers a type and allocates an instance of it. `CoreGraphics` and the text engine therefore depend on our
+  CoreFoundation in both builds, and do not use the toolchain's. How a Swift object stands behind such an instance
+  is not designed (§10).
 
 ## 8. Sources and licences
 
@@ -170,7 +178,8 @@ a window's frame) exist by name.
 | Otorongo's Swift AppKit and its tests | The description of AppKit. |
 | `libobjc2` (MIT) | Linked. |
 | `gnustep-base` (LGPL) | Linked dynamically as a stand-in (§3.1). Sources not read. |
-| Apple's APSL sources (CoreFoundation, objc4), Darling, GNUstep's sources | Not consulted. |
+| Apple's APSL sources (CoreFoundation, objc4) | Allowed; a file taken from them stays under the APSL ([engineering §2.2](../dev/engineering.md)). |
+| Darling, GNUstep's sources | Not consulted. |
 
 ## 9. What it costs
 
@@ -201,3 +210,8 @@ a window's frame) exist by name.
 7. **The order in which the shell and the applications move,** and whether the Swift AppKit is kept building
    beside the new one until they have.
 8. Auto Layout, bindings, nib loading and CoreAnimation are not designed. One surveyed application has 507 nibs.
+9. **Swift objects behind CoreFoundation instances** (§7). Three ways are known: the instance holds a reference to
+   the Swift object and releases it in its finalizer; the Swift class is laid out so that it begins as a
+   CoreFoundation object does; or the type's storage moves to C and the Swift code works on it. The first costs
+   two allocations for each object, the second depends on Swift's object layout, and the third rewrites the kit's
+   types. None is tried. It also settles item 2 for these kits: they stop importing the toolchain's Foundation.

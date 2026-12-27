@@ -46,9 +46,9 @@ These rules bind every change. How to build, test and check is in
 |---|---|
 | GPL code, Darling in particular, and GPL compositors | **Never consulted.** |
 | GNUstep's sources (LGPL; its tools, examples and configuration are GPL) | Not consulted for code of our own. Compiling against its installed headers is using it, and is allowed (below). |
-| Apple's APSL-2.0 sources (CoreFoundation, objc4 and the like) | Not consulted. A later decision may allow, but never require, consulting them. |
+| Apple's APSL-2.0 sources (CoreFoundation, objc4 and the like) | Allowed. The APSL binds its own files and not the work around them. A file taken from them stays under the APSL, in a directory of its own kind, with no text of ours in it. |
 | Apple's public documentation; the shape of the public API as published (class, method and constant names, declared behaviour) | Allowed. |
-| Cocotron (MIT), BSD-, MIT- and ISC-licensed code | Allowed, with attribution as in §2.1. |
+| Cocotron (MIT), BSD-, MIT-, ISC- and Apache-2.0-licensed code | Allowed, with attribution as in §2.1. |
 | ADE, the earlier desktop by the same author | Allowed (§2.3). |
 
 **An LGPL library may be used only if it is linked dynamically.** No LGPL source or object file goes
@@ -525,5 +525,4 @@ compositor's side is in [windowserver.md §14](../desktop/windowserver.md).
 - Five modules report unmarked unsafe uses as warnings that only `tools/dev build` rejects (§6.1).
 - No Swift compiler for FreeBSD aarch64 is packaged; the contention behaviour of `Synchronization.Mutex`
   is unmeasured there.
-- Apple's APSL sources stay unconsulted until a decision allows them (§2.2).
 - The cause of the "not in scope" first build after files are added (§10.5) is unknown.

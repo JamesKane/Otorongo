@@ -36,9 +36,9 @@ Allowed, and not used yet ([docs/dev/engineering.md §2.2](docs/dev/engineering.
 | libobjc2 (Objective-C runtime), with robin-map at build time | MIT | dynamic link |
 | gnustep-base (Foundation) | LGPL-2.1-or-later, some files LGPL-3.0-or-later; its tools are GPL and are not used | dynamic link only, built without `libbfd`, which would make it GPL. What it links in turn (GnuTLS, libgcrypt, GMP, ICU, libxml2, libxslt, libffi, curl) is checked and listed when it is added |
 
-Not used: anything GPL; an LGPL library linked statically or vendored;
-GNUstep's sources as a reference for our own code; Apple APSL sources
-(pending the personality's Q1); Apple artwork, fonts or screenshots.
+Not used: anything GPL, or under another licence that binds the work it is
+combined with; an LGPL library linked statically or vendored; GNUstep's
+sources as a reference for our own code; Apple artwork, fonts or screenshots.
 
 **Picture formats (docs/frameworks/coregraphics.md §5).** PNG goes through cairo (libpng), JPEG through
 libjpeg-turbo, and GIF and TIFF are read by Otorongo's own code from the

@@ -164,8 +164,8 @@ AbyssBSD. So ([architecture §8.4](../overview/architecture.md)):
 
 - **Licence.** BSD-2-Clause with SPDX headers. GPL code is never consulted, Darling in particular. GNUstep's libraries
   may be linked dynamically and its sources are not consulted for our own code
-  ([engineering.md §2.2](../dev/engineering.md)). Apple's APSL-2.0 sources are not consulted unless the licence
-  policy comes to allow it. Apple's public
+  ([engineering.md §2.2](../dev/engineering.md)). Apple's APSL-2.0 sources may be read and used, each file
+  staying under the APSL. Apple's public
   documentation and the declared shape of its public API are the reference
   ([engineering](../dev/engineering.md)).
 - **Instruction sets.** amd64 and aarch64 only, as the personality.
