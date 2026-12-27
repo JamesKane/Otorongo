@@ -50,10 +50,11 @@ Otorongo's frameworks is code written for the frameworks AbyssBSD's macOS person
    and put their menus in the global menu bar where their toolkit exports them
    ([foreign applications](../desktop/foreign-apps.md)). Compatibility with the ports collection beats purity.
 3. **Cocoa concepts, honestly.** The SDK is not a skin over another toolkit. It has a real view hierarchy, a
-   responder chain, a run loop, target-action, the document architecture and undo. Its public API is shaped so that
-   the same source can be compiled with an Objective-C face for Mach-O programs. The test of honesty is the
-   *two-SDK test*: one Swift AppKit source builds on a Mac and on Otorongo, with one documented shim for how actions
-   are declared, because Swift has no `@objc` off Apple platforms.
+   responder chain, a run loop, target-action, the document architecture and undo. Its public API has Apple's
+   names and selectors. The test of honesty is the *two-SDK test*: one Swift AppKit source builds on a Mac and on
+   Otorongo, with one documented shim for how actions are declared, because Swift has no `@objc` off Apple
+   platforms. AppKit and a Foundation of Otorongo's own are designed in Objective-C, so that Mach-O programs can
+   subclass them and one Objective-C source builds on both ([Objective-C](../designs/objective-c.md)).
 4. **Calm, legible, fast.** Every frame on time. Animation can be interrupted and never holds up input. Themes are
    data, not code. Text is shaped properly, and the type is chosen for legibility. Nothing nags.
 5. **Upstream-shaped and adoptable.** BSD-2-Clause. No GPL code consulted. No message bus. The same binaries run on

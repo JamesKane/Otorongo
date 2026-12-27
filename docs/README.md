@@ -70,6 +70,7 @@ in the present tense and carry no history: git has it.
 | Document | Contents |
 |---|---|
 | [designs/macos-personality.md](designs/macos-personality.md) | Otorongo's kits as the framework layer of AbyssBSD's macOS personality |
+| [designs/objective-c.md](designs/objective-c.md) | Foundation, CoreFoundation and AppKit in Objective-C: one source for native and Mach-O programs |
 
 ## Elsewhere
 

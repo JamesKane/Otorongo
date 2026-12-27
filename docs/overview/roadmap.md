@@ -76,10 +76,15 @@ needs ([packaging](../dev/packaging.md) has the detail):
 
 ### 2.2 The personality foundation
 
-Otorongo's kits become the framework layer of AbyssBSD's macOS personality: an Objective-C face for `AppKit` and
-`CoreGraphics`, a `CoreText` face of the text engine, a `QuartzCore` with a display link, and a bridge between the
-personality's bootstrap server and Otorongo's services. Its exit: a Mach-O AppKit test application runs under the
-personality on frameworks built from Otorongo's source. See [the macOS personality](../designs/macos-personality.md).
+Otorongo's kits become the framework layer of AbyssBSD's macOS personality: Foundation, CoreFoundation and AppKit
+in Objective-C, a C face for `CoreGraphics`, a `CoreText` face of the text engine, a `QuartzCore` with a display
+link, and a bridge between the personality's bootstrap server and Otorongo's services. Its exit: a Mach-O AppKit
+test application runs under the personality on frameworks built from Otorongo's source. See
+[the macOS personality](../designs/macos-personality.md) and [Objective-C](../designs/objective-c.md).
+
+The first step is small and decides the rest: one of Otorongo's controls written in Objective-C on `libobjc2`,
+drawing through the Swift `CoreGraphics`, and subclassed by a program, on FreeBSD
+([Objective-C §10](../designs/objective-c.md)).
 
 ### 2.3 Later features, drawn in Jaguar's Aqua
 
@@ -199,13 +204,15 @@ These are defects of the FreeBSD Swift toolchain that Otorongo works around
 | GTK, Qt, X11, portals, the bridge | [foreign applications](../desktop/foreign-apps.md) |
 | Ports, packages, the SDK | [packaging](../dev/packaging.md) |
 | What has run on which machine | [platforms](../dev/platforms.md) |
-| The Objective-C face and the rest of the personality | [the macOS personality §7](../designs/macos-personality.md) |
+| The rest of the personality | [the macOS personality §7](../designs/macos-personality.md) |
+| Foundation and AppKit in Objective-C | [Objective-C §10](../designs/objective-c.md) |
 
 ## 4. Risks
 
 | Risk | What holds it |
 |---|---|
-| Objective-C interop does not work at run time from this source. The evidence is static: a slice of AppKit builds for both Apple triples and an Objective-C caller links against it, and nothing has run on an Objective-C runtime. | The fallback is real and also builds: Swift engines behind a C boundary with a generated Objective-C facade. The API does not change either way. |
+| AppKit and Foundation in Objective-C are unproven beyond three test classes: no real control, no aarch64, nothing on an Apple-ABI runtime ([Objective-C §10](../designs/objective-c.md)). | The Swift AppKit keeps working until the new one replaces it. Recompiling it with Objective-C interop remains possible under four rules, and builds ([frameworks §8](../frameworks/overview.md)). |
+| A Foundation of our own grows without bound. | It is built in the order that counted imports give ([Objective-C §4](../designs/objective-c.md)). |
 | FreeBSD's Swift lags upstream and has no aarch64 package. | One pinned version; Linux as a second development host; aarch64 cross-built. |
 | AppKit grows without bound. | Build only what the next application needs. The Jaguar line limits the style, not the API, so there is no natural ceiling. |
 | cairo's software rasterizer is too slow for full-window repaints on large displays. | Damage-limited redraw; the backend is private to `CoreGraphics`, so a GPU backend can replace it. |
@@ -227,3 +234,5 @@ These are defects of the FreeBSD Swift toolchain that Otorongo works around
    pane offers only the screen effect and "never".
 6. **Sharing an audio layer with the personality** ([the macOS personality §7](../designs/macos-personality.md)).
 7. **Which of AbyssBSD's requests (§2.5) Otorongo takes on,** and in what order.
+8. **Whether Swift programs keep an AppKit** once AppKit is Objective-C
+   ([Objective-C §9 and §10](../designs/objective-c.md)).

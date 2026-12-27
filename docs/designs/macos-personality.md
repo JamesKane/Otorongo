@@ -6,8 +6,8 @@ Status: designed, not built
 
 This document says how Otorongo's kits become the framework layer of AbyssBSD's macOS personality, and which
 constraints that puts on Otorongo's source. The constraints are in force and the source follows them (§3.4); the
-Objective-C build, the extra faces and the service bridge are not built. The personality itself is designed in
-AbyssBSD's `docs/designs/darwin.md`, called "the personality design" below.
+Objective-C kits ([Objective-C](objective-c.md)), the extra faces and the service bridge are not built. The
+personality itself is designed in AbyssBSD's `docs/designs/darwin.md`, called "the personality design" below.
 
 ## 1. The relationship
 
@@ -17,12 +17,13 @@ Mach-O programs for macOS, loaded under AbyssBSD's kernel and linked against fra
 personality design splits those frameworks in two tiers: a small Cocoa surface that games need (an application
 object and its run loop, a window, a view, events, screens, a display link), and the wider surface that ordinary
 applications need (full `AppKit`, `CoreGraphics`, `CoreText`). **Otorongo's kits are the planned source of both
-tiers**: the same Swift source, rebuilt as Mach-O with an Objective-C face, inside the personality's runtime
-bundle. The personality design allows Swift there for frameworks that come from Otorongo.
+tiers**: one source, built a second time as Mach-O inside the personality's runtime bundle. Foundation and AppKit
+are Objective-C there and natively; `CoreGraphics` and the text engine are Swift behind C interfaces (§3). The
+personality design allows Swift there for frameworks that come from Otorongo.
 
 So Otorongo is useful twice:
 
-1. as a Jaguar-style desktop and a Cocoa-shaped Swift SDK on stock FreeBSD, which also runs unchanged on AbyssBSD;
+1. as a Jaguar-style desktop and a Cocoa-shaped SDK on stock FreeBSD, which also runs unchanged on AbyssBSD;
 2. as the source of the frameworks inside the personality's runtime bundle.
 
 Otorongo is also one of the desktops that personality processes run under.
@@ -31,19 +32,19 @@ Otorongo is also one of the desktops that personality processes run under.
 
 | The personality needs | Otorongo has | Shared how |
 |---|---|---|
-| The small `AppKit` for games: `NSApplication` and its run loop, `NSWindow`, `NSView`, `NSEvent`, `NSScreen`, cursor capture | `AppKit` ([AppKit](../frameworks/appkit.md)) | The same Swift source. This surface is a strict subset of what Otorongo's own Finder needs. |
+| The small `AppKit` for games: `NSApplication` and its run loop, `NSWindow`, `NSView`, `NSEvent`, `NSScreen`, cursor capture | `AppKit` in Swift ([AppKit](../frameworks/appkit.md)); designed in Objective-C | The same Objective-C source. This surface is a strict subset of what Otorongo's own Finder needs. |
 | The full `AppKit` | `AppKit` as far as Otorongo's applications have needed it | The same source; the personality grows it toward the macOS release it targets. |
 | `QuartzCore`: a display link, `CAMetalLayer` | Not built. Designed: a `QuartzCore` package with a display link over presentation feedback and frame callbacks | The display link is shared. `CAMetalLayer` and Metal are the personality's. |
 | `CoreGraphics` (Quartz 2D) | `CoreGraphics` on cairo ([CoreGraphics](../frameworks/coregraphics.md)) | The same source. A C interface for Mach-O callers is added on the personality's side (§3.4). |
 | `CoreText` | The text engine, whose public face is AppKit's text classes ([text](../frameworks/text.md)) | The engine is shared. A `CoreText` face is added when the personality needs it. |
 | `CoreAnimation` | Nothing | Not shared. The compositor's effects are parameters of the WindowServer, not a framework. |
-| `Foundation`, `CoreFoundation` | The toolchain's Foundation, used as shipped | **Not shared.** Mach-O programs need a Foundation bridged to Objective-C, and the toolchain's is not (§3.3). |
+| `Foundation`, `CoreFoundation` | The toolchain's Foundation, used as shipped; one of Otorongo's own is designed | The same Objective-C and C source, once it exists (§3.3). The toolchain's cannot be shared: it is not an Objective-C library. |
 | A Mach bootstrap registry | `bootstrapd`: a name goes in, a connection comes out ([services](../desktop/services.md)) | The same *model*: look up a name, get a capability, talk directly. Different transport: a Unix socket descriptor natively, a Mach send right in the personality. |
 | Pasteboard, distributed notifications, Launch Services, menus | `pbs`, `notifyd`, `lsd`, each application's menu service | The same service protocols behind the transport. A Mach-O application and an Otorongo application in one session see one pasteboard. |
 | `.app` bundles | Real `.app` bundles with `Info.plist` | The same layout and keys, so `lsd` indexes both kinds. A native executable is in `Contents/FreeBSD`, a Mach-O one in `Contents/MacOS`. Confining an application in a jail is the personality's work. |
 | Buffers shared with the compositor | The WindowServer accepts `wp_linux_dmabuf_v1` | A standard protocol; nothing of Otorongo's own. |
 | Audio | Not shared. Otorongo's volume control uses the system mixer directly | Open (§7). |
-| `libobjc`, `dyld`, `libSystem`, Metal, game controllers | Nothing | The personality's alone. |
+| `libobjc` with Apple's binary interface, `dyld`, `libSystem`, Metal, game controllers | Nothing | The personality's alone. |
 
 The rule this table encodes: **share the engines and the service protocols; do not share binaries or transports.**
 Every row marked "the same source" must build two ways (§3).
@@ -64,8 +65,15 @@ Objective-C runtime under the name `NSWindow`. Swift on FreeBSD has no Objective
   generate thin Objective-C classes that forward to the engines.
 - **C. Two implementations.** One AppKit for native applications, another for the personality, sharing nothing
   above the drawing layer.
+- **D. One implementation in Objective-C.** AppKit and Foundation are Objective-C source, compiled for `libobjc2`
+  natively and for the personality's runtime as Mach-O. The Swift kits below them are reached through C.
 
-### 3.2 The rule: design for A, keep B possible
+**D is the design** ([Objective-C §1](objective-c.md)). Mach-O programs subclass AppKit's classes, and under A a
+Swift class survives that only while four rules are kept in every class, each of which fails as a crash in the
+program. A also needs an Objective-C Foundation to exist before it can export one `String` member (§3.3), so it
+never removed the need for D's Foundation. B and C are two AppKits to keep alike.
+
+### 3.2 The rule for the Swift source
 
 1. **The public API is class-based and selector-shaped.** Foundation's `NSObject` is the root of every public
    framework class. Target-action, delegates, the responder chain and menu validation work by named selector: a
@@ -86,14 +94,19 @@ Objective-C runtime under the name `NSWindow`. Swift on FreeBSD has no Objective
    caller written Cocoa-style links against it. The same directory builds option B. Nothing has run on an
    Objective-C runtime.
 
+These rules stay in force for as long as the Swift AppKit is the one that is built. Rules 1 and 2 are what make it
+the description of the Objective-C AppKit: the names, the selectors and the class tree carry over unchanged. Rule 3
+decides what stays in Swift under option D.
+
 The rule as the kits state it is in [frameworks](../frameworks/overview.md).
 
 ### 3.3 Foundation is the sharpest edge
 
 Native Otorongo uses the toolchain's Foundation (swift-foundation and swift-corelibs-foundation, Apache-2.0),
 which is not bridged to Objective-C. The personality needs an Objective-C Foundation (`NSString` as a real class,
-toll-free bridged to `CFString`), and where that comes from is a licence question the personality settles on its
-own. Otorongo's frameworks therefore:
+toll-free bridged to `CFString`). **That Foundation is designed as Otorongo's own, in Objective-C and C, the same
+source natively and in the personality** ([Objective-C §3](objective-c.md)). The Apple-ABI runtime under it stays
+the personality's. Until it exists, Otorongo's Swift frameworks:
 
 - use Swift standard types (`String`, `Array`, `URL`, `Data`, `Date`) in public API, exactly as the Swift-imported
   macOS SDK does, so that bridging is the job of the personality's Foundation under option A;
@@ -102,8 +115,8 @@ own. Otorongo's frameworks therefore:
   platforms, and define none of their own.
 
 A `String` member of a public class is exported to Objective-C only when the Foundation it is built against can
-bridge it to `NSString`. So the Objective-C face of the kits cannot be built before the personality has its
-Foundation.
+bridge it to `NSString`. So under option A too, no Objective-C face of the kits can be built before an Objective-C
+Foundation exists.
 
 ### 3.4 What the source carries for it
 
@@ -116,7 +129,8 @@ Built:
   that carry Apple's raw values exactly, so that a C face can convert at the boundary by raw value.
 - The public API is checked for spelling against Apple's public documentation, class by class.
 
-Not built, and required by option A:
+Not built, and required only by option A, which is not the design (§3.1). Of this list, option D keeps the C
+headers for `CoreGraphics`:
 
 - **Enumerations and option sets of AppKit in C headers** (`NS_ENUM`, `NS_OPTIONS` in the form swift-corelibs
   uses). `@objcMembers` silently drops a member whose type is a Swift option set, so the types that cross an
@@ -163,8 +177,8 @@ AbyssBSD. So ([architecture §8.4](../overview/architecture.md)):
 
 ## 6. What Otorongo does not do for the personality
 
-- Mach-O loading, `dyld`, `libobjc`, `libSystem`, Mach IPC, Metal, the Objective-C Foundation: all on the
-  personality's side.
+- Mach-O loading, `dyld`, the Apple-ABI `libobjc`, `libSystem`, Mach IPC and Metal: all on the personality's
+  side.
 - Pretend to be a current macOS to native applications. Natively, Otorongo is a Jaguar-styled desktop whose API
   grows with its own applications. The personality grows the same frameworks toward the macOS release it targets;
   Otorongo's job is to make the core the right foundation for that growth, not to reach it. Auto Layout, bindings,
@@ -173,9 +187,9 @@ AbyssBSD. So ([architecture §8.4](../overview/architecture.md)):
 
 ## 7. Open items
 
-1. **Option A is unproven at run time.** A run of the kits' Objective-C build on the personality's own `libobjc`
-   confirms it or sends the work to option B. It waits for that runtime and for the personality's Foundation
-   (§3.3).
+1. **Option D is unproven on an Apple-ABI runtime.** Natively it has run as three test classes on `libobjc2`
+   ([Objective-C §10](objective-c.md)). A run of the Objective-C kits on the personality's own `libobjc` waits for
+   that runtime.
 2. **Audio.** Whether an audio layer over `sound(4)` is shared by Otorongo and the personality, or left to the
    personality.
 3. **Services.** The default is one set of services per session: the personality's bootstrap server bridges Mach-O

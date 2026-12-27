@@ -280,9 +280,10 @@ code. See [engineering](../dev/engineering.md).
 
 Public framework classes descend from Foundation's `NSObject`, use Apple's names in the modern SDK's Swift
 spellings, and work by named `Selector` (target-action, delegates, the responder chain, validation). Public API
-avoids what Objective-C cannot express. The reason is that the same source is to be compiled with Objective-C
-interop for the macOS personality, which is cheap to allow for from the start and impossible to add later. See
-[frameworks](../frameworks/overview.md) and [the macOS personality](../designs/macos-personality.md).
+avoids what Objective-C cannot express. The reason is that Mach-O programs reach the same classes through the
+Objective-C runtime by those names and selectors, and that the Swift source is the description from which AppKit
+is written in Objective-C. See [frameworks](../frameworks/overview.md), [the macOS
+personality](../designs/macos-personality.md) and [Objective-C](../designs/objective-c.md).
 
 ### 8.4 Standard Wayland protocols first
 

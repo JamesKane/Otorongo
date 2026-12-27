@@ -7,7 +7,8 @@ Status: partly built
 The frameworks ("kits") are the libraries an application links: `CoreGraphics`, the text libraries, `Appearance`,
 `AppKit` and the small runtime under it. This document describes them as a whole: what is in scope, what each
 module is for, the rule every public API follows, how an application is built against them, how they stay
-binary-compatible, and how they are tested. The Objective-C face (§8) is designed and not built.
+binary-compatible, and how they are tested. AppKit and a Foundation of Otorongo's own are designed in Objective-C
+and not built ([Objective-C](../designs/objective-c.md)); this document describes the Swift kits that are.
 
 Per-module detail is in [coregraphics.md](coregraphics.md), [text.md](text.md), [appearance.md](appearance.md) and
 [appkit.md](appkit.md).
@@ -311,7 +312,7 @@ the WindowServer as a process. Neither kit depends on the other for its tests.
 
 | Risk | What contains it |
 |---|---|
-| Recompiling the Swift source with Objective-C interoperation does not work at run time (§8) | The engines stay below the API line (§6 rule 4), so a generated C facade over them remains possible. |
+| Mach-O programs subclass AppKit's classes, which a Swift class survives only under four rules (§8) | AppKit is designed in Objective-C ([Objective-C](../designs/objective-c.md)). The engines stay below the API line (§6 rule 4), so they can stay in Swift behind C. |
 | The FreeBSD toolchain lags upstream Swift | One Swift version is pinned; fixes go upstream. |
 | Foundation's gaps on FreeBSD | Small own modules under names Foundation does not use (`OtoUndo`), and workarounds below the API (`OtoAttributes`). |
 | The text engine's scope (complex scripts, input methods) | Bidirectional text is built in-tree; input goes through `text-input-v3`; what is missing is listed in [text.md §11](text.md). |
@@ -319,9 +320,10 @@ the WindowServer as a process. Neither kit depends on the other for its tests.
 
 ## 6. The API shape rule: class-based and selector-shaped
 
-The kits are meant to serve two kinds of client from one source: Swift applications on FreeBSD today, and later
-Mach-O programs that call the same classes through the Objective-C runtime by Apple's class names and selectors
-(§8). So every public API is written so that it can be given an Objective-C face without changing.
+The kits serve Swift applications on FreeBSD today. Mach-O programs later call the same classes through the
+Objective-C runtime by Apple's class names and selectors, from an AppKit written in Objective-C for which this
+source is the description ([Objective-C §6](../designs/objective-c.md)). So every public API is written so that
+its names, selectors and class tree carry over without changing.
 
 1. **Public classes descend from Foundation's `NSObject`** and use Apple's names and the modern SDK's spellings.
 2. **Target-action, delegates, the responder chain and validation work by named `Selector`.** Natively a selector
@@ -389,13 +391,14 @@ explicit `-swift-version` to emit an interface.
 
 ## 8. The Objective-C interoperation seam
 
-Not built: this section describes a design. Nothing is compiled with Objective-C interoperation, and no part of it
-has run on an Objective-C runtime.
+Not built. Recompiling this Swift source with Objective-C interoperation is **not the design**: AppKit and
+Foundation are designed as Objective-C source ([Objective-C](../designs/objective-c.md)). This section keeps what
+is known about the recompiled route, because §6 rule 5 and the `#if OTO_OBJC` conditions in the source belong to
+it, and it remains possible.
 
-The design is to recompile the same Swift source for an Apple target triple with Objective-C interoperation on
-(`-D OTO_OBJC`), so that the public classes become real Apple-ABI Objective-C classes named `NSWindow`, `NSView`,
-`NSButton`, with Cocoa's selectors. A Mach-O program written in Objective-C then links against them. The user of
-this is AbyssBSD's macOS personality ([../designs/macos-personality.md](../designs/macos-personality.md)).
+It would recompile the same Swift source for an Apple target triple with interoperation on (`-D OTO_OBJC`), so
+that the public classes become Apple-ABI Objective-C classes named `NSWindow`, `NSView`, `NSButton`, with Cocoa's
+selectors.
 
 What is established, by building only (a three-class slice, for `x86_64-apple-macosx` and `arm64-apple-macosx`,
 with open-source parts and clean-room headers; the probe is `spikes/objc-interop`):
@@ -405,11 +408,23 @@ with open-source parts and clean-room headers; the probe is `spikes/objc-interop
   (`initWithContentRect:styleMask:backing:defer:`, `addSubview:`, `setTarget:`, `performClick:`).
 - An Objective-C caller written Cocoa-style compiles and links against it; its class imports bind to the library
   and `NSObject` and the runtime calls bind to `libobjc`.
-- The fallback, a C-ABI facade made with `@_cdecl` over the same engines, also builds.
+- A C-ABI facade made with `@_cdecl` over the same engines also builds.
 - Conditional attributes (`#if OTO_OBJC` around `@objc`) compile on both sides. `@IBAction` compiles without
   interoperation and implies `@objc` with it.
 
-What the design requires of the system that hosts it:
+Why it is not the design. A Mach-O program subclasses these classes, and a Swift class can be subclassed from
+Objective-C only while the framework keeps four rules:
+
+1. every member that a program may override is `dynamic`, and so is an internal method that one of the framework's
+   own classes overrides;
+2. every other member of such a class is `final` or private;
+3. no stored field has a type whose size another library decides, such as Foundation's `URL`;
+4. no class member or initializer is reached through `type(of:)`.
+
+A class that breaks one builds, and the program that subclasses it crashes. This source keeps none of the first
+three: no member is `dynamic`, and public classes store `String` and `URL` fields.
+
+What the route requires of the system that hosts it:
 
 | Requirement | Why |
 |---|---|
@@ -418,16 +433,11 @@ What the design requires of the system that hosts it:
 | The Swift runtime for the Apple triple (`libswiftCore`, `libswift_Concurrency`) | Every `@MainActor` method's Objective-C thunk checks its executor, so the host needs the concurrency runtime and a main executor tied to the AppKit run loop. |
 | An Objective-C Foundation with `NSString` bridging | A `String` member is exported only when `String` bridges to `NSString`. Without it `var title: String` produces storage and no `title`/`setTitle:`. Every `String`, `URL` and `Data` in the public API depends on this. |
 | `CGFloat` as a struct from a CoreGraphics overlay, and `CGRect` from a C header | Geometry must be Objective-C-representable and still source-compatible with Swift code written for a Mac. |
-| A C face for CoreGraphics | `CF_ENUM`/`CF_OPTIONS` headers with Apple's raw values, converting at the boundary (§6 rule 8). |
 | One pinned Swift version for both sides | The compiler must match the macOS standard library's binary modules exactly. |
 
-Under interoperation, `OtoRuntime` is not compiled, `@Responder` expands to nothing, and the base-class workaround
-for attribute values ([text.md §7](text.md)) is not needed, because the real Foundation's `NSAttributedString` is
-used.
-
-Not designed yet: categories, class properties, `NSCoding`, `NSCopying`, blocks, key-value observing, and a check
-that compares the generated Objective-C header with Apple's documented selectors (rule 9 of §6 is applied by hand
-until then).
+The C face for CoreGraphics (`CF_ENUM`/`CF_OPTIONS` headers with Apple's raw values, converting at the boundary,
+§6 rule 8) is needed by the design as well, and is described with it
+([Objective-C §7](../designs/objective-c.md)).
 
 ## 9. Open items
 
@@ -438,6 +448,7 @@ until then).
   verifier cannot see the C modules. The SDK smoke test (§3.3) is the check that the interfaces compile.
 - The library-evolution check (§7) covers `CoreGraphics` only. No check replays an old client against a changed
   `AppKit`.
-- The Objective-C face (§8) has only been built, never run.
+- AppKit and Foundation in Objective-C are designed and not built; their open items are in
+  [Objective-C §10](../designs/objective-c.md).
 - An application's own class used as an attribute value in an `NSAttributedString` crashes
   ([text.md §7](text.md)).
